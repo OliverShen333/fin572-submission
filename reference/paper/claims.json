@@ -1,0 +1,602 @@
+[
+  {
+    "id": "prose:fpbeacnnneepcncmjcag",
+    "claim": "rebuilt_validation_turnover_reduction_pct",
+    "printed": 21.4,
+    "decimals": 1
+  },
+  {
+    "id": "prose:kmgmnnfbjlpbefoejfdn",
+    "claim": "evaluation_gross_bps_mean",
+    "printed": -5.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:iljefflgomlibojemlhk",
+    "claim": "evaluation_cost_saved_bps_mean",
+    "printed": 2.56,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ilhlcmgdpkmpoamebabj",
+    "claim": "evaluation_gross_bps_mean",
+    "printed": -5.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:aafefjoniekipjfadbak",
+    "claim": "evaluation_net_bps_mean",
+    "printed": -3.41,
+    "decimals": 2
+  },
+  {
+    "id": "prose:hcnhclilcdaacnkmecea",
+    "claim": "rebuilt_training_saved_bps",
+    "printed": 3.19,
+    "decimals": 2
+  },
+  {
+    "id": "prose:cbhegbbcpkglcafajdei",
+    "claim": "rebuilt_training_gross_delta_bps",
+    "printed": -1.19,
+    "decimals": 2
+  },
+  {
+    "id": "prose:cehndidibobdpdhikgmp",
+    "claim": "rebuilt_training_net_delta_bps",
+    "printed": 2.0,
+    "decimals": 2
+  },
+  {
+    "id": "prose:emghlkckclfecagoldjl",
+    "claim": "rebuilt_training_net_delta_bps",
+    "printed": 2.0,
+    "decimals": 2
+  },
+  {
+    "id": "prose:gjajoaackfmoddkdnkif",
+    "claim": "rebuilt_training_net_ci_low_bps",
+    "printed": -3.84,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ejgookpmklcgolnlkdal",
+    "claim": "rebuilt_training_net_ci_high_bps",
+    "printed": 7.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:idnobnlbcofmnaepllmh",
+    "claim": "rebuilt_validation_saved_bps",
+    "printed": 2.93,
+    "decimals": 2
+  },
+  {
+    "id": "prose:dldmehngoeefihhiaonb",
+    "claim": "rebuilt_validation_saved_bps",
+    "printed": 2.93,
+    "decimals": 2
+  },
+  {
+    "id": "prose:hhngppgifofedoljnbce",
+    "claim": "rebuilt_validation_gross_delta_bps",
+    "printed": 7.08,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bffhkmiglamiamddkhoc",
+    "claim": "rebuilt_validation_gross_ci_low_bps",
+    "printed": -1.16,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mebknnopbnhacdlfgfmn",
+    "claim": "rebuilt_validation_gross_ci_high_bps",
+    "printed": 15.32,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kicglpkmldcdjoakplfc",
+    "claim": "rebuilt_validation_net_delta_bps",
+    "printed": 10.01,
+    "decimals": 2
+  },
+  {
+    "id": "prose:hbebnbnelfgefpokhdoh",
+    "claim": "rebuilt_validation_net_ci_low_bps",
+    "printed": 1.66,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bdnlbifmkdnoindifmle",
+    "claim": "rebuilt_validation_net_ci_high_bps",
+    "printed": 18.36,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bdhpbnihmakohoigonkj",
+    "claim": "evaluation_gross_bps_mean",
+    "printed": -5.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fafdnghokbpemnhkgepd",
+    "claim": "archive_validation_net_delta_bps",
+    "printed": 3.27,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ocjiaaadlphhodfocafl",
+    "claim": "standard_analysis_mean_estimate",
+    "printed": 64.0,
+    "decimals": 1
+  },
+  {
+    "id": "prose:kenngjemcljcghgifgbj",
+    "claim": "standard_analysis_ff6_estimate",
+    "printed": 63.15,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fcabmdaplebdilgfcmnh",
+    "claim": "standard_analysis_ff6_hac_t",
+    "printed": 5.44,
+    "decimals": 2
+  },
+  {
+    "id": "prose:cncbkniomnnagagcbdhg",
+    "claim": "standard_evaluation_mean_estimate",
+    "printed": 39.4,
+    "decimals": 2
+  },
+  {
+    "id": "prose:aamehlojifomlgjkfdlk",
+    "claim": "standard_analysis_mean_estimate",
+    "printed": 64.0,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bofhjpjakmopoilmjppn",
+    "claim": "grid_rebuilt_pool43_training_25_saved_bps",
+    "printed": 8.8,
+    "decimals": 1
+  },
+  {
+    "id": "prose:hkogjbgkcnbmgnodealk",
+    "claim": "grid_rebuilt_pool43_training_25_gross_delta_bps",
+    "printed": -16.8,
+    "decimals": 1
+  },
+  {
+    "id": "prose:cagehbhmlglmmphgakne",
+    "claim": "rebuilt_training_gross_delta_bps",
+    "printed": -1.19,
+    "decimals": 2
+  },
+  {
+    "id": "prose:nkbebcpdhaimfdnlcgok",
+    "claim": "rebuilt_training_gross_ci_low_bps",
+    "printed": -6.92,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fikidfndammgdojfnlhb",
+    "claim": "rebuilt_training_gross_ci_high_bps",
+    "printed": 4.54,
+    "decimals": 2
+  },
+  {
+    "id": "prose:caonagejplmollgpcibd",
+    "claim": "grid_rebuilt_pool43_training_5_net_delta_bps",
+    "printed": 1.08,
+    "decimals": 2
+  },
+  {
+    "id": "prose:pjhkaifoakdlabflpoii",
+    "claim": "grid_rebuilt_pool43_training_7_net_delta_bps",
+    "printed": 1.45,
+    "decimals": 2
+  },
+  {
+    "id": "prose:immkddlpldfalocacook",
+    "claim": "grid_rebuilt_pool43_training_11_net_delta_bps",
+    "printed": 0.14,
+    "decimals": 2
+  },
+  {
+    "id": "prose:enoaohblligeblnnbnil",
+    "claim": "grid_rebuilt_pool43_training_13_net_delta_bps",
+    "printed": 0.15,
+    "decimals": 2
+  },
+  {
+    "id": "prose:iiilbijgkpiobcnegoil",
+    "claim": "rebuilt_validation_turnover_reduction_pct",
+    "printed": 21.4,
+    "decimals": 1
+  },
+  {
+    "id": "prose:agnbcefbaeliddoiikgk",
+    "claim": "rebuilt_training_turnover_reduction_pct",
+    "printed": 20.2,
+    "decimals": 1
+  },
+  {
+    "id": "prose:fgafkjikomepemgidnbl",
+    "claim": "rebuilt_validation_saved_bps",
+    "printed": 2.93,
+    "decimals": 2
+  },
+  {
+    "id": "prose:hbgehfjjppiplbfdcmjg",
+    "claim": "evaluation_net_bps_mean",
+    "printed": -3.41,
+    "decimals": 2
+  },
+  {
+    "id": "prose:djplblfnkfkjbcmgijnp",
+    "claim": "evaluation_net_bps_hac_low",
+    "printed": -24.57,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jgpjgfbilppghjiblgef",
+    "claim": "evaluation_net_bps_hac_high",
+    "printed": 17.74,
+    "decimals": 2
+  },
+  {
+    "id": "prose:nodcpambdpfhnnfmgpnj",
+    "claim": "evaluation_gross_bps_mean",
+    "printed": -5.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jpjbjfbbeahlnnhfcmgg",
+    "claim": "evaluation_gross_bps_hac_low",
+    "printed": -26.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fhdkdjkdjgmnihmjekkk",
+    "claim": "evaluation_gross_bps_hac_high",
+    "printed": 14.88,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kehpeldnepngdjbpeleo",
+    "claim": "evaluation_cost_saved_bps_mean",
+    "printed": 2.56,
+    "decimals": 2
+  },
+  {
+    "id": "prose:neoonbjdmnleedhoibmg",
+    "claim": "evaluation_cost_saved_bps_hac_low",
+    "printed": 2.09,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fblacgjkpjfdebigkopc",
+    "claim": "evaluation_cost_saved_bps_hac_high",
+    "printed": 3.03,
+    "decimals": 2
+  },
+  {
+    "id": "prose:giehjhmahelbnanjgdoh",
+    "claim": "levels_primary_0_turnover",
+    "printed": 1.36,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kmiaebbbapcndnpgmjfl",
+    "claim": "levels_primary_9_turnover",
+    "printed": 1.11,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mcnkgjamgmllfclcekdm",
+    "claim": "standard_evaluation_mean_estimate",
+    "printed": 39.4,
+    "decimals": 2
+  },
+  {
+    "id": "prose:gofgjohcimifbhhkfpan",
+    "claim": "evaluation_gross_bps_hac_low",
+    "printed": -26.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mkhehbogbpjcdijialoe",
+    "claim": "year_2022_net_difference_bps",
+    "printed": -38.98,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jofehkigdepgmcabfmbo",
+    "claim": "year_2023_net_difference_bps",
+    "printed": 20.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ipldkmoinchingeklhgm",
+    "claim": "year_2024_net_difference_bps",
+    "printed": -2.35,
+    "decimals": 2
+  },
+  {
+    "id": "prose:lefmpniafekeoalgioee",
+    "claim": "year_2025_net_difference_bps",
+    "printed": 6.71,
+    "decimals": 2
+  },
+  {
+    "id": "prose:lkjnlfghplbdbhlagpdd",
+    "claim": "rebuilt_training_gross_ci_low_bps",
+    "printed": -6.92,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jolhmkjipohbgognomkn",
+    "claim": "rebuilt_training_gross_ci_high_bps",
+    "printed": 4.54,
+    "decimals": 2
+  },
+  {
+    "id": "prose:lbahieicbcpfojafjdli",
+    "claim": "rebuilt_validation_gross_ci_low_bps",
+    "printed": -1.16,
+    "decimals": 2
+  },
+  {
+    "id": "prose:donjlacdicomjdihjidk",
+    "claim": "rebuilt_validation_gross_ci_high_bps",
+    "printed": 15.32,
+    "decimals": 2
+  },
+  {
+    "id": "prose:gmfgonfipamfaidpknfi",
+    "claim": "rebuilt_training_turnover_reduction_pct",
+    "printed": 20.2,
+    "decimals": 1
+  },
+  {
+    "id": "prose:aliocmghkjboglffkdmh",
+    "claim": "rebuilt_validation_turnover_reduction_pct",
+    "printed": 21.4,
+    "decimals": 1
+  },
+  {
+    "id": "prose:jdhbefjiapolbgiondlp",
+    "claim": "rebuilt_validation_saved_bps",
+    "printed": 2.93,
+    "decimals": 2
+  },
+  {
+    "id": "prose:pjomadhiijfehlkllpjm",
+    "claim": "standard_evaluation_mean_estimate",
+    "printed": 39.4,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ldabobfajffdfdennhgb",
+    "claim": "rebuilt_training_gross_delta_bps",
+    "printed": -1.19,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fdmnlmkkbeoagnndceeh",
+    "claim": "rebuilt_training_gross_ci_low_bps",
+    "printed": -6.92,
+    "decimals": 2
+  },
+  {
+    "id": "prose:beagjdijbenlagbahond",
+    "claim": "rebuilt_training_gross_ci_high_bps",
+    "printed": 4.54,
+    "decimals": 2
+  },
+  {
+    "id": "prose:pjjadnlnbmjnnkmdgihj",
+    "claim": "rebuilt_validation_gross_ci_low_bps",
+    "printed": -1.16,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mkbgdafpkigofodokafg",
+    "claim": "rebuilt_validation_gross_ci_high_bps",
+    "printed": 15.32,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ljnnhlfnaphoaedenloe",
+    "claim": "evaluation_gross_bps_hac_low",
+    "printed": -26.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kopdmfmmgdpepokcinje",
+    "claim": "evaluation_gross_bps_hac_high",
+    "printed": 14.88,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fedbojpigmjmomjjpfnc",
+    "claim": "rebuilt_validation_net_delta_bps",
+    "printed": 10.01,
+    "decimals": 2
+  },
+  {
+    "id": "prose:lojeocndddidfbkhmflj",
+    "claim": "archive_validation_net_delta_bps",
+    "printed": 3.27,
+    "decimals": 2
+  },
+  {
+    "id": "prose:imlcdahiaoedffhhcnic",
+    "claim": "rebuilt_validation_net_delta_bps",
+    "printed": 10.01,
+    "decimals": 2
+  },
+  {
+    "id": "prose:lkbmjeefmhacbihbckpk",
+    "claim": "grid_archive_pool43_validation_17_gross_delta_bps",
+    "printed": -0.74,
+    "decimals": 2
+  },
+  {
+    "id": "prose:onbiomealbhhcgccjjcj",
+    "claim": "grid_archive_pool43_validation_17_net_delta_bps",
+    "printed": 4.36,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bllaadajjgfjacbcphpm",
+    "claim": "grid_archive_pool43_validation_17_saved_bps",
+    "printed": 5.1,
+    "decimals": 2
+  },
+  {
+    "id": "prose:biglbimbdjiihbniefcc",
+    "claim": "evaluation_gross_bps_mean",
+    "printed": -5.97,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jikndamcelhdkaekldlk",
+    "claim": "standard_evaluation_mean_estimate",
+    "printed": 39.4,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mhgjigcglodjkelknpia",
+    "claim": "standard_analysis_mean_estimate",
+    "printed": 64.0,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jichiefdjmfbaajeabip",
+    "claim": "standard_evaluation_sharpe_estimate",
+    "printed": 0.517,
+    "decimals": 3
+  },
+  {
+    "id": "prose:gmfjlifkkbaamemcimko",
+    "claim": "standard_analysis_sharpe_estimate",
+    "printed": 0.796,
+    "decimals": 3
+  },
+  {
+    "id": "prose:kmlegcnikciepenidemj",
+    "claim": "standard_evaluation_ff6_estimate",
+    "printed": 27.28,
+    "decimals": 2
+  },
+  {
+    "id": "prose:bmjhkgcdiiofakgodfbp",
+    "claim": "standard_analysis_ff6_estimate",
+    "printed": 63.15,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mhkaghidgpjfioldapdc",
+    "claim": "standard_analysis_ff6_hac_t",
+    "printed": 5.44,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ibpncggiocdaifnagfee",
+    "claim": "time_series_evaluation_mean_estimate",
+    "printed": 32.06,
+    "decimals": 2
+  },
+  {
+    "id": "prose:leebmopdlfpdlgmcpocp",
+    "claim": "time_series_analysis_mean_estimate",
+    "printed": 32.57,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ehnaobpmankckjadgjih",
+    "claim": "time_series_evaluation_sharpe_estimate",
+    "printed": 0.768,
+    "decimals": 3
+  },
+  {
+    "id": "prose:mgoegpkhenlcgfbcaidl",
+    "claim": "time_series_analysis_sharpe_estimate",
+    "printed": 0.752,
+    "decimals": 3
+  },
+  {
+    "id": "prose:pblehclblcehjebbjkkd",
+    "claim": "time_series_evaluation_ff6_estimate",
+    "printed": 15.17,
+    "decimals": 2
+  },
+  {
+    "id": "prose:hknfehbgjofkfdgpagaj",
+    "claim": "time_series_analysis_ff6_estimate",
+    "printed": 18.3,
+    "decimals": 2
+  },
+  {
+    "id": "prose:iknboiloofpghaiphfhk",
+    "claim": "time_series_analysis_ff6_hac_t",
+    "printed": 3.86,
+    "decimals": 2
+  },
+  {
+    "id": "prose:fiajopmjmpnceclalpea",
+    "claim": "standard_evaluation_mean_estimate",
+    "printed": 39.4,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kaikpghbgnbgpigkkbco",
+    "claim": "levels_primary_0_net_bps",
+    "printed": 25.79,
+    "decimals": 2
+  },
+  {
+    "id": "prose:kjjebdjedjpcdnbbghom",
+    "claim": "levels_primary_9_gross_bps",
+    "printed": 33.43,
+    "decimals": 2
+  },
+  {
+    "id": "prose:akkfinlhjbenofjddaga",
+    "claim": "levels_primary_9_net_bps",
+    "printed": 22.37,
+    "decimals": 2
+  },
+  {
+    "id": "prose:pgfdlbbgcbccjgjnliin",
+    "claim": "evaluation_net_bps_mean",
+    "printed": -3.41,
+    "decimals": 2
+  },
+  {
+    "id": "prose:mmlhnkhoihfbedgcaegd",
+    "claim": "grid_rebuilt_pool43_validation_13_net_delta_bps",
+    "printed": 12.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:ckhfjfchnajofblailka",
+    "claim": "grid_rebuilt_pool43_validation_15_net_delta_bps",
+    "printed": 12.83,
+    "decimals": 2
+  },
+  {
+    "id": "prose:moabcmicabmpeinipjli",
+    "claim": "figure2_rolling_t_7",
+    "printed": -0.63,
+    "decimals": 2
+  },
+  {
+    "id": "prose:jecedoknbfheichlcepa",
+    "claim": "figure2_rolling_t_10",
+    "printed": 0.45,
+    "decimals": 2
+  }
+]

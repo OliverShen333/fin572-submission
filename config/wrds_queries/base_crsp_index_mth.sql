@@ -1,0 +1,1 @@
+SELECT indno, mthcaldt, mthtotret, mthprcret, mthtotval, mthusdval, mthtotcnt, mtheligcnt FROM crsp_q_stock.indmthseriesdata WHERE mthcaldt >= make_date(1960, 1, 1) AND mthcaldt < make_date(2005, 1, 1) AND indno IN (1000200, 1000201, 1000502)

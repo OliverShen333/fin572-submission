@@ -1,0 +1,268 @@
+[
+  {
+    "claim": "standard_fm mean model mean_monthly_pct",
+    "manuscript_value": 0.62,
+    "source": "means",
+    "where": {
+      "strategy": "standard_fm"
+    },
+    "field": "mean_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "standard_fm mean model t_hac6",
+    "manuscript_value": 6.32,
+    "source": "means",
+    "where": {
+      "strategy": "standard_fm"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "standard_fm mean model months",
+    "manuscript_value": 689,
+    "source": "means",
+    "where": {
+      "strategy": "standard_fm"
+    },
+    "field": "months"
+  },
+  {
+    "claim": "neutral_fm mean model mean_monthly_pct",
+    "manuscript_value": 0.573,
+    "source": "means",
+    "where": {
+      "strategy": "neutral_fm"
+    },
+    "field": "mean_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "neutral_fm mean model t_hac6",
+    "manuscript_value": 6.54,
+    "source": "means",
+    "where": {
+      "strategy": "neutral_fm"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "neutral_fm mean model months",
+    "manuscript_value": 689,
+    "source": "means",
+    "where": {
+      "strategy": "neutral_fm"
+    },
+    "field": "months"
+  },
+  {
+    "claim": "industry_momentum mean model mean_monthly_pct",
+    "manuscript_value": 0.358,
+    "source": "means",
+    "where": {
+      "strategy": "industry_momentum"
+    },
+    "field": "mean_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "industry_momentum mean model t_hac6",
+    "manuscript_value": 4.17,
+    "source": "means",
+    "where": {
+      "strategy": "industry_momentum"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "industry_momentum mean model months",
+    "manuscript_value": 689,
+    "source": "means",
+    "where": {
+      "strategy": "industry_momentum"
+    },
+    "field": "months"
+  },
+  {
+    "claim": "standard_fm FF5 plus none alpha_monthly_pct",
+    "manuscript_value": 0.67,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "standard_fm",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "standard_fm FF5 plus none t_hac6",
+    "manuscript_value": 5.59,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "standard_fm",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "neutral_fm FF5 plus none alpha_monthly_pct",
+    "manuscript_value": 0.588,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "neutral_fm",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "neutral_fm FF5 plus none t_hac6",
+    "manuscript_value": 6.35,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "neutral_fm",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "industry_momentum FF5 plus none alpha_monthly_pct",
+    "manuscript_value": 0.44,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "industry_momentum FF5 plus none t_hac6",
+    "manuscript_value": 4.75,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "none"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "industry_momentum FF5 plus standard_fm alpha_monthly_pct",
+    "manuscript_value": 0.096,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "standard_fm"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "industry_momentum FF5 plus standard_fm t_hac6",
+    "manuscript_value": 1.28,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "standard_fm"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "industry_momentum FF5 plus neutral_fm alpha_monthly_pct",
+    "manuscript_value": 0.088,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "neutral_fm"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "industry_momentum FF5 plus neutral_fm t_hac6",
+    "manuscript_value": 1.19,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "neutral_fm"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "standard_fm FF5 plus industry_momentum alpha_monthly_pct",
+    "manuscript_value": 0.326,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "standard_fm",
+      "benchmark": "FF5",
+      "added_strategy": "industry_momentum"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "standard_fm FF5 plus industry_momentum t_hac6",
+    "manuscript_value": 3.72,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "standard_fm",
+      "benchmark": "FF5",
+      "added_strategy": "industry_momentum"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "neutral_fm FF5 plus industry_momentum alpha_monthly_pct",
+    "manuscript_value": 0.306,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "neutral_fm",
+      "benchmark": "FF5",
+      "added_strategy": "industry_momentum"
+    },
+    "field": "alpha_monthly_pct",
+    "decimals": 3
+  },
+  {
+    "claim": "neutral_fm FF5 plus industry_momentum t_hac6",
+    "manuscript_value": 4.69,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "neutral_fm",
+      "benchmark": "FF5",
+      "added_strategy": "industry_momentum"
+    },
+    "field": "t_hac6",
+    "decimals": 2
+  },
+  {
+    "claim": "MG20 with industry-neutral factor momentum 95 percent HAC interval includes zero",
+    "manuscript_value": 1,
+    "source": "spanning",
+    "where": {
+      "dependent_strategy": "industry_momentum",
+      "benchmark": "FF5",
+      "added_strategy": "neutral_fm"
+    },
+    "method": "zero_inside_hac_interval"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "source": "Moskowitz and Grinblatt (1999), Table I",
+  "doi": "10.1111/0022-1082.00146",
+  "classification": "Two-digit historical CRSP SIC. Ranges are inclusive. Use group 20 for other valid SIC codes and handle missing codes separately.",
+  "groups": [
+    {"id": 1, "name": "Mining", "ranges": [[10, 14]]},
+    {"id": 2, "name": "Food", "ranges": [[20, 20]]},
+    {"id": 3, "name": "Apparel", "ranges": [[22, 23]]},
+    {"id": 4, "name": "Paper", "ranges": [[26, 26]]},
+    {"id": 5, "name": "Chemical", "ranges": [[28, 28]]},
+    {"id": 6, "name": "Petroleum", "ranges": [[29, 29]]},
+    {"id": 7, "name": "Construction", "ranges": [[32, 32]]},
+    {"id": 8, "name": "Primary Metals", "ranges": [[33, 33]]},
+    {"id": 9, "name": "Fabricated Metals", "ranges": [[34, 34]]},
+    {"id": 10, "name": "Machinery", "ranges": [[35, 35]]},
+    {"id": 11, "name": "Electrical Equipment", "ranges": [[36, 36]]},
+    {"id": 12, "name": "Transportation Equipment", "ranges": [[37, 37]]},
+    {"id": 13, "name": "Manufacturing", "ranges": [[38, 39]]},
+    {"id": 14, "name": "Railroads", "ranges": [[40, 40]]},
+    {"id": 15, "name": "Other Transportation", "ranges": [[41, 47]]},
+    {"id": 16, "name": "Utilities", "ranges": [[49, 49]]},
+    {"id": 17, "name": "Department Stores", "ranges": [[53, 53]]},
+    {"id": 18, "name": "Retail", "ranges": [[50, 52], [54, 59]]},
+    {"id": 19, "name": "Financial", "ranges": [[60, 69]]},
+    {"id": 20, "name": "Other", "ranges": []}
+  ]
+}

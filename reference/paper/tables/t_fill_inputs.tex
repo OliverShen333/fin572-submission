@@ -1,0 +1,10 @@
+\begin{tabular}{L{2.8cm}L{6.4cm}L{5.8cm}}
+\toprule
+Input & What we do & Reason \\
+\midrule
+Fama--French vintage & Use the three-factor file archived in 2022, and the five-factor and momentum files archived in 2022 & Closest to the end of the original sample in 2021; reproduces many more printed cells than the current files (Appendix~\ref{app:inputs}) \\
+Fama--French regressors & Market, SMB, HML, and the risk-free rate from the three-factor file; RMW and CMA from the five-factor file; UMD from the momentum file. SMB is in both the three-factor and the five-factor file, with different values, and we use the one in the three-factor file & RMW and CMA exist only in the five-factor file and UMD only in the momentum file. The three-factor SMB reproduces many more printed cells than the five-factor SMB, above all in Table 1, which regresses on the three-factor model (Appendix~\ref{app:inputs}) \\
+$q$-factors & Use the original 2020 release of the monthly file (global-q.org, 1967--2020) & Supplies the 648-month sample printed in the original tables \\
+Principal components & Rebuild them by running the authors' code in Stata 18.0 on the daily factors of the package, with the rolling ten-year window & The rolling window reproduces all 59 printed cells of Table 9 (Appendix~\ref{app:inputs}); we use Table 9 alone to choose it \\
+\bottomrule
+\end{tabular}

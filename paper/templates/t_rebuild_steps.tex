@@ -1,0 +1,13 @@
+\begin{tabular}{L{2.2cm}L{5.5cm}L{2.2cm}L{5.1cm}}
+\toprule
+Step & What we do & Type & Reason \\
+\midrule
+Stock returns & CRSP monthly returns in the current CIZ format, including delisting payoffs & Differs from the authors & The authors used the older SIZ format; CIZ is the current CRSP format \\
+Accounting data & Compustat annual fundamentals; the latest fiscal year-end in the prior calendar year, with a six-month availability lag & Follows the authors & The README of the authors \\
+Portfolios & Independent sorts on the NYSE size median and the 30th and 70th percentiles of the characteristic, with separate rules for categorical signals and prior-month market-capitalization weights & Follows the authors & The authors' definitions \\
+Industries & Fama--French 49 industries from formation-date SIC codes, with monthly CRSP SIC as fallback; the industry-neutral version demeans continuous characteristics within each industry before the sort & Follows the authors & The authors' definitions \\
+Link rule & Merge a Compustat annual record with CRSP only if the CRSP--Compustat link is valid on the fiscal year-end date, which keeps back-filled records of firms before their first CRSP listing out of the sample & Our assumption & Raises the number of factors that agree with the archive (Appendix~\ref{app:recon}) \\
+Lagged items & Rebuild lagged accounting items after the merge, from the same security's earlier formation years & Our assumption & Keeps the lagged values consistent with the link rule \\
+Missing inventory & Set a missing inventory item to zero & Our assumption & Raises the number of factors that agree with the archive (Appendix~\ref{app:recon}) \\
+\bottomrule
+\end{tabular}

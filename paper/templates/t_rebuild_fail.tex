@@ -1,0 +1,11 @@
+\begin{tabular}{L{3.2cm}L{3.2cm}L{8.2cm}}
+\toprule
+Item & Result & Reason \\
+\midrule
+\texttt{chs\_distress} & Correlation \PaperResult{factor_chs_distress_std_corr_full} standard, \PaperResult{factor_chs_distress_in_corr_full} industry-neutral & The authors' code reads a precomputed field that is not published, and a code comment shows that the authors were unsure of the version of the measure \\
+\texttt{gkm\_voldist} & Correlation \PaperResult{factor_gkm_voldist_std_corr_full} standard, \PaperResult{factor_gkm_voldist_in_corr_full} industry-neutral & The authors' code reads a precomputed volume file that is not published, and we could not recover its reference period \\
+\texttt{qmj} & Correlation \PaperResult{factor_qmj_std_corr_full} standard, \PaperResult{factor_qmj_in_corr_full} industry-neutral & A composite score that amplifies small differences in the accounting merge, and the authors' code skips the precomputed factors that include it \\
+\texttt{returnonequity}, \texttt{ffprofitability}, \texttt{sustainablegrowth} & Industry-neutral correlations \PaperResult{factor_returnonequity_in_corr_full}, \PaperResult{factor_ffprofitability_in_corr_full}, \PaperResult{factor_sustainablegrowth_in_corr_full} & Book equity is in the denominator, and the disagreement sits in a few years in which a few stocks have a very small or negative equity; we do not know the cause \\
+Stock panel & 3,346 stocks per month against the printed 1,584 & The authors' size screen sits in a block that builds the principal-component sample, and its definition is unpublished \\
+\bottomrule
+\end{tabular}

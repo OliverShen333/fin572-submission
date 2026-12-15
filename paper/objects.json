@@ -1,0 +1,272 @@
+[
+  {
+    "id": "tab:authors-data",
+    "file": "tables/t_authors_data.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:fill-inputs",
+    "file": "tables/t_fill_inputs.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:topics",
+    "file": "tables/t_topics.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:rebuild-steps",
+    "file": "tables/t_rebuild_steps.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:rep-problems",
+    "file": "tables/t_rep_problems.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:rebuild-fail",
+    "file": "tables/t_rebuild_fail.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-strategies",
+    "file": "tables/t_oos_strategies.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:ext-train",
+    "file": "tables/t_train.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:ext-valid",
+    "file": "tables/t_valid_reb.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-main",
+    "file": "tables/t_oos_main.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-year",
+    "file": "tables/t_oos_year.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:robust",
+    "file": "tables/t_robust.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:errata",
+    "file": "tables/t_errata.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:replication",
+    "file": "tables/t_replication.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:extrepl",
+    "file": "tables/t_extrepl.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:inputs",
+    "file": "tables/t_inputs.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:variants",
+    "file": "tables/t_variants.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pool",
+    "file": "tables/t_pool.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:cover",
+    "file": "tables/t_cover.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:grid-reb-va",
+    "file": "tables/t_grid_rebuilt_validation.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:grid-arc-tr",
+    "file": "tables/t_grid_archive_training.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:grid-arc-va",
+    "file": "tables/t_grid_archive_validation.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-tr-net",
+    "file": "tables/t_pools_training_net.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-tr-gross",
+    "file": "tables/t_pools_training_gross.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-tr-turn",
+    "file": "tables/t_pools_training_turn.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-va-net",
+    "file": "tables/t_pools_validation_net.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-va-gross",
+    "file": "tables/t_pools_validation_gross.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:pools-va-turn",
+    "file": "tables/t_pools_validation_turn.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:sub-P43-reb",
+    "file": "tables/t_sub_P43_rebuilt.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:sub-P43-arc",
+    "file": "tables/t_sub_P43_archive.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:risk-full-reb",
+    "file": "tables/t_risk_full_rebuilt.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:wf",
+    "file": "tables/t_wf.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:smooth",
+    "file": "tables/t_smooth.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:sharpe",
+    "file": "tables/t_sharpe.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:costsel",
+    "file": "tables/t_costsel.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:noise",
+    "file": "tables/t_noise.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:matched",
+    "file": "tables/t_matched.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:srcgap",
+    "file": "tables/t_srcgap.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:mech",
+    "file": "tables/t_mech.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:profile",
+    "file": "tables/t_profile.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:ext-snr",
+    "file": "tables/t_snr.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-extra",
+    "file": "tables/t_oos_extra.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-orig",
+    "file": "tables/t_oos_orig.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oos-levels",
+    "file": "tables/t_oos_levels.tex",
+    "kind": "table"
+  },
+  {
+    "id": "tab:oosgrid",
+    "file": "tables/t_oosgrid.tex",
+    "kind": "table"
+  },
+  {
+    "id": "figE1_grid",
+    "file": "figures/figE1_grid.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figF1_oos_paths",
+    "file": "figures/figF1_oos_paths.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figE3_heat",
+    "file": "figures/figE3_heat.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figF3_band",
+    "file": "figures/figF3_band.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figE4_sources",
+    "file": "figures/figE4_sources.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "timeline",
+    "file": "figures/timeline.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figF4_wfk",
+    "file": "figures/figF4_wfk.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figE6_gap",
+    "file": "figures/figE6_gap.pdf",
+    "kind": "figure"
+  },
+  {
+    "id": "figE7_profile",
+    "file": "figures/figE7_profile.pdf",
+    "kind": "figure"
+  }
+]

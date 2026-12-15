@@ -1,0 +1,24 @@
+# Month keys are yyyymm. Training, validation and evaluation are consecutive periods. The sample of the original paper
+# ends with the validation period (month 202112).
+[months]
+sample_start = 196307
+training_start = 196408
+alternate_training_start = 197001
+training_end = 199912
+validation_start = 200001
+validation_end = 202112
+evaluation_start = 202201
+evaluation_end = 202512
+
+# Band widths and trading costs (basis points per unit of one-way turnover) of the rank buffer, and the settings of
+# the resampling used for intervals.
+[estimation]
+widths = [0, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+primary_cost = 10
+costs = [5, 10, 30]
+hac_lags = 6
+bootstrap_draws = 10000
+counterfactual_draws = 1000
+block_length = 6
+# Seed of every random draw in the package: bootstrap, simulation and resampling streams are derived from it.
+seed = 572

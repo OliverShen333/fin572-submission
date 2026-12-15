@@ -1,0 +1,17 @@
+\begin{tabular}{llllrrcc}
+\toprule
+Period & Series & Choice of $k$ & Range of $k$ & Changes & Gross diff. & Net diff. & Net 95\% HAC \\
+\midrule
+Validation & Rebuilt & Expanding & 9--9 & 0 of 21 & 7.08 & 10.01 & [1.66, 18.36] \\
+ & Rebuilt & Rolling, 120 months & 7--15 & 11 of 21 & 7.17 & 10.84 & [0.84, 20.84] \\
+ & Archive & Expanding & 5--9 & 1 of 21 & 6.22 & 8.83 & [1.46, 16.20] \\
+ & Archive & Rolling, 120 months & 5--13 & 10 of 21 & 4.04 & 7.10 & [$-$1.36, 15.55] \\
+ & Rebuilt & specified $k=9$ (selected width) & 9 & 0 & 7.08 & 10.01 & [1.66, 18.36] \\
+ & Archive & specified $k=5$ (selected width) & 5 & 0 & 1.61 & 3.27 & [$-$2.17, 8.70] \\
+\addlinespace
+Training, 1975--1999 & Rebuilt & Expanding, 10-year burn-in & 3--15 & 6 of 24 & $-$3.49 & $-$1.18 & [$-$7.05, 4.69] \\
+ & Archive & Expanding, 10-year burn-in & 5--9 & 3 of 24 & $-$0.20 & 2.57 & [$-$2.52, 7.66] \\
+ & Rebuilt & specified $k=9$ & 9 & 0 & 0.33 & 3.29 & [$-$3.38, 9.97] \\
+ & Archive & specified $k=5$ & 5 & 0 & 1.98 & 3.90 & [0.05, 7.75] \\
+\bottomrule
+\end{tabular}

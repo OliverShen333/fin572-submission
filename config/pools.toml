@@ -1,0 +1,8 @@
+# Factors left out of pool37_prior. Every other factor is a member.
+[pool37_prior]
+excluded = ["accruals_beme", "cashflowtoequity", "chs_distress", "gkm_voldist", "indadjcapxgrowth", "qmj"]
+
+# Agreement thresholds with the archive that define pool40 (standard) and pool37_neutral (industry-neutral).
+[agreement]
+minimum_correlation = 0.95
+maximum_abs_gap_bps = 10.0

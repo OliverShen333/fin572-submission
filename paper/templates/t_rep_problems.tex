@@ -1,0 +1,16 @@
+\begin{tabular}{L{1.5cm}L{1.9cm}L{8.2cm}L{1.9cm}}
+\toprule
+Item & Class & What differs, and what we find & Matched \\
+\midrule
+IA A3 & Package & The text describes five-factor alphas, but the code omits profitability and adds momentum. The code as written reproduces the print. & \PaperResult{count_A3_matches}/\PaperResult{count_A3_cells} \\
+IA A6 & Package & Column 3 follows the code as written (Appendix~\ref{app:ten} and Table~\ref{tab:errata}). & \PaperResult{count_A6_matches}/\PaperResult{count_A6_cells} \\
+IA A7, panels C, D & Package & The code reads rolling-window principal components, but the print follows expanding-window ones. The matched cells are those of the public code and of the expanding window. & \PaperResult{archive_comparison_ia_a7_rolling_panels_c_and_d_count}/\PaperResult{archive_comparison_ia_a7_rolling_panels_c_and_d_rows}; \PaperResult{count_A7_panels_cd_matches}/\PaperResult{count_A7_panels_cd_cells} \\
+IA A8 & Package & The print repeats Table 9 cell by cell. The code with an expanding window matches none of these cells, while the rolling window matches Table 9. & \PaperResult{count_A8_matches}/\PaperResult{count_A8_cells} \\
+Figure 2 & Package & The text gives $t=1.33$ for the first three principal components, but the printed curve shows about 0.1 and ours is 0.118. Our computed curve is $\PaperResult{figure2_rolling_t_7}$ at seven and $\PaperResult{figure2_rolling_t_10}$ at ten components. & \PaperResult{count_Fig_2_text_matches}/\PaperResult{count_Fig_2_text_cells} \\
+Table 12 & Package & A beta window that ends before the return month gives nine-factor risk shares of 3.5--3.9\% (June non-micro sample; 0.8--1.5\% in the full sample) against the printed 14.8--16.8\%. The print is approached only when the window includes the return month. & 1/40 \\
+IA A2 & Package & The same timing issue as in Table 12. Including the return month, the largest alpha gap is 0.0196 percentage points per month. & 3/48 \\
+Table 11 & Package & The six industry point estimates match. The factor row depends on five months in which \texttt{amihud} is missing in the authors' file, and the individual-stock row is a bootstrap without a published seed. & 21/36 \\
+IA A1 & Package & The simulation code is not in the package, and the text uses $\sigma^2$ for two quantities in one sentence. & 8/30 \\
+Table 4 & Unresolved & All 12 misses involve the industry-neutral strategy and sit in five columns. Every alpha coefficient is within tolerance, and the economic pattern is unchanged. & \PaperResult{count_4_matches}/\PaperResult{count_4_cells} \\
+\bottomrule
+\end{tabular}

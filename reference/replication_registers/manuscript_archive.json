@@ -1,0 +1,1039 @@
+[
+  {
+    "claim": "core_tables historical within tolerance",
+    "manuscript_value": 954,
+    "source": "summary",
+    "where": {
+      "table": "core_tables"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "core_tables historical comparison count",
+    "manuscript_value": 966,
+    "source": "summary",
+    "where": {
+      "table": "core_tables"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "1 historical within tolerance",
+    "manuscript_value": 168,
+    "source": "summary",
+    "where": {
+      "table": "1"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "1 historical comparison count",
+    "manuscript_value": 168,
+    "source": "summary",
+    "where": {
+      "table": "1"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "2 historical within tolerance",
+    "manuscript_value": 32,
+    "source": "summary",
+    "where": {
+      "table": "2"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "2 historical comparison count",
+    "manuscript_value": 32,
+    "source": "summary",
+    "where": {
+      "table": "2"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "3 historical within tolerance",
+    "manuscript_value": 25,
+    "source": "summary",
+    "where": {
+      "table": "3"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "3 historical comparison count",
+    "manuscript_value": 25,
+    "source": "summary",
+    "where": {
+      "table": "3"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "4 historical within tolerance",
+    "manuscript_value": 27,
+    "source": "summary",
+    "where": {
+      "table": "4"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "4 historical comparison count",
+    "manuscript_value": 39,
+    "source": "summary",
+    "where": {
+      "table": "4"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "5 historical within tolerance",
+    "manuscript_value": 17,
+    "source": "summary",
+    "where": {
+      "table": "5"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "5 historical comparison count",
+    "manuscript_value": 17,
+    "source": "summary",
+    "where": {
+      "table": "5"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "6 historical within tolerance",
+    "manuscript_value": 191,
+    "source": "summary",
+    "where": {
+      "table": "6"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "6 historical comparison count",
+    "manuscript_value": 191,
+    "source": "summary",
+    "where": {
+      "table": "6"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "7 historical within tolerance",
+    "manuscript_value": 38,
+    "source": "summary",
+    "where": {
+      "table": "7"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "7 historical comparison count",
+    "manuscript_value": 38,
+    "source": "summary",
+    "where": {
+      "table": "7"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "8 historical within tolerance",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "8"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "8 historical comparison count",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "8"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "9 historical within tolerance",
+    "manuscript_value": 59,
+    "source": "summary",
+    "where": {
+      "table": "9"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "9 historical comparison count",
+    "manuscript_value": 59,
+    "source": "summary",
+    "where": {
+      "table": "9"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "10 historical within tolerance",
+    "manuscript_value": 60,
+    "source": "summary",
+    "where": {
+      "table": "10"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "10 historical comparison count",
+    "manuscript_value": 60,
+    "source": "summary",
+    "where": {
+      "table": "10"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A3 historical within tolerance",
+    "manuscript_value": 164,
+    "source": "summary",
+    "where": {
+      "table": "A3"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A3 historical comparison count",
+    "manuscript_value": 164,
+    "source": "summary",
+    "where": {
+      "table": "A3"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A4 historical within tolerance",
+    "manuscript_value": 64,
+    "source": "summary",
+    "where": {
+      "table": "A4"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A4 historical comparison count",
+    "manuscript_value": 64,
+    "source": "summary",
+    "where": {
+      "table": "A4"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A5 historical within tolerance",
+    "manuscript_value": 40,
+    "source": "summary",
+    "where": {
+      "table": "A5"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A5 historical comparison count",
+    "manuscript_value": 40,
+    "source": "summary",
+    "where": {
+      "table": "A5"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A6 historical within tolerance",
+    "manuscript_value": 25,
+    "source": "summary",
+    "where": {
+      "table": "A6"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A6 historical comparison count",
+    "manuscript_value": 25,
+    "source": "summary",
+    "where": {
+      "table": "A6"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A7_panels_ab historical within tolerance",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "A7_panels_ab"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A7_panels_ab historical comparison count",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "A7_panels_ab"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A7_panels_cd historical within tolerance",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "A7_panels_cd"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A7_panels_cd historical comparison count",
+    "manuscript_value": 88,
+    "source": "summary",
+    "where": {
+      "table": "A7_panels_cd"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A8 historical within tolerance",
+    "manuscript_value": 0,
+    "source": "summary",
+    "where": {
+      "table": "A8"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A8 historical comparison count",
+    "manuscript_value": 59,
+    "source": "summary",
+    "where": {
+      "table": "A8"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A9 historical within tolerance",
+    "manuscript_value": 52,
+    "source": "summary",
+    "where": {
+      "table": "A9"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A9 historical comparison count",
+    "manuscript_value": 52,
+    "source": "summary",
+    "where": {
+      "table": "A9"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "A10 historical within tolerance",
+    "manuscript_value": 43,
+    "source": "summary",
+    "where": {
+      "table": "A10"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "A10 historical comparison count",
+    "manuscript_value": 43,
+    "source": "summary",
+    "where": {
+      "table": "A10"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "Fig_1 historical within tolerance",
+    "manuscript_value": 1,
+    "source": "summary",
+    "where": {
+      "table": "Fig_1"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "Fig_1 historical comparison count",
+    "manuscript_value": 1,
+    "source": "summary",
+    "where": {
+      "table": "Fig_1"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "Fig_2_text historical within tolerance",
+    "manuscript_value": 1,
+    "source": "summary",
+    "where": {
+      "table": "Fig_2_text"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "Fig_2_text historical comparison count",
+    "manuscript_value": 2,
+    "source": "summary",
+    "where": {
+      "table": "Fig_2_text"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "Fig_2_chart historical within tolerance",
+    "manuscript_value": 6,
+    "source": "summary",
+    "where": {
+      "table": "Fig_2_chart"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "Fig_2_chart historical comparison count",
+    "manuscript_value": 6,
+    "source": "summary",
+    "where": {
+      "table": "Fig_2_chart"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "IA_Fig_A1 historical within tolerance",
+    "manuscript_value": 3,
+    "source": "summary",
+    "where": {
+      "table": "IA_Fig_A1"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "IA_Fig_A1 historical comparison count",
+    "manuscript_value": 3,
+    "source": "summary",
+    "where": {
+      "table": "IA_Fig_A1"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 2 components",
+    "manuscript_value": 2.59,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 3 components",
+    "manuscript_value": 0.12,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "3"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 4 components",
+    "manuscript_value": 0.54,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "4"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 5 components",
+    "manuscript_value": 0.02,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "5"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 7 components",
+    "manuscript_value": -0.63,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "7"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at 10 components",
+    "manuscript_value": 0.45,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "chart",
+      "row": "10"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Figure 2 rolling composite t at three components in text",
+    "manuscript_value": 0.118,
+    "source": "cells",
+    "where": {
+      "table": "Fig_2",
+      "variant": "text",
+      "metric": "t"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "Table 4 column 2 adj_r2 published value",
+    "manuscript_value": 71.4,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "adj_r2"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 2 adj_r2 computed value",
+    "manuscript_value": 70.7,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "adj_r2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 4 adj_r2 published value",
+    "manuscript_value": 4.4,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "4",
+      "metric": "adj_r2"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 4 adj_r2 computed value",
+    "manuscript_value": 4.98,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "4",
+      "metric": "adj_r2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 5 adj_r2 published value",
+    "manuscript_value": 71.1,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "5",
+      "metric": "adj_r2"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 5 adj_r2 computed value",
+    "manuscript_value": 70.5,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "5",
+      "metric": "adj_r2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 adj_r2 published value",
+    "manuscript_value": 41.7,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "adj_r2"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 adj_r2 computed value",
+    "manuscript_value": 41.37,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "adj_r2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 adj_r2 published value",
+    "manuscript_value": 40.6,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "adj_r2"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 adj_r2 computed value",
+    "manuscript_value": 39.9,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "adj_r2"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 2 t_neutral published value",
+    "manuscript_value": 39.69,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "t_neutral"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 2 t_neutral computed value",
+    "manuscript_value": 38.96,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "t_neutral"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 5 t_fm published value",
+    "manuscript_value": 39.69,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "5",
+      "metric": "t_fm"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 5 t_fm computed value",
+    "manuscript_value": 38.96,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "5",
+      "metric": "t_fm"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 t_industry published value",
+    "manuscript_value": 20.92,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "t_industry"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 t_industry computed value",
+    "manuscript_value": 20.61,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "t_industry"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 t_neutral published value",
+    "manuscript_value": 20.92,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "t_neutral"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 t_neutral computed value",
+    "manuscript_value": 20.61,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "t_neutral"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 2 t_alpha published value",
+    "manuscript_value": 1.34,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "t_alpha"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 2 t_alpha computed value",
+    "manuscript_value": 1.43,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "2",
+      "metric": "t_alpha"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 t_alpha published value",
+    "manuscript_value": 1.19,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "t_alpha"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 9 t_alpha computed value",
+    "manuscript_value": 1.26,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "9",
+      "metric": "t_alpha"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 beta_industry published value",
+    "manuscript_value": 0.65,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "beta_industry"
+    },
+    "field": "published_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 4 column 6 beta_industry computed value",
+    "manuscript_value": 0.63997,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "strategy": "6",
+      "metric": "beta_industry"
+    },
+    "field": "computed_value",
+    "decimals": 5
+  },
+  {
+    "claim": "Table 11 industry point estimates within tolerance",
+    "manuscript_value": 6,
+    "source": "cells",
+    "where": {
+      "table": "11",
+      "model": "Industries",
+      "spec": "value"
+    },
+    "field": "within_tolerance",
+    "method": "count"
+  },
+  {
+    "claim": "Table 11 industry and factor point estimates within tolerance",
+    "manuscript_value": 10,
+    "source": "summary",
+    "where": {
+      "table": "11"
+    },
+    "field": "class_p_within_tolerance"
+  },
+  {
+    "claim": "Table 11 industry and factor point estimate count",
+    "manuscript_value": 12,
+    "source": "summary",
+    "where": {
+      "table": "11"
+    },
+    "field": "class_p_cells"
+  },
+  {
+    "claim": "Table 11 industry and factor bootstrap standard errors within three Monte Carlo standard errors",
+    "manuscript_value": 9,
+    "source": "summary",
+    "where": {
+      "table": "11"
+    },
+    "field": "class_u_within_three_se"
+  },
+  {
+    "claim": "Table 11 industry and factor bootstrap standard error count",
+    "manuscript_value": 12,
+    "source": "summary",
+    "where": {
+      "table": "11"
+    },
+    "field": "class_u_cells"
+  },
+  {
+    "claim": "Figure 2 expanding alternative t at three components",
+    "manuscript_value": 0.983,
+    "source": "curves",
+    "where": {
+      "variant": "expanding",
+      "nofactors": 3
+    },
+    "field": "imom_talpha_net1",
+    "decimals": 3
+  },
+  {
+    "claim": "Figure 2 scaled_scores alternative t at three components",
+    "manuscript_value": -0.025,
+    "source": "curves",
+    "where": {
+      "variant": "scaled_scores",
+      "nofactors": 3
+    },
+    "field": "imom_talpha_net1",
+    "decimals": 3
+  },
+  {
+    "claim": "Figure 2 industry alternative t at three components",
+    "manuscript_value": 0.934,
+    "source": "curves",
+    "where": {
+      "variant": "industry",
+      "nofactors": 3
+    },
+    "field": "imom_talpha_net1",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A7 rolling panels C and D count",
+    "manuscript_value": 18,
+    "source": "rolling_components",
+    "where": {
+      "panel": [
+        "C",
+        "D"
+      ]
+    },
+    "method": "count",
+    "field": "within_tolerance"
+  },
+  {
+    "claim": "IA A7 rolling panels C and D rows",
+    "manuscript_value": 88,
+    "source": "rolling_components",
+    "where": {
+      "panel": [
+        "C",
+        "D"
+      ]
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "IA A7 rolling panel C count",
+    "manuscript_value": 7,
+    "source": "rolling_components",
+    "where": {
+      "panel": "C"
+    },
+    "method": "count",
+    "field": "within_tolerance"
+  },
+  {
+    "claim": "IA A7 rolling panel C rows",
+    "manuscript_value": 35,
+    "source": "rolling_components",
+    "where": {
+      "panel": "C"
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "IA A7 rolling panel D count",
+    "manuscript_value": 11,
+    "source": "rolling_components",
+    "where": {
+      "panel": "D"
+    },
+    "method": "count",
+    "field": "within_tolerance"
+  },
+  {
+    "claim": "IA A7 rolling panel D rows",
+    "manuscript_value": 53,
+    "source": "rolling_components",
+    "where": {
+      "panel": "D"
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "Direct archive statistics rows",
+    "manuscript_value": 126,
+    "parts": [
+      {
+        "source": "cells",
+        "where": {
+          "table": [
+            "2",
+            "A4",
+            "A5"
+          ],
+          "model": "mean"
+        },
+        "method": "rows"
+      },
+      {
+        "source": "cells",
+        "where": {
+          "table": "6",
+          "panel": "B"
+        },
+        "method": "rows"
+      },
+      {
+        "source": "cells",
+        "where": {
+          "table": "7"
+        },
+        "method": "rows"
+      }
+    ]
+  },
+  {
+    "claim": "Direct archive statistics count",
+    "manuscript_value": 126,
+    "parts": [
+      {
+        "source": "cells",
+        "where": {
+          "table": [
+            "2",
+            "A4",
+            "A5"
+          ],
+          "model": "mean"
+        },
+        "method": "count",
+        "field": "within_tolerance"
+      },
+      {
+        "source": "cells",
+        "where": {
+          "table": "6",
+          "panel": "B"
+        },
+        "method": "count",
+        "field": "within_tolerance"
+      },
+      {
+        "source": "cells",
+        "where": {
+          "table": "7"
+        },
+        "method": "count",
+        "field": "within_tolerance"
+      }
+    ]
+  },
+  {
+    "claim": "Table 4 all historical alphas within tolerance",
+    "manuscript_value": 9,
+    "source": "cells",
+    "where": {
+      "table": "4",
+      "metric": "alpha"
+    },
+    "field": "within_tolerance",
+    "method": "count"
+  },
+  {
+    "claim": "Section 2.4 historical values within tolerance",
+    "manuscript_value": 4,
+    "source": "summary",
+    "where": {
+      "table": "2.4"
+    },
+    "field": "class_p_within_tolerance"
+  }
+]

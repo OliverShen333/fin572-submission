@@ -1,0 +1,210 @@
+[
+  {
+    "claim": "IA A3 cells alpha precision_count",
+    "manuscript_value": 82,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "alpha"
+    },
+    "method": "precision_count"
+  },
+  {
+    "claim": "IA A3 cells alpha median_absolute_difference",
+    "manuscript_value": 0.003,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "alpha"
+    },
+    "method": "median_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 cells alpha max_absolute_difference",
+    "manuscript_value": 0.005,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "alpha"
+    },
+    "method": "max_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 a3_stated alpha precision_count",
+    "manuscript_value": 8,
+    "source": "a3_stated",
+    "where": {
+      "metric": "alpha"
+    },
+    "method": "precision_count"
+  },
+  {
+    "claim": "IA A3 a3_stated alpha median_absolute_difference",
+    "manuscript_value": 0.08,
+    "source": "a3_stated",
+    "where": {
+      "metric": "alpha"
+    },
+    "method": "median_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 a3_stated alpha max_absolute_difference",
+    "manuscript_value": 0.289,
+    "source": "a3_stated",
+    "where": {
+      "metric": "alpha"
+    },
+    "method": "max_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 cells t_alpha precision_count",
+    "manuscript_value": 82,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "t_alpha"
+    },
+    "method": "precision_count"
+  },
+  {
+    "claim": "IA A3 cells t_alpha median_absolute_difference",
+    "manuscript_value": 0.002,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "t_alpha"
+    },
+    "method": "median_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 cells t_alpha max_absolute_difference",
+    "manuscript_value": 0.005,
+    "source": "cells",
+    "where": {
+      "table": "A3",
+      "metric": "t_alpha"
+    },
+    "method": "max_absolute_difference",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A3 a3_stated t_alpha precision_count",
+    "manuscript_value": 3,
+    "source": "a3_stated",
+    "where": {
+      "metric": "t_alpha"
+    },
+    "method": "precision_count"
+  },
+  {
+    "claim": "IA A3 a3_stated t_alpha median_absolute_difference",
+    "manuscript_value": 1.26,
+    "source": "a3_stated",
+    "where": {
+      "metric": "t_alpha"
+    },
+    "method": "median_absolute_difference",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A3 a3_stated t_alpha max_absolute_difference",
+    "manuscript_value": 4.68,
+    "source": "a3_stated",
+    "where": {
+      "metric": "t_alpha"
+    },
+    "method": "max_absolute_difference",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A6 as_written alpha",
+    "manuscript_value": 0.695,
+    "source": "a6",
+    "where": {
+      "model": "as_written",
+      "metric": "alpha"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A6 as_written t_alpha",
+    "manuscript_value": 6.19,
+    "source": "a6",
+    "where": {
+      "model": "as_written",
+      "metric": "t_alpha"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A6 as_written adj_r2_pct",
+    "manuscript_value": 3.71,
+    "source": "a6",
+    "where": {
+      "model": "as_written",
+      "metric": "adj_r2_pct"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A6 as_written n",
+    "manuscript_value": 648,
+    "source": "a6",
+    "where": {
+      "model": "as_written",
+      "metric": "n"
+    },
+    "field": "computed_value"
+  },
+  {
+    "claim": "IA A6 stated alpha",
+    "manuscript_value": 0.278,
+    "source": "a6",
+    "where": {
+      "model": "stated",
+      "metric": "alpha"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A6 stated t_alpha",
+    "manuscript_value": 4.51,
+    "source": "a6",
+    "where": {
+      "model": "stated",
+      "metric": "t_alpha"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A6 stated adj_r2_pct",
+    "manuscript_value": 6.39,
+    "source": "a6",
+    "where": {
+      "model": "stated",
+      "metric": "adj_r2_pct"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A6 stated n",
+    "manuscript_value": 648,
+    "source": "a6",
+    "where": {
+      "model": "stated",
+      "metric": "n"
+    },
+    "field": "computed_value"
+  }
+]

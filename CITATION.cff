@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+type: software
+title: "Does Factor Momentum Explain Industry Momentum? A Replication and a Rank Buffer to Save Trading Cost"
+abstract: >-
+  Reproduction package of a replication of "Factor Momentum" and of a rank-buffer extension that reduces trading cost:
+  factor construction, replication of the original tables, rank-buffer estimation, out-of-sample evaluation and the
+  manuscript build.
+authors:
+  - name: "Reproduction Package"
+license: MIT
+keywords:
+  - factor momentum
+  - industry momentum
+  - replication
+  - trading cost
+references:
+  - type: article
+    title: "Factor Momentum"
+    authors:
+      - family-names: "Arnott"
+        given-names: "Robert D."
+      - family-names: "Kalesnik"
+        given-names: "Vitali"
+      - family-names: "Linnainmaa"
+        given-names: "Juhani T."
+    journal: "The Review of Financial Studies"
+    year: 2023
+    volume: 36
+    issue: 8
+    start: 3034
+    end: 3070

@@ -1,0 +1,519 @@
+# Resource limits and per-task caps. The values are examples that suit a small shared cluster, not requirements:
+# raise them on a larger system. Lower values only make a run slower.
+#
+# array_width     tasks submitted together as one Slurm array
+# array_running   array tasks allowed to run at the same time
+# max_running     tasks running at the same time (the default of --max-running)
+# total_cpus      CPUs that running tasks may use together
+# submit_limit    jobs that the site lets one user have queued or running
+# quota_stop_gib  stop starting work when filesystem usage reaches this many GiB; 0 leaves only the filesystem quota
+# shared_mount_suffix  name ending of a second mount (for example a shared filesystem) whose usage is also held below
+#                 quota_stop_gib; empty disables the check
+# workspace_gib, stock_workspace_gib  free space required before a run starts, without and with --with-stock-level
+[limits]
+array_width = 8
+array_running = 8
+max_running = 8
+total_cpus = 8
+submit_limit = 8
+quota_stop_gib = 0
+shared_mount_suffix = ""
+workspace_gib = 40
+stock_workspace_gib = 100
+
+[default]
+memory_mib = 2048
+cpus = 1
+minutes = 15
+
+[buffer_checks]
+memory_mib = 4096
+cpus = 1
+minutes = 30
+
+# Internet Appendix simulation. Each shard runs three independent draw batches.
+[replication_simulation_a]
+minutes = 30
+
+[replication_simulation_b]
+minutes = 30
+
+[replication_simulation_c]
+minutes = 30
+
+[replication_simulation_d]
+minutes = 30
+
+[replication_simulation_e]
+minutes = 30
+
+[replication_simulation_f]
+minutes = 30
+
+[replication_simulation_g]
+minutes = 30
+
+[replication_simulation_h]
+minutes = 30
+
+
+# Stata tasks of the replication of the original tables. Limits are defaults, not requirements.
+[archive_monthly]
+memory_mib = 16384
+minutes = 90
+
+[archive_bootstrap_industries]
+memory_mib = 16384
+minutes = 180
+
+[archive_bootstrap_factors]
+memory_mib = 16384
+minutes = 180
+
+[archive_pc_shard_a]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_b]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_c]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_d]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_e]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_f]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_g]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_shard_h]
+memory_mib = 16384
+minutes = 360
+
+[archive_pc_tables]
+memory_mib = 16384
+minutes = 120
+
+[archive_loadings]
+memory_mib = 16384
+minutes = 120
+
+[archive_systematic_three]
+memory_mib = 16384
+minutes = 180
+
+[archive_systematic_sixty]
+memory_mib = 16384
+minutes = 180
+
+[archive_systematic_components]
+memory_mib = 16384
+minutes = 180
+
+[archive_systematic_rolling]
+memory_mib = 16384
+minutes = 180
+
+
+# Optional stock-level stage. Limits are defaults, not requirements.
+[stock_inputs_monthly]
+memory_mib = 24576
+minutes = 90
+
+[stock_inputs_daily_a]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_b]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_c]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_d]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_e]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_f]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_g]
+memory_mib = 24576
+minutes = 180
+
+[stock_inputs_daily_h]
+memory_mib = 24576
+minutes = 180
+
+[stock_betas_a]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_b]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_c]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_d]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_e]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_f]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_g]
+memory_mib = 16384
+minutes = 240
+
+[stock_betas_h]
+memory_mib = 16384
+minutes = 240
+
+[stock_bootstrap_a]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_b]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_c]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_d]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_e]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_f]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_g]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_h]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_i]
+memory_mib = 16384
+minutes = 120
+
+[stock_bootstrap_j]
+memory_mib = 16384
+minutes = 120
+
+[stock_tables]
+memory_mib = 24576
+minutes = 120
+
+
+# Factor construction. Limits are defaults, not requirements.
+[core_panels]
+memory_mib = 24576
+minutes = 90
+
+[daily_statistics_a]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_b]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_c]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_d]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_e]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_f]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_g]
+memory_mib = 12288
+minutes = 90
+
+[daily_statistics_h]
+memory_mib = 12288
+minutes = 90
+
+[daily_signals]
+memory_mib = 32768
+minutes = 90
+
+[distress_signals]
+memory_mib = 16384
+minutes = 60
+
+[portfolios]
+memory_mib = 32768
+minutes = 180
+
+[factor_panel]
+memory_mib = 8192
+minutes = 30
+
+[factor_panel_extension]
+memory_mib = 24576
+minutes = 60
+
+# Stata tasks of the replication on the rebuilt factors.
+[rebuilt_monthly]
+memory_mib = 16384
+minutes = 90
+
+[rebuilt_bootstrap_industries]
+memory_mib = 16384
+minutes = 180
+
+[rebuilt_bootstrap_factors]
+memory_mib = 16384
+minutes = 180
+
+[rebuilt_pc_shard_a]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_b]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_c]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_d]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_e]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_f]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_g]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_shard_h]
+memory_mib = 16384
+minutes = 360
+
+[rebuilt_pc_tables]
+memory_mib = 16384
+minutes = 120
+
+[rebuilt_loadings]
+memory_mib = 16384
+minutes = 120
+
+[rebuilt_systematic_three]
+memory_mib = 16384
+minutes = 180
+
+[rebuilt_systematic_sixty]
+memory_mib = 16384
+minutes = 180
+
+[rebuilt_systematic_components]
+memory_mib = 16384
+minutes = 180
+
+
+[factor_comparison]
+memory_mib = 4096
+minutes = 15
+
+[rebuilt_memberships_a]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_b]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_c]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_d]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_e]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_f]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_g]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_memberships_h]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_characteristics]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_characteristic_ranks]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_a]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_b]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_c]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_d]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_e]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_f]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_g]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_clusters_h]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_characteristic_momentum]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_a]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_b]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_c]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_d]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_e]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_f]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_g]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_h]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_daily_inputs]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_industry_inputs]
+memory_mib = 24576
+cpus = 1
+minutes = 240
+
+[rebuilt_replication_inputs]
+memory_mib = 24576
+cpus = 1
+minutes = 240

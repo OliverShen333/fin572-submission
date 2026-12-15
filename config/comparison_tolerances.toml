@@ -1,0 +1,48 @@
+# Comparison classes. Every compared value belongs to one class, and a class has one rule, which is the same for
+# every comparison. Results are reported per class as counts and measured differences, without an overall verdict.
+#
+# E  exact: identifiers and counts must be equal.
+# A  analytic: |computed - reference| <= atol + rtol * |reference|.
+# P  printed: both values are rounded to the printed decimals (half to even) and must then be equal.
+# F  single precision: the distance in representable float32 values is at most `ulp`, or the relative difference is
+#    at most `rtol`.
+# S  estimated with a standard error: within `standard_errors` standard errors or within the relative tolerance `rtol`.
+# U  random-draw cells: within `standard_errors` standard errors of the draws; never reported as a match of the estimate.
+# V  differences between two extracts of the same source: the distribution of the differences is reported, with no rule.
+# T  text and run diagnostics: reported separately from numeric differences, with no rule.
+
+[E]
+rule = "exact identifiers and counts"
+
+[A]
+atol = 1e-9
+rtol = 1e-9
+
+[P]
+rule = "round to printed precision and normalize signed zero"
+
+[F]
+ulp = 4
+rtol = 1e-6
+
+[S]
+rtol = 1e-6
+standard_errors = 3
+
+[U]
+standard_errors = 3
+
+[V]
+rule = "report the distribution of source extract differences"
+
+[T]
+rule = "report text and runtime diagnostics separately"
+
+# Cells whose estimate depends on random draws that the authors did not seed. The package uses one seed (see
+# config/analysis_settings.toml), so a repeated run gives the same numbers, but the printed values cannot be reproduced draw by draw.
+[U_cells.table_11_standard_errors]
+register = "reference/replication_registers/printed_cells.csv"
+table = "11"
+spec = "se"
+models = ["Industries", "Factors"]
+rule = "within three standard errors of a bootstrap standard deviation, never reported as a match of the estimate"

@@ -1,0 +1,1 @@
+SELECT indno, dlycaldt, dlytotret, dlyprcret, dlytotval, dlyusdval, dlytotcnt, dlyeligcnt FROM crsp_q_stock.inddlyseriesdata WHERE dlycaldt >= make_date(1960, 1, 1) AND dlycaldt < make_date(2005, 1, 1) AND indno IN (1000200, 1000201, 1000502)

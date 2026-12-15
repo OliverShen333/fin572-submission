@@ -1,0 +1,33 @@
+[
+  {
+    "claim": "IA A1 values within tolerance",
+    "manuscript_value": 8,
+    "source": "simulation",
+    "where": {
+      "metric": [
+        "factor_mean_t",
+        "factor_alpha_mimicking_t",
+        "industry_mean_t",
+        "factor_controls_industry_t",
+        "industry_controls_factor_t"
+      ]
+    },
+    "field": "within_tolerance",
+    "method": "count"
+  },
+  {
+    "claim": "IA A1 historical comparison count",
+    "manuscript_value": 30,
+    "source": "simulation",
+    "where": {
+      "metric": [
+        "factor_mean_t",
+        "factor_alpha_mimicking_t",
+        "industry_mean_t",
+        "factor_controls_industry_t",
+        "industry_controls_factor_t"
+      ]
+    },
+    "method": "rows"
+  }
+]

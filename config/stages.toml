@@ -1,0 +1,1886 @@
+
+[tasks.acquire_public]
+kind = "acquire"
+entry = "fmbuffer.data.acquire"
+args = ["public"]
+inputs = []
+outputs = [
+  "raw/public/industry_codes.zip",
+  "raw/public/ff_daily.zip",
+  "raw/public/size_value_portfolios.zip",
+  "raw/public/ff_sample_monthly.zip",
+  "raw/public/ff_sample_daily.zip",
+  "raw/public/book_to_market_portfolios.zip",
+  "raw/public/size_portfolios.zip",
+  "raw/public/q_factors_short.csv",
+  "raw/public/q_factors_long.csv",
+  "raw/public/characteristic_commands.do",
+  "raw/public/characteristic_large.dta",
+  "raw/public/characteristic_returns.dta",
+  "raw/public/factor_construction.do",
+  "raw/public/momentum_commands.do",
+  "raw/public/archive_three_factors_daily.dta",
+  "raw/public/archive_factors_daily.dta",
+  "raw/public/archive_factors.dta",
+  "raw/public/archive_three_factors_monthly.dta",
+  "raw/public/archive_industries_daily.dta",
+  "raw/public/archive_industries.dta",
+  "raw/public/archive_external_momentum.dta",
+  "raw/public/ff_benchmark_momentum.zip",
+  "raw/public/ff_benchmark_five.zip",
+  "raw/public/ff3_monthly_vintage.zip",
+  "raw/public/ff_momentum_monthly_vintage.zip",
+  "raw/public/stata_ado/estadd.ado",
+  "raw/public/stata_ado/estout.ado",
+  "raw/public/stata_ado/estpost.ado",
+  "raw/public/stata_ado/eststo.ado",
+  "raw/public/stata_ado/esttab.ado",
+  "raw/public/stata_ado/unique.ado",
+  "raw/public/stata_ado/_eststo.ado",
+]
+parents = []
+
+[tasks.acquire_wrds]
+kind = "acquire"
+entry = "fmbuffer.data.acquire"
+args = ["wrds"]
+inputs = []
+outputs = [
+  "raw/wrds/base/security_history.csv.gz",
+  "raw/wrds/base/ccm_links.csv.gz",
+  "raw/wrds/base/monthly_history.csv.gz",
+  "raw/wrds/base/crsp_monthly.csv.gz",
+  "raw/wrds/base/crsp_index_dly.csv.gz",
+  "raw/wrds/base/crsp_index_mth.csv.gz",
+  "raw/wrds/base/compustat_annual.csv.gz",
+  "raw/wrds/base/compustat_quarterly.csv.gz",
+  "raw/wrds/base/crsp_daily_part_00.csv.gz",
+  "raw/wrds/base/crsp_daily_part_01.csv.gz",
+  "raw/wrds/base/crsp_daily_part_02.csv.gz",
+  "raw/wrds/base/crsp_daily_part_03.csv.gz",
+  "raw/wrds/base/crsp_daily_part_04.csv.gz",
+  "raw/wrds/base/crsp_daily_part_05.csv.gz",
+  "raw/wrds/base/crsp_daily_part_06.csv.gz",
+  "raw/wrds/base/crsp_daily_part_07.csv.gz",
+  "raw/wrds/base/crsp_daily_part_08.csv.gz",
+  "raw/wrds/base/crsp_daily_part_09.csv.gz",
+  "raw/wrds/base/crsp_daily_part_10.csv.gz",
+  "raw/wrds/base/crsp_daily_part_11.csv.gz",
+  "raw/wrds/base/crsp_daily_part_12.csv.gz",
+  "raw/wrds/base/crsp_daily_part_13.csv.gz",
+  "raw/wrds/base/crsp_daily_part_14.csv.gz",
+  "raw/wrds/base/crsp_daily_part_15.csv.gz",
+  "raw/wrds/base/crsp_daily_part_16.csv.gz",
+  "raw/wrds/base/crsp_daily_part_17.csv.gz",
+  "raw/wrds/base/crsp_daily_part_18.csv.gz",
+  "raw/wrds/base/crsp_daily_part_19.csv.gz",
+  "raw/wrds/base/crsp_daily_part_20.csv.gz",
+  "raw/wrds/base/crsp_daily_part_21.csv.gz",
+  "raw/wrds/base/crsp_daily_part_22.csv.gz",
+  "raw/wrds/base/crsp_daily_part_23.csv.gz",
+  "raw/wrds/base/crsp_daily_part_24.csv.gz",
+  "raw/wrds/base/crsp_daily_part_25.csv.gz",
+  "raw/wrds/base/crsp_daily_part_26.csv.gz",
+  "raw/wrds/base/crsp_daily_part_27.csv.gz",
+  "raw/wrds/base/crsp_daily_part_28.csv.gz",
+  "raw/wrds/base/crsp_daily_part_29.csv.gz",
+  "raw/wrds/base/crsp_daily_part_30.csv.gz",
+  "raw/wrds/base/crsp_daily_part_31.csv.gz",
+  "raw/wrds/base/crsp_daily_part_32.csv.gz",
+  "raw/wrds/base/crsp_daily_part_33.csv.gz",
+  "raw/wrds/base/crsp_daily_part_34.csv.gz",
+  "raw/wrds/base/crsp_daily_part_35.csv.gz",
+  "raw/wrds/base/crsp_daily_part_36.csv.gz",
+  "raw/wrds/base/crsp_daily_part_37.csv.gz",
+  "raw/wrds/base/crsp_daily_part_38.csv.gz",
+  "raw/wrds/base/crsp_daily_part_39.csv.gz",
+  "raw/wrds/base/crsp_daily_part_40.csv.gz",
+  "raw/wrds/base/crsp_daily_part_41.csv.gz",
+  "raw/wrds/base/crsp_daily_part_42.csv.gz",
+  "raw/wrds/base/crsp_daily_part_43.csv.gz",
+  "raw/wrds/base/crsp_daily_part_44.csv.gz",
+  "raw/wrds/base/crsp_monthly_overlap.csv.gz",
+  "raw/wrds/base/ccm_links_full_history.csv.gz",
+  "raw/wrds/extension/security_history.csv.gz",
+  "raw/wrds/extension/ccm_links.csv.gz",
+  "raw/wrds/extension/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/crsp_monthly.csv.gz",
+  "raw/wrds/evaluation/security_history.csv.gz",
+  "raw/wrds/evaluation/ccm_links.csv.gz",
+  "raw/wrds/extension/compustat_quarterly.csv.gz",
+  "raw/wrds/extension/crsp_index_dly.csv.gz",
+  "raw/wrds/extension/crsp_index_mth.csv.gz",
+  "raw/wrds/extension/crsp_monthly.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_65.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_45.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_46.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_47.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_48.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_49.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_50.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_51.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_52.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_53.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_54.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_55.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_56.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_57.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_58.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_59.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_60.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_61.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_62.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_63.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_64.csv.gz",
+  "raw/wrds/benchmarks/ff3_mom_monthly.csv.gz",
+  "raw/wrds/benchmarks/ff5_monthly.csv.gz",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/sp500_daily.csv.gz",
+  "raw/wrds/extension/sp500_daily.csv.gz",
+  "raw/wrds/base/sp500_monthly_prices.csv.gz",
+  "raw/wrds/extension/sp500_monthly_prices.csv.gz",
+  "raw/wrds/base/sp500_monthly_cap.csv.gz",
+  "raw/wrds/extension/sp500_monthly_cap.csv.gz",
+  "raw/wrds/base/sp500_membership.csv.gz",
+  "raw/wrds/extension/sp500_membership.csv.gz",
+  "raw/wrds/checksums.json",
+]
+parents = []
+
+[tasks.benchmark_returns]
+kind = "compute"
+entry = "fmbuffer.data.benchmarks"
+args = []
+inputs = ["raw/public/ff_benchmark_five.zip", "raw/public/ff_benchmark_momentum.zip", "raw/wrds/benchmarks/ff5_monthly.csv.gz", "raw/wrds/benchmarks/ff3_mom_monthly.csv.gz"]
+outputs = ["work/benchmark_returns.csv.gz", "results/benchmark_overlap.csv"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.core_panels]
+kind = "compute"
+entry = "fmbuffer.factors.core"
+args = []
+inputs = [
+  "raw/public/industry_codes.zip",
+  "raw/wrds/base/security_history.csv.gz",
+  "raw/wrds/base/ccm_links_full_history.csv.gz",
+  "raw/wrds/base/monthly_history.csv.gz",
+  "raw/wrds/base/crsp_monthly.csv.gz",
+  "raw/wrds/base/compustat_annual.csv.gz",
+  "raw/wrds/extension/security_history.csv.gz",
+  "raw/wrds/extension/crsp_monthly.csv.gz",
+  "raw/wrds/extension/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/crsp_monthly.csv.gz",
+  "raw/wrds/evaluation/security_history.csv.gz",
+  "raw/wrds/evaluation/ccm_links.csv.gz",
+]
+outputs = [
+  "work/factors/annual_signals.parquet",
+  "work/factors/holdings.parquet",
+  "work/factors/industry_returns.parquet",
+  "work/factors/stock_months.parquet",
+  "work/factors/monthly_formation.parquet",
+]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_a]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "0"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_00.csv.gz",
+  "raw/wrds/base/crsp_daily_part_07.csv.gz",
+  "raw/wrds/base/crsp_daily_part_08.csv.gz",
+  "raw/wrds/base/crsp_daily_part_15.csv.gz",
+  "raw/wrds/base/crsp_daily_part_16.csv.gz",
+  "raw/wrds/base/crsp_daily_part_23.csv.gz",
+  "raw/wrds/base/crsp_daily_part_24.csv.gz",
+  "raw/wrds/base/crsp_daily_part_31.csv.gz",
+  "raw/wrds/base/crsp_daily_part_32.csv.gz",
+  "raw/wrds/base/crsp_daily_part_39.csv.gz",
+  "raw/wrds/base/crsp_daily_part_40.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_47.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_48.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_55.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_56.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_63.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_64.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_0.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_b]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "1"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_00.csv.gz",
+  "raw/wrds/base/crsp_daily_part_01.csv.gz",
+  "raw/wrds/base/crsp_daily_part_08.csv.gz",
+  "raw/wrds/base/crsp_daily_part_09.csv.gz",
+  "raw/wrds/base/crsp_daily_part_16.csv.gz",
+  "raw/wrds/base/crsp_daily_part_17.csv.gz",
+  "raw/wrds/base/crsp_daily_part_24.csv.gz",
+  "raw/wrds/base/crsp_daily_part_25.csv.gz",
+  "raw/wrds/base/crsp_daily_part_32.csv.gz",
+  "raw/wrds/base/crsp_daily_part_33.csv.gz",
+  "raw/wrds/base/crsp_daily_part_40.csv.gz",
+  "raw/wrds/base/crsp_daily_part_41.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_48.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_49.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_56.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_57.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_64.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_65.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_1.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_c]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "2"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_01.csv.gz",
+  "raw/wrds/base/crsp_daily_part_02.csv.gz",
+  "raw/wrds/base/crsp_daily_part_09.csv.gz",
+  "raw/wrds/base/crsp_daily_part_10.csv.gz",
+  "raw/wrds/base/crsp_daily_part_17.csv.gz",
+  "raw/wrds/base/crsp_daily_part_18.csv.gz",
+  "raw/wrds/base/crsp_daily_part_25.csv.gz",
+  "raw/wrds/base/crsp_daily_part_26.csv.gz",
+  "raw/wrds/base/crsp_daily_part_33.csv.gz",
+  "raw/wrds/base/crsp_daily_part_34.csv.gz",
+  "raw/wrds/base/crsp_daily_part_41.csv.gz",
+  "raw/wrds/base/crsp_daily_part_42.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_49.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_50.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_57.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_58.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_2.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_d]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "3"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_02.csv.gz",
+  "raw/wrds/base/crsp_daily_part_03.csv.gz",
+  "raw/wrds/base/crsp_daily_part_10.csv.gz",
+  "raw/wrds/base/crsp_daily_part_11.csv.gz",
+  "raw/wrds/base/crsp_daily_part_18.csv.gz",
+  "raw/wrds/base/crsp_daily_part_19.csv.gz",
+  "raw/wrds/base/crsp_daily_part_26.csv.gz",
+  "raw/wrds/base/crsp_daily_part_27.csv.gz",
+  "raw/wrds/base/crsp_daily_part_34.csv.gz",
+  "raw/wrds/base/crsp_daily_part_35.csv.gz",
+  "raw/wrds/base/crsp_daily_part_42.csv.gz",
+  "raw/wrds/base/crsp_daily_part_43.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_50.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_51.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_58.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_59.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_3.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_e]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "4"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_03.csv.gz",
+  "raw/wrds/base/crsp_daily_part_04.csv.gz",
+  "raw/wrds/base/crsp_daily_part_11.csv.gz",
+  "raw/wrds/base/crsp_daily_part_12.csv.gz",
+  "raw/wrds/base/crsp_daily_part_19.csv.gz",
+  "raw/wrds/base/crsp_daily_part_20.csv.gz",
+  "raw/wrds/base/crsp_daily_part_27.csv.gz",
+  "raw/wrds/base/crsp_daily_part_28.csv.gz",
+  "raw/wrds/base/crsp_daily_part_35.csv.gz",
+  "raw/wrds/base/crsp_daily_part_36.csv.gz",
+  "raw/wrds/base/crsp_daily_part_43.csv.gz",
+  "raw/wrds/base/crsp_daily_part_44.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_51.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_52.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_59.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_60.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_4.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_f]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "5"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_04.csv.gz",
+  "raw/wrds/base/crsp_daily_part_05.csv.gz",
+  "raw/wrds/base/crsp_daily_part_12.csv.gz",
+  "raw/wrds/base/crsp_daily_part_13.csv.gz",
+  "raw/wrds/base/crsp_daily_part_20.csv.gz",
+  "raw/wrds/base/crsp_daily_part_21.csv.gz",
+  "raw/wrds/base/crsp_daily_part_28.csv.gz",
+  "raw/wrds/base/crsp_daily_part_29.csv.gz",
+  "raw/wrds/base/crsp_daily_part_36.csv.gz",
+  "raw/wrds/base/crsp_daily_part_37.csv.gz",
+  "raw/wrds/base/crsp_daily_part_44.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_45.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_52.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_53.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_60.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_61.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_5.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_g]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "6"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_05.csv.gz",
+  "raw/wrds/base/crsp_daily_part_06.csv.gz",
+  "raw/wrds/base/crsp_daily_part_13.csv.gz",
+  "raw/wrds/base/crsp_daily_part_14.csv.gz",
+  "raw/wrds/base/crsp_daily_part_21.csv.gz",
+  "raw/wrds/base/crsp_daily_part_22.csv.gz",
+  "raw/wrds/base/crsp_daily_part_29.csv.gz",
+  "raw/wrds/base/crsp_daily_part_30.csv.gz",
+  "raw/wrds/base/crsp_daily_part_37.csv.gz",
+  "raw/wrds/base/crsp_daily_part_38.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_45.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_46.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_53.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_54.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_61.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_62.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_6.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_statistics_h]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["statistics", "8", "7"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/crsp_daily_part_06.csv.gz",
+  "raw/wrds/base/crsp_daily_part_07.csv.gz",
+  "raw/wrds/base/crsp_daily_part_14.csv.gz",
+  "raw/wrds/base/crsp_daily_part_15.csv.gz",
+  "raw/wrds/base/crsp_daily_part_22.csv.gz",
+  "raw/wrds/base/crsp_daily_part_23.csv.gz",
+  "raw/wrds/base/crsp_daily_part_30.csv.gz",
+  "raw/wrds/base/crsp_daily_part_31.csv.gz",
+  "raw/wrds/base/crsp_daily_part_38.csv.gz",
+  "raw/wrds/base/crsp_daily_part_39.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_46.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_47.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_54.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_55.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_62.csv.gz",
+  "raw/wrds/extension/crsp_daily_part_63.csv.gz",
+]
+outputs = ["work/factors/daily_statistics_7.parquet"]
+parents = ["acquire_public", "acquire_wrds"]
+
+[tasks.daily_signals]
+kind = "compute"
+entry = "fmbuffer.factors.daily"
+args = ["combine", "8"]
+inputs = [
+  "raw/public/ff_daily.zip",
+  "raw/wrds/benchmarks/ff_daily.csv.gz",
+  "raw/wrds/base/monthly_history.csv.gz",
+  "raw/wrds/base/crsp_monthly.csv.gz",
+  "raw/wrds/extension/crsp_monthly.csv.gz",
+  "work/factors/daily_statistics_0.parquet",
+  "work/factors/daily_statistics_1.parquet",
+  "work/factors/daily_statistics_2.parquet",
+  "work/factors/daily_statistics_3.parquet",
+  "work/factors/daily_statistics_4.parquet",
+  "work/factors/daily_statistics_5.parquet",
+  "work/factors/daily_statistics_6.parquet",
+  "work/factors/daily_statistics_7.parquet",
+]
+outputs = ["work/factors/daily_signals.parquet"]
+parents = ["daily_statistics_a", "daily_statistics_b", "daily_statistics_c", "daily_statistics_d", "daily_statistics_e", "daily_statistics_f", "daily_statistics_g", "daily_statistics_h"]
+
+[tasks.distress_signals]
+kind = "compute"
+entry = "fmbuffer.factors.distress"
+args = []
+inputs = [
+  "raw/wrds/base/monthly_history.csv.gz",
+  "raw/wrds/base/crsp_monthly.csv.gz",
+  "raw/wrds/extension/crsp_monthly.csv.gz",
+  "raw/wrds/base/security_history.csv.gz",
+  "raw/wrds/extension/security_history.csv.gz",
+  "raw/wrds/base/compustat_annual.csv.gz",
+  "raw/wrds/extension/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/compustat_annual.csv.gz",
+  "raw/wrds/evaluation/crsp_monthly.csv.gz",
+  "raw/wrds/evaluation/security_history.csv.gz",
+  "raw/wrds/evaluation/ccm_links.csv.gz",
+  "raw/wrds/base/ccm_links_full_history.csv.gz",
+  "raw/wrds/base/sp500_daily.csv.gz",
+  "raw/wrds/extension/sp500_daily.csv.gz",
+  "raw/wrds/base/sp500_monthly_prices.csv.gz",
+  "raw/wrds/extension/sp500_monthly_prices.csv.gz",
+  "raw/wrds/base/sp500_monthly_cap.csv.gz",
+  "raw/wrds/extension/sp500_monthly_cap.csv.gz",
+  "raw/wrds/base/sp500_membership.csv.gz",
+  "raw/wrds/extension/sp500_membership.csv.gz",
+  "work/factors/daily_signals.parquet",
+]
+outputs = ["work/factors/distress_signals.parquet"]
+parents = ["daily_signals"]
+
+[tasks.portfolios]
+kind = "compute"
+entry = "fmbuffer.factors.returns"
+args = []
+inputs = [
+  "work/factors/annual_signals.parquet",
+  "work/factors/holdings.parquet",
+  "work/factors/industry_returns.parquet",
+  "work/factors/stock_months.parquet",
+  "work/factors/monthly_formation.parquet",
+  "work/factors/daily_signals.parquet",
+  "work/factors/distress_signals.parquet",
+]
+outputs = ["work/factor_portfolios.parquet"]
+parents = ["core_panels", "distress_signals"]
+
+[tasks.factor_panel]
+kind = "compute"
+entry = "fmbuffer.factors.panel"
+args = ["training_validation"]
+inputs = ["work/factor_portfolios.parquet", "raw/public/archive_factors.dta", "raw/public/momentum_commands.do"]
+outputs = [
+  "work/rebuilt_training_panel.csv.gz",
+  "work/archive_training_panel.csv.gz",
+  "work/rebuilt_validation_panel.csv.gz",
+  "work/archive_validation_panel.csv.gz",
+  "results/factor_agreement.csv",
+  "results/pool_definitions.csv",
+]
+parents = ["portfolios"]
+
+[tasks.factor_panel_extension]
+kind = "compute"
+entry = "fmbuffer.factors.panel"
+args = ["evaluation"]
+inputs = [
+  "work/factor_portfolios.parquet",
+  "results/pool_definitions.csv",
+  "raw/public/momentum_commands.do",
+  "raw/wrds/base/monthly_history.csv.gz",
+  "raw/wrds/base/crsp_monthly.csv.gz",
+  "raw/wrds/base/security_history.csv.gz",
+  "raw/wrds/extension/crsp_monthly.csv.gz",
+  "raw/wrds/extension/security_history.csv.gz",
+]
+outputs = ["work/rebuilt_evaluation_panel.csv.gz", "work/industry_returns.csv.gz", "work/mg20_momentum.csv.gz"]
+parents = ["factor_panel"]
+
+[tasks.archive_replication]
+kind = "compute"
+entry = "fmbuffer.replication.archive_strategies"
+args = []
+inputs = ["raw/public/archive_factors.dta", "raw/public/archive_industries.dta", "raw/public/momentum_commands.do", "work/replication/external_factors.csv"]
+outputs = ["results/archive_replication.csv", "results/archive_spanning.csv", "results/archive_strategy_returns.csv"]
+parents = ["replication_inputs"]
+gate = ""
+
+[tasks.replication_simulation_a]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "0"]
+inputs = []
+outputs = ["work/replication/simulation/moments_0.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_b]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "1"]
+inputs = []
+outputs = ["work/replication/simulation/moments_1.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_c]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "2"]
+inputs = []
+outputs = ["work/replication/simulation/moments_2.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_d]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "3"]
+inputs = []
+outputs = ["work/replication/simulation/moments_3.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_e]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "4"]
+inputs = []
+outputs = ["work/replication/simulation/moments_4.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_f]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "5"]
+inputs = []
+outputs = ["work/replication/simulation/moments_5.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_g]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "6"]
+inputs = []
+outputs = ["work/replication/simulation/moments_6.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_h]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["simulate", "--shard", "7"]
+inputs = []
+outputs = ["work/replication/simulation/moments_7.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation]
+kind = "compare"
+entry = "fmbuffer.replication.simulation"
+args = ["compare"]
+parents = ["replication_simulation_a", "replication_simulation_b", "replication_simulation_c", "replication_simulation_d", "replication_simulation_e", "replication_simulation_f", "replication_simulation_g", "replication_simulation_h"]
+inputs = ["reference/replication_registers/simulation_cells.csv", "work/replication/simulation/moments_0.csv", "work/replication/simulation/moments_1.csv", "work/replication/simulation/moments_2.csv", "work/replication/simulation/moments_3.csv", "work/replication/simulation/moments_4.csv", "work/replication/simulation/moments_5.csv", "work/replication/simulation/moments_6.csv", "work/replication/simulation/moments_7.csv"]
+outputs = ["results/replication_simulation.csv"]
+gate = "optional"
+
+[tasks.simulation_variance_a]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "0"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_0.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_b]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "1"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_1.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_c]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "2"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_2.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_d]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "3"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_3.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_e]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "4"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_4.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_f]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "5"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_5.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_g]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "6"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_6.csv"]
+parents = []
+gate = "optional"
+
+[tasks.simulation_variance_h]
+kind = "compute"
+entry = "fmbuffer.replication.simulation"
+args = ["variance", "--shard", "7"]
+inputs = []
+outputs = ["work/replication/simulation/variance_moments_7.csv"]
+parents = []
+gate = "optional"
+
+[tasks.replication_simulation_variance]
+kind = "compare"
+entry = "fmbuffer.replication.simulation"
+args = ["compare_variance"]
+inputs = ["reference/replication_registers/simulation_cells.csv", "work/replication/simulation/variance_moments_0.csv", "work/replication/simulation/variance_moments_1.csv", "work/replication/simulation/variance_moments_2.csv", "work/replication/simulation/variance_moments_3.csv", "work/replication/simulation/variance_moments_4.csv", "work/replication/simulation/variance_moments_5.csv", "work/replication/simulation/variance_moments_6.csv", "work/replication/simulation/variance_moments_7.csv"]
+outputs = ["results/replication_simulation_variance.csv"]
+parents = ["simulation_variance_a", "simulation_variance_b", "simulation_variance_c", "simulation_variance_d", "simulation_variance_e", "simulation_variance_f", "simulation_variance_g", "simulation_variance_h"]
+gate = "optional"
+
+
+[tasks.replication_inputs]
+kind = "compute"
+entry = "fmbuffer.replication.inputs"
+args = []
+inputs = ["raw/public/ff3_monthly_vintage.zip", "raw/public/ff_momentum_monthly_vintage.zip", "raw/public/ff_sample_monthly.zip", "raw/public/q_factors_short.csv"]
+outputs = ["work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+parents = ["acquire_public"]
+gate = ""
+
+[tasks.archive_monthly]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "monthly"]
+inputs = ["raw/public/archive_external_momentum.dta", "raw/public/archive_factors.dta", "raw/public/archive_factors_daily.dta", "raw/public/archive_industries.dta", "raw/public/characteristic_large.dta", "raw/public/characteristic_returns.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/figure_a1_scale.csv", "results/replication/archive/monthly_correlations.csv", "results/replication/archive/monthly_estimates.csv", "results/replication/archive/table_1_raw.csv", "results/replication/archive/table_a3_raw.csv", "work/replication/archive/characteristic_strategies.dta", "work/replication/archive/factor_strategies.dta", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta", "work/replication/archive/industry_strategies.dta", "work/replication/archive/scaled_factors.dta"]
+parents = ["replication_inputs"]
+gate = "stata"
+
+[tasks.archive_bootstrap_industries]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "bootstrap_industries"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/scaled_factors.dta"]
+outputs = ["results/replication/archive/bootstrap_industries.csv"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_bootstrap_factors]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "bootstrap_factors"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/scaled_factors.dta"]
+outputs = ["results/replication/archive/bootstrap_factors.csv"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_a]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_0"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_0.parquet", "work/replication/archive/pc_monthly_shard_0.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_b]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_1"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_1.parquet", "work/replication/archive/pc_monthly_shard_1.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_c]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_2"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_2.parquet", "work/replication/archive/pc_monthly_shard_2.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_d]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_3"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_3.parquet", "work/replication/archive/pc_monthly_shard_3.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_e]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_4"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_4.parquet", "work/replication/archive/pc_monthly_shard_4.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_f]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_5"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_5.parquet", "work/replication/archive/pc_monthly_shard_5.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_g]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_6"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_6.parquet", "work/replication/archive/pc_monthly_shard_6.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_shard_h]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_shard_7"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/fmfactors_clean.dta", "work/replication/archive/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/archive/pc_daily_shard_7.parquet", "work/replication/archive/pc_monthly_shard_7.parquet"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_pc_tables]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "pc_tables"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/characteristic_strategies.dta", "work/replication/archive/industry_strategies.dta", "work/replication/archive/pc_monthly_shard_0.parquet", "work/replication/archive/pc_monthly_shard_1.parquet", "work/replication/archive/pc_monthly_shard_2.parquet", "work/replication/archive/pc_monthly_shard_3.parquet", "work/replication/archive/pc_monthly_shard_4.parquet", "work/replication/archive/pc_monthly_shard_5.parquet", "work/replication/archive/pc_monthly_shard_6.parquet", "work/replication/archive/pc_monthly_shard_7.parquet"]
+outputs = ["results/replication/archive/curve_alternatives.csv", "results/replication/archive/curve_high_first.csv", "results/replication/archive/curve_low_first.csv", "results/replication/archive/pc_estimates.csv"]
+parents = ["archive_pc_shard_a", "archive_pc_shard_b", "archive_pc_shard_c", "archive_pc_shard_d", "archive_pc_shard_e", "archive_pc_shard_f", "archive_pc_shard_g", "archive_pc_shard_h"]
+gate = "stata"
+
+[tasks.archive_loadings]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "beta_0"]
+inputs = ["raw/public/archive_industries_daily.dta", "raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/table_7_raw.csv"]
+parents = ["replication_inputs"]
+gate = "stata"
+
+[tasks.archive_systematic_three]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "beta_1"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/archive_industries_daily.dta", "raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/beta_1_estimates.csv"]
+parents = ["replication_inputs"]
+gate = "stata"
+
+[tasks.archive_systematic_sixty]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "beta_2"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/archive_industries_daily.dta", "raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/beta_2_estimates.csv"]
+parents = ["replication_inputs"]
+gate = "stata"
+
+[tasks.archive_systematic_components]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "beta_3"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/archive_industries_daily.dta", "raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/pc_daily_shard_0.parquet", "work/replication/archive/pc_daily_shard_1.parquet", "work/replication/archive/pc_daily_shard_2.parquet", "work/replication/archive/pc_daily_shard_3.parquet", "work/replication/archive/pc_daily_shard_4.parquet", "work/replication/archive/pc_daily_shard_5.parquet", "work/replication/archive/pc_daily_shard_6.parquet", "work/replication/archive/pc_daily_shard_7.parquet", "work/replication/archive/pc_monthly_shard_0.parquet", "work/replication/archive/pc_monthly_shard_1.parquet", "work/replication/archive/pc_monthly_shard_2.parquet", "work/replication/archive/pc_monthly_shard_3.parquet", "work/replication/archive/pc_monthly_shard_4.parquet", "work/replication/archive/pc_monthly_shard_5.parquet", "work/replication/archive/pc_monthly_shard_6.parquet", "work/replication/archive/pc_monthly_shard_7.parquet", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/beta_3_estimates.csv"]
+parents = ["archive_pc_shard_a", "archive_pc_shard_b", "archive_pc_shard_c", "archive_pc_shard_d", "archive_pc_shard_e", "archive_pc_shard_f", "archive_pc_shard_g", "archive_pc_shard_h"]
+gate = "stata"
+
+[tasks.archive_systematic_rolling]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["archive", "beta_3", "--rolling"]
+inputs = ["raw/public/archive_industries.dta", "raw/public/archive_industries_daily.dta", "raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/archive/pc_daily_shard_0.parquet", "work/replication/archive/pc_daily_shard_1.parquet", "work/replication/archive/pc_daily_shard_2.parquet", "work/replication/archive/pc_daily_shard_3.parquet", "work/replication/archive/pc_daily_shard_4.parquet", "work/replication/archive/pc_daily_shard_5.parquet", "work/replication/archive/pc_daily_shard_6.parquet", "work/replication/archive/pc_daily_shard_7.parquet", "work/replication/archive/pc_monthly_shard_0.parquet", "work/replication/archive/pc_monthly_shard_1.parquet", "work/replication/archive/pc_monthly_shard_2.parquet", "work/replication/archive/pc_monthly_shard_3.parquet", "work/replication/archive/pc_monthly_shard_4.parquet", "work/replication/archive/pc_monthly_shard_5.parquet", "work/replication/archive/pc_monthly_shard_6.parquet", "work/replication/archive/pc_monthly_shard_7.parquet", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/beta_3_rolling_estimates.csv"]
+parents = ["archive_pc_shard_a", "archive_pc_shard_b", "archive_pc_shard_c", "archive_pc_shard_d", "archive_pc_shard_e", "archive_pc_shard_f", "archive_pc_shard_g", "archive_pc_shard_h"]
+gate = "stata"
+
+[tasks.replication_cells_rolling_components]
+kind = "compare"
+entry = "fmbuffer.replication.cells"
+args = ["rolling_components"]
+inputs = ["reference/replication_registers/printed_cells.csv", "results/replication/archive/beta_1_estimates.csv", "results/replication/archive/beta_3_rolling_estimates.csv"]
+outputs = ["results/replication_cells_rolling_components.csv"]
+parents = ["archive_systematic_rolling", "archive_systematic_three"]
+gate = "stata"
+
+[tasks.archive_model_variants]
+kind = "compute"
+entry = "fmbuffer.replication.model_variants"
+args = []
+inputs = ["work/replication/archive/factor_strategies.dta", "work/replication/archive/fmfactors_clean.dta", "work/replication/external_factors.csv", "work/replication/q_factors.csv"]
+outputs = ["results/replication/archive/table_a3_stated.csv", "results/replication/archive/table_a6_models.csv"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.archive_decomposition]
+kind = "compute"
+entry = "fmbuffer.replication.decomposition"
+args = []
+inputs = ["raw/public/archive_industries.dta", "work/replication/archive/scaled_factors.dta"]
+outputs = ["results/replication_decomposition.csv"]
+parents = ["archive_monthly"]
+gate = "stata"
+
+[tasks.original_tables_archive]
+kind = "compute"
+entry = "fmbuffer.replication.assemble"
+args = ["archive"]
+inputs = ["results/replication/archive/beta_1_estimates.csv", "results/replication/archive/beta_2_estimates.csv", "results/replication/archive/beta_3_estimates.csv", "results/replication/archive/bootstrap_factors.csv", "results/replication/archive/bootstrap_industries.csv", "results/replication/archive/monthly_estimates.csv", "results/replication/archive/pc_estimates.csv", "results/replication/archive/table_7_raw.csv"]
+outputs = ["results/tables_archive.csv"]
+parents = ["archive_bootstrap_factors", "archive_bootstrap_industries", "archive_loadings", "archive_pc_tables", "archive_systematic_components", "archive_systematic_sixty", "archive_systematic_three"]
+gate = ["stata", "optional"]
+
+[tasks.replication_cells_archive]
+kind = "compare"
+entry = "fmbuffer.replication.cells"
+args = ["archive"]
+inputs = ["reference/replication_registers/printed_cells.csv", "results/replication/archive/beta_1_estimates.csv", "results/replication/archive/beta_2_estimates.csv", "results/replication/archive/beta_3_estimates.csv", "results/replication/archive/bootstrap_factors.csv", "results/replication/archive/bootstrap_industries.csv", "results/replication/archive/curve_high_first.csv", "results/replication/archive/curve_low_first.csv", "results/replication/archive/figure_a1_scale.csv", "results/replication/archive/monthly_correlations.csv", "results/replication/archive/monthly_estimates.csv", "results/replication/archive/pc_estimates.csv", "results/replication/archive/table_1_raw.csv", "results/replication/archive/table_7_raw.csv", "results/replication/archive/table_a3_raw.csv"]
+outputs = ["results/replication_cells_archive.csv", "results/replication_summary_archive.csv"]
+parents = ["archive_bootstrap_factors", "archive_bootstrap_industries", "archive_loadings", "archive_pc_tables", "archive_systematic_components", "archive_systematic_sixty", "archive_systematic_three"]
+gate = "stata"
+
+[tasks.replication_manuscript_archive]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["archive"]
+inputs = ["reference/replication_registers/manuscript_archive.json", "results/replication/archive/curve_alternatives.csv", "results/replication_cells_archive.csv", "results/replication_cells_rolling_components.csv", "results/replication_summary_archive.csv"]
+outputs = ["results/replication_manuscript_archive.csv"]
+parents = ["replication_cells_archive", "replication_cells_rolling_components"]
+gate = "stata"
+
+[tasks.replication_manuscript_spanning]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["spanning"]
+inputs = ["reference/replication_registers/manuscript_spanning.json", "results/archive_replication.csv", "results/archive_spanning.csv"]
+outputs = ["results/replication_manuscript_spanning.csv"]
+parents = ["archive_replication"]
+gate = ""
+
+[tasks.replication_manuscript_models]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["models"]
+inputs = ["reference/replication_registers/manuscript_models.json", "results/replication/archive/table_a3_stated.csv", "results/replication/archive/table_a6_models.csv", "results/replication_cells_archive.csv"]
+outputs = ["results/replication_manuscript_models.csv"]
+parents = ["archive_model_variants", "replication_cells_archive"]
+gate = "stata"
+
+[tasks.replication_manuscript_decomposition]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["decomposition"]
+inputs = ["reference/replication_registers/manuscript_decomposition.json", "reference/replication_registers/printed_cells.csv", "results/replication_decomposition.csv"]
+outputs = ["results/replication_manuscript_decomposition.csv"]
+parents = ["archive_decomposition"]
+gate = "stata"
+
+[tasks.replication_manuscript_simulation]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["simulation"]
+inputs = ["reference/replication_registers/manuscript_simulation.json", "results/replication_simulation.csv"]
+outputs = ["results/replication_manuscript_simulation.csv"]
+parents = ["replication_simulation"]
+gate = "optional"
+
+[tasks.replication_manuscript_variance]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["variance"]
+inputs = ["reference/replication_registers/manuscript_variance.json", "results/replication_simulation_variance.csv"]
+outputs = ["results/replication_manuscript_variance.csv"]
+parents = ["replication_simulation_variance"]
+gate = "optional"
+
+[tasks.replication_manuscript_stock]
+kind = "compare"
+entry = "fmbuffer.replication.paper_comparison"
+args = ["stock"]
+inputs = ["reference/replication_registers/manuscript_stock.json", "results/replication_cells_archive.csv", "results/stock_level.csv"]
+outputs = ["results/replication_manuscript_stock.csv"]
+parents = ["replication_cells_archive", "stock_level"]
+gate = ["stock", "stata"]
+
+
+[tasks.rebuilt_monthly_factors]
+kind = "compute"
+entry = "fmbuffer.replication.inputs"
+args = ["rebuilt_monthly"]
+inputs = ["raw/public/momentum_commands.do", "work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz"]
+outputs = ["work/replication/rebuilt/inputs/fmfactors.dta"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_replication_inputs]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.pack"
+args = ["beta_controls"]
+inputs = ["raw/public/ff3_monthly_vintage.zip", "raw/public/ff_daily.zip", "raw/public/ff_momentum_monthly_vintage.zip", "raw/public/ff_sample_monthly.zip", "work/replication/rebuilt/inputs/fmfactors.dta", "work/replication/rebuilt/inputs/fmfactors_daily.dta", "work/replication_rebuilt/beta_daily_0.parquet", "work/replication_rebuilt/beta_daily_1.parquet", "work/replication_rebuilt/beta_daily_2.parquet", "work/replication_rebuilt/beta_daily_3.parquet", "work/replication_rebuilt/beta_daily_4.parquet", "work/replication_rebuilt/beta_daily_5.parquet", "work/replication_rebuilt/beta_daily_6.parquet", "work/replication_rebuilt/beta_daily_7.parquet"]
+outputs = ["work/replication/rebuilt/inputs/fm_dailyfactors3.dta", "work/replication/rebuilt/inputs/fm_monthlyfactors3.dta"]
+parents = ["rebuilt_characteristic_momentum", "rebuilt_daily_inputs", "rebuilt_industry_inputs", "rebuilt_monthly_factors"]
+gate = "optional"
+
+[tasks.rebuilt_monthly]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "monthly"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv", "work/replication/rebuilt/inputs/characteristicmomentum.dta", "work/replication/rebuilt/inputs/characteristicmomentum_big.dta", "work/replication/rebuilt/inputs/ff49_industry_momentum.dta", "work/replication/rebuilt/inputs/fmfactors.dta", "work/replication/rebuilt/inputs/fmfactors_daily.dta", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/inputs/lewellenmomentum.dta"]
+outputs = ["results/replication/rebuilt/figure_a1_scale.csv", "results/replication/rebuilt/monthly_correlations.csv", "results/replication/rebuilt/monthly_estimates.csv", "results/replication/rebuilt/table_1_raw.csv", "results/replication/rebuilt/table_a3_raw.csv", "work/replication/rebuilt/characteristic_strategies.dta", "work/replication/rebuilt/factor_strategies.dta", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta", "work/replication/rebuilt/industry_strategies.dta", "work/replication/rebuilt/scaled_factors.dta"]
+parents = ["rebuilt_replication_inputs", "replication_inputs"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_bootstrap_industries]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "bootstrap_industries"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/scaled_factors.dta"]
+outputs = ["results/replication/rebuilt/bootstrap_industries.csv"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_bootstrap_factors]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "bootstrap_factors"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/scaled_factors.dta"]
+outputs = ["results/replication/rebuilt/bootstrap_factors.csv"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_a]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_0"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_0.parquet", "work/replication/rebuilt/pc_monthly_shard_0.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_b]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_1"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_1.parquet", "work/replication/rebuilt/pc_monthly_shard_1.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_c]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_2"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_2.parquet", "work/replication/rebuilt/pc_monthly_shard_2.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_d]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_3"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_3.parquet", "work/replication/rebuilt/pc_monthly_shard_3.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_e]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_4"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_4.parquet", "work/replication/rebuilt/pc_monthly_shard_4.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_f]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_5"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_5.parquet", "work/replication/rebuilt/pc_monthly_shard_5.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_g]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_6"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_6.parquet", "work/replication/rebuilt/pc_monthly_shard_6.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_shard_h]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_shard_7"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/fmfactors_clean.dta", "work/replication/rebuilt/fmfactors_daily_clean.dta"]
+outputs = ["work/replication/rebuilt/pc_daily_shard_7.parquet", "work/replication/rebuilt/pc_monthly_shard_7.parquet"]
+parents = ["rebuilt_monthly"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_pc_tables]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "pc_tables"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/rebuilt/characteristic_strategies.dta", "work/replication/rebuilt/industry_strategies.dta", "work/replication/rebuilt/pc_monthly_shard_0.parquet", "work/replication/rebuilt/pc_monthly_shard_1.parquet", "work/replication/rebuilt/pc_monthly_shard_2.parquet", "work/replication/rebuilt/pc_monthly_shard_3.parquet", "work/replication/rebuilt/pc_monthly_shard_4.parquet", "work/replication/rebuilt/pc_monthly_shard_5.parquet", "work/replication/rebuilt/pc_monthly_shard_6.parquet", "work/replication/rebuilt/pc_monthly_shard_7.parquet"]
+outputs = ["results/replication/rebuilt/curve_alternatives.csv", "results/replication/rebuilt/curve_high_first.csv", "results/replication/rebuilt/curve_low_first.csv", "results/replication/rebuilt/pc_estimates.csv"]
+parents = ["rebuilt_pc_shard_a", "rebuilt_pc_shard_b", "rebuilt_pc_shard_c", "rebuilt_pc_shard_d", "rebuilt_pc_shard_e", "rebuilt_pc_shard_f", "rebuilt_pc_shard_g", "rebuilt_pc_shard_h"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_loadings]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "beta_0"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv", "work/replication/rebuilt/inputs/fm_dailyfactors3.dta", "work/replication/rebuilt/inputs/fm_monthlyfactors3.dta", "work/replication/rebuilt/inputs/industryreturns_daily.dta"]
+outputs = ["results/replication/rebuilt/table_7_raw.csv"]
+parents = ["rebuilt_replication_inputs", "replication_inputs"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_systematic_three]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "beta_1"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv", "work/replication/rebuilt/inputs/fm_dailyfactors3.dta", "work/replication/rebuilt/inputs/fm_monthlyfactors3.dta", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/inputs/industryreturns_daily.dta"]
+outputs = ["results/replication/rebuilt/beta_1_estimates.csv"]
+parents = ["rebuilt_replication_inputs", "replication_inputs"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_systematic_sixty]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "beta_2"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv", "work/replication/rebuilt/inputs/fm_dailyfactors3.dta", "work/replication/rebuilt/inputs/fm_monthlyfactors3.dta", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/inputs/industryreturns_daily.dta"]
+outputs = ["results/replication/rebuilt/beta_2_estimates.csv"]
+parents = ["rebuilt_replication_inputs", "replication_inputs"]
+gate = ["stata", "optional"]
+
+[tasks.rebuilt_systematic_components]
+kind = "compute"
+entry = "fmbuffer.replication.tables"
+args = ["rebuilt", "beta_3"]
+inputs = ["raw/public/momentum_commands.do", "raw/public/stata_ado/_eststo.ado", "raw/public/stata_ado/estadd.ado", "raw/public/stata_ado/estout.ado", "raw/public/stata_ado/estpost.ado", "raw/public/stata_ado/eststo.ado", "raw/public/stata_ado/esttab.ado", "raw/public/stata_ado/unique.ado", "work/replication/external_factors.csv", "work/replication/q_factors.csv", "work/replication/rebuilt/inputs/fm_dailyfactors3.dta", "work/replication/rebuilt/inputs/fm_monthlyfactors3.dta", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/inputs/industryreturns_daily.dta", "work/replication/rebuilt/pc_daily_shard_0.parquet", "work/replication/rebuilt/pc_daily_shard_1.parquet", "work/replication/rebuilt/pc_daily_shard_2.parquet", "work/replication/rebuilt/pc_daily_shard_3.parquet", "work/replication/rebuilt/pc_daily_shard_4.parquet", "work/replication/rebuilt/pc_daily_shard_5.parquet", "work/replication/rebuilt/pc_daily_shard_6.parquet", "work/replication/rebuilt/pc_daily_shard_7.parquet", "work/replication/rebuilt/pc_monthly_shard_0.parquet", "work/replication/rebuilt/pc_monthly_shard_1.parquet", "work/replication/rebuilt/pc_monthly_shard_2.parquet", "work/replication/rebuilt/pc_monthly_shard_3.parquet", "work/replication/rebuilt/pc_monthly_shard_4.parquet", "work/replication/rebuilt/pc_monthly_shard_5.parquet", "work/replication/rebuilt/pc_monthly_shard_6.parquet", "work/replication/rebuilt/pc_monthly_shard_7.parquet"]
+outputs = ["results/replication/rebuilt/beta_3_estimates.csv"]
+parents = ["rebuilt_pc_shard_a", "rebuilt_pc_shard_b", "rebuilt_pc_shard_c", "rebuilt_pc_shard_d", "rebuilt_pc_shard_e", "rebuilt_pc_shard_f", "rebuilt_pc_shard_g", "rebuilt_pc_shard_h"]
+gate = ["stata", "optional"]
+
+[tasks.original_tables_rebuilt]
+kind = "compute"
+entry = "fmbuffer.replication.assemble"
+args = ["rebuilt"]
+inputs = ["results/replication/rebuilt/beta_1_estimates.csv", "results/replication/rebuilt/beta_2_estimates.csv", "results/replication/rebuilt/beta_3_estimates.csv", "results/replication/rebuilt/bootstrap_factors.csv", "results/replication/rebuilt/bootstrap_industries.csv", "results/replication/rebuilt/monthly_estimates.csv", "results/replication/rebuilt/pc_estimates.csv", "results/replication/rebuilt/table_7_raw.csv"]
+outputs = ["results/tables_rebuilt.csv"]
+parents = ["rebuilt_bootstrap_factors", "rebuilt_bootstrap_industries", "rebuilt_loadings", "rebuilt_pc_tables", "rebuilt_systematic_components", "rebuilt_systematic_sixty", "rebuilt_systematic_three"]
+gate = ["stata", "optional"]
+
+[tasks.replication_cells_rebuilt]
+kind = "compare"
+entry = "fmbuffer.replication.cells"
+args = ["rebuilt"]
+inputs = ["reference/replication_registers/printed_cells.csv", "results/replication/rebuilt/beta_1_estimates.csv", "results/replication/rebuilt/beta_2_estimates.csv", "results/replication/rebuilt/beta_3_estimates.csv", "results/replication/rebuilt/bootstrap_factors.csv", "results/replication/rebuilt/bootstrap_industries.csv", "results/replication/rebuilt/curve_high_first.csv", "results/replication/rebuilt/curve_low_first.csv", "results/replication/rebuilt/figure_a1_scale.csv", "results/replication/rebuilt/monthly_correlations.csv", "results/replication/rebuilt/monthly_estimates.csv", "results/replication/rebuilt/pc_estimates.csv", "results/replication/rebuilt/table_1_raw.csv", "results/replication/rebuilt/table_7_raw.csv", "results/replication/rebuilt/table_a3_raw.csv"]
+outputs = ["results/replication_cells_rebuilt.csv", "results/replication_summary_rebuilt.csv"]
+parents = ["rebuilt_bootstrap_factors", "rebuilt_bootstrap_industries", "rebuilt_loadings", "rebuilt_pc_tables", "rebuilt_systematic_components", "rebuilt_systematic_sixty", "rebuilt_systematic_three"]
+gate = ["stata", "optional"]
+
+[tasks.stock_inputs_monthly]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["monthly"]
+inputs = ["raw/public/archive_three_factors_daily.dta", "raw/public/archive_three_factors_monthly.dta", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz"]
+outputs = ["work/stock_level/factors_daily.parquet", "work/stock_level/factors_monthly.dta", "work/stock_level/membership.parquet", "work/stock_level/monthly.dta"]
+parents = ["acquire_public", "acquire_wrds"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_a]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "0"]
+inputs = ["raw/wrds/base/crsp_daily_part_03.csv.gz", "raw/wrds/base/crsp_daily_part_11.csv.gz", "raw/wrds/base/crsp_daily_part_19.csv.gz", "raw/wrds/base/crsp_daily_part_27.csv.gz", "raw/wrds/base/crsp_daily_part_35.csv.gz", "raw/wrds/base/crsp_daily_part_43.csv.gz", "raw/wrds/extension/crsp_daily_part_51.csv.gz", "raw/wrds/extension/crsp_daily_part_59.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1963.dta", "work/stock_level/daily_1971.dta", "work/stock_level/daily_1979.dta", "work/stock_level/daily_1987.dta", "work/stock_level/daily_1995.dta", "work/stock_level/daily_2003.dta", "work/stock_level/daily_2011.dta", "work/stock_level/daily_2019.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_b]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "1"]
+inputs = ["raw/wrds/base/crsp_daily_part_04.csv.gz", "raw/wrds/base/crsp_daily_part_12.csv.gz", "raw/wrds/base/crsp_daily_part_20.csv.gz", "raw/wrds/base/crsp_daily_part_28.csv.gz", "raw/wrds/base/crsp_daily_part_36.csv.gz", "raw/wrds/base/crsp_daily_part_44.csv.gz", "raw/wrds/extension/crsp_daily_part_52.csv.gz", "raw/wrds/extension/crsp_daily_part_60.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1964.dta", "work/stock_level/daily_1972.dta", "work/stock_level/daily_1980.dta", "work/stock_level/daily_1988.dta", "work/stock_level/daily_1996.dta", "work/stock_level/daily_2004.dta", "work/stock_level/daily_2012.dta", "work/stock_level/daily_2020.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_c]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "2"]
+inputs = ["raw/wrds/base/crsp_daily_part_05.csv.gz", "raw/wrds/base/crsp_daily_part_13.csv.gz", "raw/wrds/base/crsp_daily_part_21.csv.gz", "raw/wrds/base/crsp_daily_part_29.csv.gz", "raw/wrds/base/crsp_daily_part_37.csv.gz", "raw/wrds/extension/crsp_daily_part_45.csv.gz", "raw/wrds/extension/crsp_daily_part_53.csv.gz", "raw/wrds/extension/crsp_daily_part_61.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1965.dta", "work/stock_level/daily_1973.dta", "work/stock_level/daily_1981.dta", "work/stock_level/daily_1989.dta", "work/stock_level/daily_1997.dta", "work/stock_level/daily_2005.dta", "work/stock_level/daily_2013.dta", "work/stock_level/daily_2021.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_d]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "3"]
+inputs = ["raw/wrds/base/crsp_daily_part_06.csv.gz", "raw/wrds/base/crsp_daily_part_14.csv.gz", "raw/wrds/base/crsp_daily_part_22.csv.gz", "raw/wrds/base/crsp_daily_part_30.csv.gz", "raw/wrds/base/crsp_daily_part_38.csv.gz", "raw/wrds/extension/crsp_daily_part_46.csv.gz", "raw/wrds/extension/crsp_daily_part_54.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1966.dta", "work/stock_level/daily_1974.dta", "work/stock_level/daily_1982.dta", "work/stock_level/daily_1990.dta", "work/stock_level/daily_1998.dta", "work/stock_level/daily_2006.dta", "work/stock_level/daily_2014.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_e]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "4"]
+inputs = ["raw/wrds/base/crsp_daily_part_07.csv.gz", "raw/wrds/base/crsp_daily_part_15.csv.gz", "raw/wrds/base/crsp_daily_part_23.csv.gz", "raw/wrds/base/crsp_daily_part_31.csv.gz", "raw/wrds/base/crsp_daily_part_39.csv.gz", "raw/wrds/extension/crsp_daily_part_47.csv.gz", "raw/wrds/extension/crsp_daily_part_55.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1967.dta", "work/stock_level/daily_1975.dta", "work/stock_level/daily_1983.dta", "work/stock_level/daily_1991.dta", "work/stock_level/daily_1999.dta", "work/stock_level/daily_2007.dta", "work/stock_level/daily_2015.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_f]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "5"]
+inputs = ["raw/wrds/base/crsp_daily_part_08.csv.gz", "raw/wrds/base/crsp_daily_part_16.csv.gz", "raw/wrds/base/crsp_daily_part_24.csv.gz", "raw/wrds/base/crsp_daily_part_32.csv.gz", "raw/wrds/base/crsp_daily_part_40.csv.gz", "raw/wrds/extension/crsp_daily_part_48.csv.gz", "raw/wrds/extension/crsp_daily_part_56.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1968.dta", "work/stock_level/daily_1976.dta", "work/stock_level/daily_1984.dta", "work/stock_level/daily_1992.dta", "work/stock_level/daily_2000.dta", "work/stock_level/daily_2008.dta", "work/stock_level/daily_2016.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_g]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "6"]
+inputs = ["raw/wrds/base/crsp_daily_part_09.csv.gz", "raw/wrds/base/crsp_daily_part_17.csv.gz", "raw/wrds/base/crsp_daily_part_25.csv.gz", "raw/wrds/base/crsp_daily_part_33.csv.gz", "raw/wrds/base/crsp_daily_part_41.csv.gz", "raw/wrds/extension/crsp_daily_part_49.csv.gz", "raw/wrds/extension/crsp_daily_part_57.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1969.dta", "work/stock_level/daily_1977.dta", "work/stock_level/daily_1985.dta", "work/stock_level/daily_1993.dta", "work/stock_level/daily_2001.dta", "work/stock_level/daily_2009.dta", "work/stock_level/daily_2017.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_inputs_daily_h]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["daily", "7"]
+inputs = ["raw/wrds/base/crsp_daily_part_10.csv.gz", "raw/wrds/base/crsp_daily_part_18.csv.gz", "raw/wrds/base/crsp_daily_part_26.csv.gz", "raw/wrds/base/crsp_daily_part_34.csv.gz", "raw/wrds/base/crsp_daily_part_42.csv.gz", "raw/wrds/extension/crsp_daily_part_50.csv.gz", "raw/wrds/extension/crsp_daily_part_58.csv.gz", "work/stock_level/factors_daily.parquet", "work/stock_level/membership.parquet"]
+outputs = ["work/stock_level/daily_1970.dta", "work/stock_level/daily_1978.dta", "work/stock_level/daily_1986.dta", "work/stock_level/daily_1994.dta", "work/stock_level/daily_2002.dta", "work/stock_level/daily_2010.dta", "work/stock_level/daily_2018.dta"]
+parents = ["stock_inputs_monthly"]
+gate = "stock"
+
+[tasks.stock_betas_a]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "0"]
+inputs = ["work/stock_level/daily_1963.dta", "work/stock_level/daily_1970.dta", "work/stock_level/daily_1971.dta", "work/stock_level/daily_1978.dta", "work/stock_level/daily_1979.dta", "work/stock_level/daily_1986.dta", "work/stock_level/daily_1987.dta", "work/stock_level/daily_1994.dta", "work/stock_level/daily_1995.dta", "work/stock_level/daily_2002.dta", "work/stock_level/daily_2003.dta", "work/stock_level/daily_2010.dta", "work/stock_level/daily_2011.dta", "work/stock_level/daily_2018.dta", "work/stock_level/daily_2019.dta"]
+outputs = ["work/stock_level/betas_1963.parquet", "work/stock_level/betas_1971.parquet", "work/stock_level/betas_1979.parquet", "work/stock_level/betas_1987.parquet", "work/stock_level/betas_1995.parquet", "work/stock_level/betas_2003.parquet", "work/stock_level/betas_2011.parquet", "work/stock_level/betas_2019.parquet"]
+parents = ["stock_inputs_daily_a", "stock_inputs_daily_h"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_b]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "1"]
+inputs = ["work/stock_level/daily_1963.dta", "work/stock_level/daily_1964.dta", "work/stock_level/daily_1971.dta", "work/stock_level/daily_1972.dta", "work/stock_level/daily_1979.dta", "work/stock_level/daily_1980.dta", "work/stock_level/daily_1987.dta", "work/stock_level/daily_1988.dta", "work/stock_level/daily_1995.dta", "work/stock_level/daily_1996.dta", "work/stock_level/daily_2003.dta", "work/stock_level/daily_2004.dta", "work/stock_level/daily_2011.dta", "work/stock_level/daily_2012.dta", "work/stock_level/daily_2019.dta", "work/stock_level/daily_2020.dta"]
+outputs = ["work/stock_level/betas_1964.parquet", "work/stock_level/betas_1972.parquet", "work/stock_level/betas_1980.parquet", "work/stock_level/betas_1988.parquet", "work/stock_level/betas_1996.parquet", "work/stock_level/betas_2004.parquet", "work/stock_level/betas_2012.parquet", "work/stock_level/betas_2020.parquet"]
+parents = ["stock_inputs_daily_a", "stock_inputs_daily_b"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_c]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "2"]
+inputs = ["work/stock_level/daily_1964.dta", "work/stock_level/daily_1965.dta", "work/stock_level/daily_1972.dta", "work/stock_level/daily_1973.dta", "work/stock_level/daily_1980.dta", "work/stock_level/daily_1981.dta", "work/stock_level/daily_1988.dta", "work/stock_level/daily_1989.dta", "work/stock_level/daily_1996.dta", "work/stock_level/daily_1997.dta", "work/stock_level/daily_2004.dta", "work/stock_level/daily_2005.dta", "work/stock_level/daily_2012.dta", "work/stock_level/daily_2013.dta", "work/stock_level/daily_2020.dta", "work/stock_level/daily_2021.dta"]
+outputs = ["work/stock_level/betas_1965.parquet", "work/stock_level/betas_1973.parquet", "work/stock_level/betas_1981.parquet", "work/stock_level/betas_1989.parquet", "work/stock_level/betas_1997.parquet", "work/stock_level/betas_2005.parquet", "work/stock_level/betas_2013.parquet", "work/stock_level/betas_2021.parquet"]
+parents = ["stock_inputs_daily_b", "stock_inputs_daily_c"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_d]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "3"]
+inputs = ["work/stock_level/daily_1965.dta", "work/stock_level/daily_1966.dta", "work/stock_level/daily_1973.dta", "work/stock_level/daily_1974.dta", "work/stock_level/daily_1981.dta", "work/stock_level/daily_1982.dta", "work/stock_level/daily_1989.dta", "work/stock_level/daily_1990.dta", "work/stock_level/daily_1997.dta", "work/stock_level/daily_1998.dta", "work/stock_level/daily_2005.dta", "work/stock_level/daily_2006.dta", "work/stock_level/daily_2013.dta", "work/stock_level/daily_2014.dta"]
+outputs = ["work/stock_level/betas_1966.parquet", "work/stock_level/betas_1974.parquet", "work/stock_level/betas_1982.parquet", "work/stock_level/betas_1990.parquet", "work/stock_level/betas_1998.parquet", "work/stock_level/betas_2006.parquet", "work/stock_level/betas_2014.parquet"]
+parents = ["stock_inputs_daily_c", "stock_inputs_daily_d"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_e]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "4"]
+inputs = ["work/stock_level/daily_1966.dta", "work/stock_level/daily_1967.dta", "work/stock_level/daily_1974.dta", "work/stock_level/daily_1975.dta", "work/stock_level/daily_1982.dta", "work/stock_level/daily_1983.dta", "work/stock_level/daily_1990.dta", "work/stock_level/daily_1991.dta", "work/stock_level/daily_1998.dta", "work/stock_level/daily_1999.dta", "work/stock_level/daily_2006.dta", "work/stock_level/daily_2007.dta", "work/stock_level/daily_2014.dta", "work/stock_level/daily_2015.dta"]
+outputs = ["work/stock_level/betas_1967.parquet", "work/stock_level/betas_1975.parquet", "work/stock_level/betas_1983.parquet", "work/stock_level/betas_1991.parquet", "work/stock_level/betas_1999.parquet", "work/stock_level/betas_2007.parquet", "work/stock_level/betas_2015.parquet"]
+parents = ["stock_inputs_daily_d", "stock_inputs_daily_e"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_f]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "5"]
+inputs = ["work/stock_level/daily_1967.dta", "work/stock_level/daily_1968.dta", "work/stock_level/daily_1975.dta", "work/stock_level/daily_1976.dta", "work/stock_level/daily_1983.dta", "work/stock_level/daily_1984.dta", "work/stock_level/daily_1991.dta", "work/stock_level/daily_1992.dta", "work/stock_level/daily_1999.dta", "work/stock_level/daily_2000.dta", "work/stock_level/daily_2007.dta", "work/stock_level/daily_2008.dta", "work/stock_level/daily_2015.dta", "work/stock_level/daily_2016.dta"]
+outputs = ["work/stock_level/betas_1968.parquet", "work/stock_level/betas_1976.parquet", "work/stock_level/betas_1984.parquet", "work/stock_level/betas_1992.parquet", "work/stock_level/betas_2000.parquet", "work/stock_level/betas_2008.parquet", "work/stock_level/betas_2016.parquet"]
+parents = ["stock_inputs_daily_e", "stock_inputs_daily_f"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_g]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "6"]
+inputs = ["work/stock_level/daily_1968.dta", "work/stock_level/daily_1969.dta", "work/stock_level/daily_1976.dta", "work/stock_level/daily_1977.dta", "work/stock_level/daily_1984.dta", "work/stock_level/daily_1985.dta", "work/stock_level/daily_1992.dta", "work/stock_level/daily_1993.dta", "work/stock_level/daily_2000.dta", "work/stock_level/daily_2001.dta", "work/stock_level/daily_2008.dta", "work/stock_level/daily_2009.dta", "work/stock_level/daily_2016.dta", "work/stock_level/daily_2017.dta"]
+outputs = ["work/stock_level/betas_1969.parquet", "work/stock_level/betas_1977.parquet", "work/stock_level/betas_1985.parquet", "work/stock_level/betas_1993.parquet", "work/stock_level/betas_2001.parquet", "work/stock_level/betas_2009.parquet", "work/stock_level/betas_2017.parquet"]
+parents = ["stock_inputs_daily_f", "stock_inputs_daily_g"]
+gate = ["stock", "stata"]
+
+[tasks.stock_betas_h]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["betas", "7"]
+inputs = ["work/stock_level/daily_1969.dta", "work/stock_level/daily_1970.dta", "work/stock_level/daily_1977.dta", "work/stock_level/daily_1978.dta", "work/stock_level/daily_1985.dta", "work/stock_level/daily_1986.dta", "work/stock_level/daily_1993.dta", "work/stock_level/daily_1994.dta", "work/stock_level/daily_2001.dta", "work/stock_level/daily_2002.dta", "work/stock_level/daily_2009.dta", "work/stock_level/daily_2010.dta", "work/stock_level/daily_2017.dta", "work/stock_level/daily_2018.dta"]
+outputs = ["work/stock_level/betas_1970.parquet", "work/stock_level/betas_1978.parquet", "work/stock_level/betas_1986.parquet", "work/stock_level/betas_1994.parquet", "work/stock_level/betas_2002.parquet", "work/stock_level/betas_2010.parquet", "work/stock_level/betas_2018.parquet"]
+parents = ["stock_inputs_daily_g", "stock_inputs_daily_h"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_a]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "0"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_1.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_b]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "1"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_2.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_c]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "2"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_3.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_d]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "3"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_4.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_e]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "4"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_5.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_f]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "5"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_6.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_g]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "6"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_7.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_h]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "7"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_8.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_i]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "8"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_9.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_bootstrap_j]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["bootstrap", "9"]
+inputs = ["work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/bootstrap_10.csv"]
+parents = ["stock_inputs_monthly"]
+gate = ["stock", "stata"]
+
+[tasks.stock_tables]
+kind = "compute"
+entry = "fmbuffer.replication.stock_level"
+args = ["tables"]
+inputs = ["raw/public/archive_industries.dta", "work/replication/external_factors.csv", "work/stock_level/betas_1963.parquet", "work/stock_level/betas_1964.parquet", "work/stock_level/betas_1965.parquet", "work/stock_level/betas_1966.parquet", "work/stock_level/betas_1967.parquet", "work/stock_level/betas_1968.parquet", "work/stock_level/betas_1969.parquet", "work/stock_level/betas_1970.parquet", "work/stock_level/betas_1971.parquet", "work/stock_level/betas_1972.parquet", "work/stock_level/betas_1973.parquet", "work/stock_level/betas_1974.parquet", "work/stock_level/betas_1975.parquet", "work/stock_level/betas_1976.parquet", "work/stock_level/betas_1977.parquet", "work/stock_level/betas_1978.parquet", "work/stock_level/betas_1979.parquet", "work/stock_level/betas_1980.parquet", "work/stock_level/betas_1981.parquet", "work/stock_level/betas_1982.parquet", "work/stock_level/betas_1983.parquet", "work/stock_level/betas_1984.parquet", "work/stock_level/betas_1985.parquet", "work/stock_level/betas_1986.parquet", "work/stock_level/betas_1987.parquet", "work/stock_level/betas_1988.parquet", "work/stock_level/betas_1989.parquet", "work/stock_level/betas_1990.parquet", "work/stock_level/betas_1991.parquet", "work/stock_level/betas_1992.parquet", "work/stock_level/betas_1993.parquet", "work/stock_level/betas_1994.parquet", "work/stock_level/betas_1995.parquet", "work/stock_level/betas_1996.parquet", "work/stock_level/betas_1997.parquet", "work/stock_level/betas_1998.parquet", "work/stock_level/betas_1999.parquet", "work/stock_level/betas_2000.parquet", "work/stock_level/betas_2001.parquet", "work/stock_level/betas_2002.parquet", "work/stock_level/betas_2003.parquet", "work/stock_level/betas_2004.parquet", "work/stock_level/betas_2005.parquet", "work/stock_level/betas_2006.parquet", "work/stock_level/betas_2007.parquet", "work/stock_level/betas_2008.parquet", "work/stock_level/betas_2009.parquet", "work/stock_level/betas_2010.parquet", "work/stock_level/betas_2011.parquet", "work/stock_level/betas_2012.parquet", "work/stock_level/betas_2013.parquet", "work/stock_level/betas_2014.parquet", "work/stock_level/betas_2015.parquet", "work/stock_level/betas_2016.parquet", "work/stock_level/betas_2017.parquet", "work/stock_level/betas_2018.parquet", "work/stock_level/betas_2019.parquet", "work/stock_level/betas_2020.parquet", "work/stock_level/betas_2021.parquet", "work/stock_level/factors_monthly.dta", "work/stock_level/monthly.dta"]
+outputs = ["results/replication/stock_level/panelA.csv", "results/replication/stock_level/panelB.csv", "results/replication/stock_level/regressions.csv"]
+parents = ["replication_inputs", "stock_betas_a", "stock_betas_b", "stock_betas_c", "stock_betas_d", "stock_betas_e", "stock_betas_f", "stock_betas_g", "stock_betas_h"]
+gate = ["stock", "stata"]
+
+[tasks.stock_level]
+kind = "compare"
+entry = "fmbuffer.replication.stock_level"
+args = ["cells"]
+inputs = ["reference/replication_registers/stock_level_cells.csv", "results/replication/stock_level/bootstrap_1.csv", "results/replication/stock_level/bootstrap_10.csv", "results/replication/stock_level/bootstrap_2.csv", "results/replication/stock_level/bootstrap_3.csv", "results/replication/stock_level/bootstrap_4.csv", "results/replication/stock_level/bootstrap_5.csv", "results/replication/stock_level/bootstrap_6.csv", "results/replication/stock_level/bootstrap_7.csv", "results/replication/stock_level/bootstrap_8.csv", "results/replication/stock_level/bootstrap_9.csv", "results/replication/stock_level/panelA.csv", "results/replication/stock_level/panelB.csv", "results/replication/stock_level/regressions.csv"]
+outputs = ["results/stock_level.csv"]
+parents = ["stock_bootstrap_a", "stock_bootstrap_b", "stock_bootstrap_c", "stock_bootstrap_d", "stock_bootstrap_e", "stock_bootstrap_f", "stock_bootstrap_g", "stock_bootstrap_h", "stock_bootstrap_i", "stock_bootstrap_j", "stock_tables"]
+gate = ["stock", "stata"]
+
+[tasks.buffer_training]
+kind = "compute"
+entry = "fmbuffer.buffer.grid"
+args = ["training"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz"]
+outputs = ["results/buffer/training_grid.csv", "results/buffer/training_monthly.csv", "results/buffer/selected_width.json"]
+parents = ["factor_panel"]
+
+[tasks.buffer_validation]
+kind = "compute"
+entry = "fmbuffer.buffer.grid"
+args = ["validation"]
+inputs = [
+  "work/rebuilt_training_panel.csv.gz",
+  "work/archive_training_panel.csv.gz",
+  "work/rebuilt_validation_panel.csv.gz",
+  "work/archive_validation_panel.csv.gz",
+  "results/buffer/selected_width.json",
+]
+outputs = ["results/buffer/validation_grid.csv", "results/buffer/validation_monthly.csv", "results/buffer/validation_selected.csv"]
+parents = ["buffer_training"]
+
+[tasks.buffer_bootstrap]
+kind = "compute"
+entry = "fmbuffer.buffer.bootstrap"
+args = []
+inputs = ["results/buffer/selected_width.json", "results/buffer/training_monthly.csv", "results/buffer/validation_monthly.csv"]
+outputs = ["results/buffer/selection_optimism.csv", "results/buffer/bootstrap_intervals.csv"]
+parents = ["buffer_validation"]
+
+[tasks.buffer_counterfactual]
+kind = "compute"
+entry = "fmbuffer.buffer.counterfactual"
+args = []
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "results/buffer/selected_width.json"]
+outputs = ["results/buffer/counterfactual.csv", "results/buffer/counterfactual_calibration.csv"]
+parents = ["buffer_training"]
+
+[tasks.matched_pools]
+kind = "compute"
+entry = "fmbuffer.buffer.diagnostics"
+args = ["matched_pools"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/matched_pools.csv"]
+parents = ["factor_panel"]
+
+[tasks.source_gap]
+kind = "compute"
+entry = "fmbuffer.buffer.diagnostics"
+args = ["source_gap"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/source_gap.csv", "results/buffer/pool43_strategy_gap.csv", "results/buffer/pool40_strategy_gap.csv", "results/buffer/pool37_neutral_strategy_gap.csv", "results/buffer/correlation_and_snr.csv", "results/buffer/mechanism_decomposition.csv"]
+parents = ["factor_panel"]
+
+[tasks.band_profile]
+kind = "compute"
+entry = "fmbuffer.buffer.diagnostics"
+args = ["band_profile"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/band_profile.csv"]
+parents = ["factor_panel"]
+
+[tasks.walk_forward]
+kind = "compute"
+entry = "fmbuffer.buffer.policies"
+args = ["walk_forward"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/walk_forward.csv", "results/buffer/walk_forward_choices.csv", "results/buffer/walk_forward_monthly.csv"]
+parents = ["factor_panel"]
+
+[tasks.smoothed_choice]
+kind = "compute"
+entry = "fmbuffer.buffer.policies"
+args = ["smoothed_choice"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/smoothed_choice.csv"]
+parents = ["factor_panel"]
+
+[tasks.sharpe_choice]
+kind = "compute"
+entry = "fmbuffer.buffer.policies"
+args = ["sharpe_choice"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/sharpe_choice.csv"]
+parents = ["factor_panel"]
+
+[tasks.noise_selection]
+kind = "compute"
+entry = "fmbuffer.buffer.noise_selection"
+args = []
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/buffer/noise_selection.csv", "results/buffer/noise_observed.csv"]
+parents = ["factor_panel"]
+
+[tasks.oos_evaluate]
+kind = "compute"
+entry = "fmbuffer.oos.evaluate"
+args = ["evaluation"]
+inputs = ["work/rebuilt_evaluation_panel.csv.gz", "results/buffer/selected_width.json", "results/buffer/validation_monthly.csv"]
+outputs = ["results/oos/evaluation_statistics.csv", "results/oos/evaluation_levels.csv", "results/oos/evaluation_monthly.csv", "results/oos/evaluation_by_year.csv"]
+parents = ["factor_panel_extension", "buffer_validation"]
+
+[tasks.oos_width_grid]
+kind = "compute"
+entry = "fmbuffer.oos.evaluate"
+args = ["descriptive_grid"]
+inputs = ["work/rebuilt_evaluation_panel.csv.gz", "results/buffer/selected_width.json", "results/buffer/validation_monthly.csv"]
+outputs = ["results/oos/descriptive_grid_statistics.csv", "results/oos/descriptive_grid_levels.csv"]
+parents = ["factor_panel_extension", "buffer_validation"]
+
+[tasks.oos_original_strategies]
+kind = "compute"
+entry = "fmbuffer.oos.original_strategies"
+args = []
+inputs = ["work/rebuilt_evaluation_panel.csv.gz", "work/industry_returns.csv.gz", "work/benchmark_returns.csv.gz"]
+outputs = ["results/oos/original_monthly.csv", "results/oos/original_estimates.csv", "results/oos/original_by_year.csv"]
+parents = ["factor_panel_extension", "benchmark_returns"]
+
+[tasks.paper_noise_a]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "0"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_0.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_b]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "1"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_1.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_c]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "2"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_2.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_d]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "3"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_3.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_e]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "4"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_4.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_f]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "5"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_5.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_g]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "6"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_6.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_noise_h]
+kind = "compute"
+entry = "fmbuffer.paper.noise"
+args = ["--shard", "7"]
+inputs = ["work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz"]
+outputs = ["results/paper_noise_7.csv"]
+parents = ["factor_panel"]
+
+[tasks.paper_tables_figures]
+kind = "paper"
+entry = "fmbuffer.paper.tables"
+args = []
+inputs = ["results/replication_cells_archive.csv", "results/replication_manuscript_archive.csv", "results/buffer/training_monthly.csv", "results/buffer/validation_monthly.csv", "work/replication/external_factors.csv", "results/buffer/sharpe_choice.csv", "results/buffer/smoothed_choice.csv", "results/buffer/noise_selection.csv", "results/buffer/noise_observed.csv", "results/factor_agreement.csv", "work/rebuilt_training_panel.csv.gz", "work/rebuilt_validation_panel.csv.gz", "work/archive_training_panel.csv.gz", "work/archive_validation_panel.csv.gz", "results/oos/descriptive_grid_statistics.csv", "results/buffer/matched_pools.csv", "results/buffer/walk_forward_choices.csv", "results/buffer/training_grid.csv", "results/buffer/validation_grid.csv", "results/buffer/selected_width.json", "results/oos/original_estimates.csv", "results/oos/evaluation_statistics.csv", "results/oos/evaluation_levels.csv", "results/oos/evaluation_by_year.csv", "results/buffer/walk_forward_monthly.csv", "results/archive_replication.csv", "results/archive_spanning.csv", "results/replication_summary_archive.csv", "results/oos/evaluation_monthly.csv", "results/buffer/walk_forward.csv", "results/buffer/mechanism_decomposition.csv", "results/paper_noise_0.csv", "results/paper_noise_1.csv", "results/paper_noise_2.csv", "results/paper_noise_3.csv", "results/paper_noise_4.csv", "results/paper_noise_5.csv", "results/paper_noise_6.csv", "results/paper_noise_7.csv"]
+outputs = ["paper_build/tables/t_grid_rebuilt_training.tex", "paper_build/tables/t_grid_rebuilt_validation.tex", "paper_build/tables/t_grid_archive_training.tex", "paper_build/tables/t_grid_archive_validation.tex", "paper_build/tables/t_cover.tex", "paper_build/tables/t_sharpe.tex", "paper_build/tables/t_oos_orig.tex", "paper_build/tables/t_oos_extra.tex", "paper_build/tables/t_smooth.tex", "paper_build/tables/t_noise.tex", "paper_build/tables/t_pool.tex", "paper_build/tables/t_oosgrid.tex", "paper_build/tables/t_robust.tex", "paper_build/tables/t_matched.tex", "paper_build/tables/t_srcgap.tex", "paper_build/tables/t_costsel.tex", "paper_build/tables/t_train.tex", "paper_build/tables/t_valid_reb.tex", "paper_build/tables/t_oos_strategies.tex", "paper_build/tables/t_oos_main.tex", "paper_build/tables/t_oos_levels.tex", "paper_build/tables/t_oos_year.tex", "paper_build/tables/t_sub_P43_rebuilt.tex", "paper_build/tables/t_sub_P43_archive.tex", "paper_build/tables/t_risk_full_rebuilt.tex", "paper_build/tables/t_pools_training_net.tex", "paper_build/tables/t_pools_training_gross.tex", "paper_build/tables/t_pools_training_turn.tex", "paper_build/tables/t_pools_validation_net.tex", "paper_build/tables/t_pools_validation_gross.tex", "paper_build/tables/t_pools_validation_turn.tex", "paper_build/tables/t_profile.tex", "paper_build/tables/t_mech.tex", "paper_build/tables/t_snr.tex", "paper_build/tables/t_wf.tex", "paper_build/tables/t_authors_data.tex", "paper_build/tables/t_fill_inputs.tex", "paper_build/tables/t_topics.tex", "paper_build/tables/t_rebuild_steps.tex", "paper_build/tables/t_rep_problems.tex", "paper_build/tables/t_rebuild_fail.tex", "paper_build/tables/t_errata.tex", "paper_build/tables/t_replication.tex", "paper_build/tables/t_extrepl.tex", "paper_build/tables/t_inputs.tex", "paper_build/tables/t_variants.tex", "paper_build/objects.json", "results/paper_cells.csv", "results/paper_claims.csv", "results/paper_profile.csv", "results/paper_spells.csv", "results/paper_scatter.csv", "results/paper_noise.csv"]
+parents = ["oos_original_strategies", "oos_evaluate", "matched_pools", "walk_forward", "smoothed_choice", "noise_selection", "sharpe_choice", "oos_width_grid", "source_gap", "archive_replication", "replication_manuscript_archive", "paper_noise_a", "paper_noise_b", "paper_noise_c", "paper_noise_d", "paper_noise_e", "paper_noise_f", "paper_noise_g", "paper_noise_h"]
+
+[tasks.paper_figures]
+kind = "paper"
+entry = "fmbuffer.paper.figures"
+args = []
+inputs = ["results/paper_profile.csv", "results/paper_spells.csv", "results/paper_scatter.csv", "results/paper_noise.csv", "results/buffer/training_monthly.csv", "results/buffer/training_grid.csv", "results/buffer/validation_grid.csv", "results/buffer/walk_forward_choices.csv", "results/buffer/selected_width.json", "results/buffer/validation_monthly.csv", "results/oos/evaluation_monthly.csv"]
+outputs = ["paper_build/figures/figE1_grid.pdf", "paper_build/figures/figE4_sources.pdf", "paper_build/figures/figF4_wfk.pdf", "paper_build/figures/figF1_oos_paths.pdf", "paper_build/figures/timeline.pdf", "paper_build/figures/figE3_heat.pdf", "paper_build/figures/figF3_band.pdf", "paper_build/figures/figE6_gap.pdf", "paper_build/figures/figE7_profile.pdf"]
+parents = ["paper_tables_figures"]
+
+[tasks.compare]
+kind = "compare"
+entry = "fmbuffer.compare.run"
+args = []
+inputs = ["reference/paper/manifest.json", "reference/paper/claims.json", "reference/paper/prose_numbers.json", "reference/paper/tables/t_authors_data.tex", "reference/paper/tables/t_fill_inputs.tex", "reference/paper/tables/t_topics.tex", "reference/paper/tables/t_rebuild_steps.tex", "reference/paper/tables/t_rep_problems.tex", "reference/paper/tables/t_rebuild_fail.tex", "reference/paper/tables/t_oos_strategies.tex", "reference/paper/tables/t_train.tex", "reference/paper/tables/t_valid_reb.tex", "reference/paper/tables/t_oos_main.tex", "reference/paper/tables/t_oos_year.tex", "reference/paper/tables/t_robust.tex", "reference/paper/tables/t_errata.tex", "reference/paper/tables/t_replication.tex", "reference/paper/tables/t_extrepl.tex", "reference/paper/tables/t_inputs.tex", "reference/paper/tables/t_variants.tex", "reference/paper/tables/t_pool.tex", "reference/paper/tables/t_cover.tex", "reference/paper/tables/t_grid_rebuilt_validation.tex", "reference/paper/tables/t_grid_archive_training.tex", "reference/paper/tables/t_grid_archive_validation.tex", "reference/paper/tables/t_pools_training_net.tex", "reference/paper/tables/t_pools_training_gross.tex", "reference/paper/tables/t_pools_training_turn.tex", "reference/paper/tables/t_pools_validation_net.tex", "reference/paper/tables/t_pools_validation_gross.tex", "reference/paper/tables/t_pools_validation_turn.tex", "reference/paper/tables/t_sub_P43_rebuilt.tex", "reference/paper/tables/t_sub_P43_archive.tex", "reference/paper/tables/t_risk_full_rebuilt.tex", "reference/paper/tables/t_wf.tex", "reference/paper/tables/t_smooth.tex", "reference/paper/tables/t_sharpe.tex", "reference/paper/tables/t_costsel.tex", "reference/paper/tables/t_noise.tex", "reference/paper/tables/t_matched.tex", "reference/paper/tables/t_srcgap.tex", "reference/paper/tables/t_mech.tex", "reference/paper/tables/t_profile.tex", "reference/paper/tables/t_snr.tex", "reference/paper/tables/t_oos_extra.tex", "reference/paper/tables/t_oos_orig.tex", "reference/paper/tables/t_oos_levels.tex", "reference/paper/tables/t_oosgrid.tex", "results/text_numbers.json", "results/paper_claims.csv", "results/paper_cells.csv", "paper_build/tables/t_grid_rebuilt_training.tex", "paper_build/tables/t_grid_rebuilt_validation.tex", "paper_build/tables/t_grid_archive_training.tex", "paper_build/tables/t_grid_archive_validation.tex", "paper_build/tables/t_cover.tex", "paper_build/tables/t_sharpe.tex", "paper_build/tables/t_oos_orig.tex", "paper_build/tables/t_oos_extra.tex", "paper_build/tables/t_smooth.tex", "paper_build/tables/t_noise.tex", "paper_build/tables/t_pool.tex", "paper_build/tables/t_oosgrid.tex", "paper_build/tables/t_robust.tex", "paper_build/tables/t_matched.tex", "paper_build/tables/t_srcgap.tex", "paper_build/tables/t_costsel.tex", "paper_build/tables/t_train.tex", "paper_build/tables/t_valid_reb.tex", "paper_build/tables/t_oos_strategies.tex", "paper_build/tables/t_oos_main.tex", "paper_build/tables/t_oos_levels.tex", "paper_build/tables/t_oos_year.tex", "paper_build/tables/t_sub_P43_rebuilt.tex", "paper_build/tables/t_sub_P43_archive.tex", "paper_build/tables/t_risk_full_rebuilt.tex", "paper_build/tables/t_pools_training_net.tex", "paper_build/tables/t_pools_training_gross.tex", "paper_build/tables/t_pools_training_turn.tex", "paper_build/tables/t_pools_validation_net.tex", "paper_build/tables/t_pools_validation_gross.tex", "paper_build/tables/t_pools_validation_turn.tex", "paper_build/tables/t_profile.tex", "paper_build/tables/t_mech.tex", "paper_build/tables/t_snr.tex", "paper_build/tables/t_wf.tex", "paper_build/tables/t_authors_data.tex", "paper_build/tables/t_fill_inputs.tex", "paper_build/tables/t_topics.tex", "paper_build/tables/t_rebuild_steps.tex", "paper_build/tables/t_rep_problems.tex", "paper_build/tables/t_rebuild_fail.tex", "paper_build/tables/t_errata.tex", "paper_build/tables/t_replication.tex", "paper_build/tables/t_extrepl.tex", "paper_build/tables/t_inputs.tex", "paper_build/tables/t_variants.tex"]
+outputs = ["results/comparison.csv", "results/comparison_summary.json"]
+parents = ["paper_numbers"]
+
+[tasks.paper_numbers]
+kind = "paper"
+entry = "fmbuffer.paper.text_numbers"
+args = []
+inputs = ["results/paper_cells.csv", "results/paper_claims.csv"]
+outputs = ["paper_build/numbers.tex", "results/text_numbers.json", "results/typed_numbers.json"]
+parents = ["paper_tables_figures"]
+
+[tasks.paper_pdf]
+kind = "paper"
+entry = "fmbuffer.paper.build"
+args = []
+inputs = ["paper_build/tables/t_grid_rebuilt_training.tex", "paper_build/tables/t_grid_rebuilt_validation.tex", "paper_build/tables/t_grid_archive_training.tex", "paper_build/tables/t_grid_archive_validation.tex", "paper_build/tables/t_cover.tex", "paper_build/tables/t_sharpe.tex", "paper_build/tables/t_oos_orig.tex", "paper_build/tables/t_oos_extra.tex", "paper_build/tables/t_smooth.tex", "paper_build/tables/t_noise.tex", "paper_build/tables/t_pool.tex", "paper_build/tables/t_oosgrid.tex", "paper_build/tables/t_robust.tex", "paper_build/tables/t_matched.tex", "paper_build/tables/t_srcgap.tex", "paper_build/tables/t_costsel.tex", "paper_build/tables/t_train.tex", "paper_build/tables/t_valid_reb.tex", "paper_build/tables/t_oos_strategies.tex", "paper_build/tables/t_oos_main.tex", "paper_build/tables/t_oos_levels.tex", "paper_build/tables/t_oos_year.tex", "paper_build/tables/t_sub_P43_rebuilt.tex", "paper_build/tables/t_sub_P43_archive.tex", "paper_build/tables/t_risk_full_rebuilt.tex", "paper_build/tables/t_pools_training_net.tex", "paper_build/tables/t_pools_training_gross.tex", "paper_build/tables/t_pools_training_turn.tex", "paper_build/tables/t_pools_validation_net.tex", "paper_build/tables/t_pools_validation_gross.tex", "paper_build/tables/t_pools_validation_turn.tex", "paper_build/tables/t_profile.tex", "paper_build/tables/t_mech.tex", "paper_build/tables/t_snr.tex", "paper_build/tables/t_wf.tex", "paper_build/tables/t_authors_data.tex", "paper_build/tables/t_fill_inputs.tex", "paper_build/tables/t_topics.tex", "paper_build/tables/t_rebuild_steps.tex", "paper_build/tables/t_rep_problems.tex", "paper_build/tables/t_rebuild_fail.tex", "paper_build/tables/t_errata.tex", "paper_build/tables/t_replication.tex", "paper_build/tables/t_extrepl.tex", "paper_build/tables/t_inputs.tex", "paper_build/tables/t_variants.tex", "paper_build/figures/figE1_grid.pdf", "paper_build/figures/figE4_sources.pdf", "paper_build/figures/figF4_wfk.pdf", "paper_build/figures/figF1_oos_paths.pdf", "paper_build/figures/timeline.pdf", "paper_build/figures/figE3_heat.pdf", "paper_build/figures/figF3_band.pdf", "paper_build/figures/figE6_gap.pdf", "paper_build/figures/figE7_profile.pdf", "paper_build/numbers.tex", "results/text_numbers.json"]
+outputs = ["paper_build/manuscript.pdf", "paper_build/measurements.json", "paper_build/coverage.json"]
+parents = ["paper_numbers", "paper_figures"]
+
+[tasks.factor_comparison]
+kind = "compare"
+entry = "fmbuffer.factors.compare"
+args = []
+inputs = [
+  "reference/factors/panel_statistics.csv",
+  "reference/factors/agreement.csv",
+  "results/factor_agreement.csv",
+  "work/rebuilt_training_panel.csv.gz",
+  "work/rebuilt_validation_panel.csv.gz",
+  "work/rebuilt_evaluation_panel.csv.gz",
+]
+outputs = ["results/factor_comparison.csv"]
+parents = ["factor_panel_extension"]
+[tasks.rebuilt_memberships_a]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["0"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_0.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_b]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["1"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_1.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_c]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["2"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_2.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_d]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["3"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_3.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_e]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["4"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_4.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_f]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["5"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_5.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_g]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["6"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_6.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_memberships_h]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.memberships"
+args = ["7"]
+inputs = ["work/factors/annual_signals.parquet", "work/factors/daily_signals.parquet", "work/factors/distress_signals.parquet", "work/factors/holdings.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/memberships_7.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_characteristics]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["panel"]
+inputs = ["raw/public/ff3_monthly_vintage.zip", "raw/public/ff_momentum_monthly_vintage.zip", "raw/public/ff_sample_monthly.zip", "raw/wrds/base/ccm_links_full_history.csv.gz", "raw/wrds/base/compustat_annual.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/compustat_annual.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/factors/annual_signals.parquet", "work/factors/daily_statistics_0.parquet", "work/factors/daily_statistics_1.parquet", "work/factors/daily_statistics_2.parquet", "work/factors/daily_statistics_3.parquet", "work/factors/daily_statistics_4.parquet", "work/factors/daily_statistics_5.parquet", "work/factors/daily_statistics_6.parquet", "work/factors/daily_statistics_7.parquet", "work/factors/monthly_formation.parquet"]
+outputs = ["work/replication_rebuilt/characteristics.parquet"]
+parents = ["factor_panel"]
+gate = "optional"
+
+[tasks.rebuilt_characteristic_ranks]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["ranks"]
+inputs = ["work/replication_rebuilt/characteristics.parquet"]
+outputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+parents = ["rebuilt_characteristics"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_a]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "0"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_0.parquet", "work/replication_rebuilt/clusters_small_0.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_b]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "1"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_1.parquet", "work/replication_rebuilt/clusters_small_1.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_c]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "2"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_2.parquet", "work/replication_rebuilt/clusters_small_2.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_d]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "3"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_3.parquet", "work/replication_rebuilt/clusters_small_3.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_e]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "4"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_4.parquet", "work/replication_rebuilt/clusters_small_4.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_f]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "5"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_5.parquet", "work/replication_rebuilt/clusters_small_5.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_g]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "6"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_6.parquet", "work/replication_rebuilt/clusters_small_6.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_clusters_h]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.characteristics"
+args = ["clusters", "7"]
+inputs = ["work/replication_rebuilt/ranks_big.parquet", "work/replication_rebuilt/ranks_small.parquet"]
+outputs = ["work/replication_rebuilt/clusters_big_7.parquet", "work/replication_rebuilt/clusters_small_7.parquet"]
+parents = ["rebuilt_characteristic_ranks"]
+gate = "optional"
+
+[tasks.rebuilt_characteristic_momentum]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.pack"
+args = ["characteristics"]
+inputs = ["work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/clusters_big_0.parquet", "work/replication_rebuilt/clusters_big_1.parquet", "work/replication_rebuilt/clusters_big_2.parquet", "work/replication_rebuilt/clusters_big_3.parquet", "work/replication_rebuilt/clusters_big_4.parquet", "work/replication_rebuilt/clusters_big_5.parquet", "work/replication_rebuilt/clusters_big_6.parquet", "work/replication_rebuilt/clusters_big_7.parquet", "work/replication_rebuilt/clusters_small_0.parquet", "work/replication_rebuilt/clusters_small_1.parquet", "work/replication_rebuilt/clusters_small_2.parquet", "work/replication_rebuilt/clusters_small_3.parquet", "work/replication_rebuilt/clusters_small_4.parquet", "work/replication_rebuilt/clusters_small_5.parquet", "work/replication_rebuilt/clusters_small_6.parquet", "work/replication_rebuilt/clusters_small_7.parquet"]
+outputs = ["work/replication/rebuilt/inputs/characteristicmomentum.dta", "work/replication/rebuilt/inputs/characteristicmomentum_big.dta"]
+parents = ["rebuilt_clusters_a", "rebuilt_clusters_b", "rebuilt_clusters_c", "rebuilt_clusters_d", "rebuilt_clusters_e", "rebuilt_clusters_f", "rebuilt_clusters_g", "rebuilt_clusters_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_a]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["0"]
+inputs = ["raw/wrds/base/crsp_daily_part_03.csv.gz", "raw/wrds/base/crsp_daily_part_11.csv.gz", "raw/wrds/base/crsp_daily_part_19.csv.gz", "raw/wrds/base/crsp_daily_part_27.csv.gz", "raw/wrds/base/crsp_daily_part_35.csv.gz", "raw/wrds/base/crsp_daily_part_43.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_51.csv.gz", "raw/wrds/extension/crsp_daily_part_59.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_0.parquet", "work/replication_rebuilt/daily_factors_0.parquet", "work/replication_rebuilt/daily_industries_0.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_b]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["1"]
+inputs = ["raw/wrds/base/crsp_daily_part_04.csv.gz", "raw/wrds/base/crsp_daily_part_12.csv.gz", "raw/wrds/base/crsp_daily_part_20.csv.gz", "raw/wrds/base/crsp_daily_part_28.csv.gz", "raw/wrds/base/crsp_daily_part_36.csv.gz", "raw/wrds/base/crsp_daily_part_44.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_52.csv.gz", "raw/wrds/extension/crsp_daily_part_60.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_1.parquet", "work/replication_rebuilt/daily_factors_1.parquet", "work/replication_rebuilt/daily_industries_1.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_c]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["2"]
+inputs = ["raw/wrds/base/crsp_daily_part_05.csv.gz", "raw/wrds/base/crsp_daily_part_13.csv.gz", "raw/wrds/base/crsp_daily_part_21.csv.gz", "raw/wrds/base/crsp_daily_part_29.csv.gz", "raw/wrds/base/crsp_daily_part_37.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_45.csv.gz", "raw/wrds/extension/crsp_daily_part_53.csv.gz", "raw/wrds/extension/crsp_daily_part_61.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_2.parquet", "work/replication_rebuilt/daily_factors_2.parquet", "work/replication_rebuilt/daily_industries_2.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_d]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["3"]
+inputs = ["raw/wrds/base/crsp_daily_part_06.csv.gz", "raw/wrds/base/crsp_daily_part_14.csv.gz", "raw/wrds/base/crsp_daily_part_22.csv.gz", "raw/wrds/base/crsp_daily_part_30.csv.gz", "raw/wrds/base/crsp_daily_part_38.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_46.csv.gz", "raw/wrds/extension/crsp_daily_part_54.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_3.parquet", "work/replication_rebuilt/daily_factors_3.parquet", "work/replication_rebuilt/daily_industries_3.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_e]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["4"]
+inputs = ["raw/wrds/base/crsp_daily_part_07.csv.gz", "raw/wrds/base/crsp_daily_part_15.csv.gz", "raw/wrds/base/crsp_daily_part_23.csv.gz", "raw/wrds/base/crsp_daily_part_31.csv.gz", "raw/wrds/base/crsp_daily_part_39.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_47.csv.gz", "raw/wrds/extension/crsp_daily_part_55.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_4.parquet", "work/replication_rebuilt/daily_factors_4.parquet", "work/replication_rebuilt/daily_industries_4.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_f]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["5"]
+inputs = ["raw/wrds/base/crsp_daily_part_08.csv.gz", "raw/wrds/base/crsp_daily_part_16.csv.gz", "raw/wrds/base/crsp_daily_part_24.csv.gz", "raw/wrds/base/crsp_daily_part_32.csv.gz", "raw/wrds/base/crsp_daily_part_40.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_48.csv.gz", "raw/wrds/extension/crsp_daily_part_56.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_5.parquet", "work/replication_rebuilt/daily_factors_5.parquet", "work/replication_rebuilt/daily_industries_5.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_g]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["6"]
+inputs = ["raw/wrds/base/crsp_daily_part_09.csv.gz", "raw/wrds/base/crsp_daily_part_17.csv.gz", "raw/wrds/base/crsp_daily_part_25.csv.gz", "raw/wrds/base/crsp_daily_part_33.csv.gz", "raw/wrds/base/crsp_daily_part_41.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_49.csv.gz", "raw/wrds/extension/crsp_daily_part_57.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_6.parquet", "work/replication_rebuilt/daily_factors_6.parquet", "work/replication_rebuilt/daily_industries_6.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_h]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.daily"
+args = ["7"]
+inputs = ["raw/wrds/base/crsp_daily_part_10.csv.gz", "raw/wrds/base/crsp_daily_part_18.csv.gz", "raw/wrds/base/crsp_daily_part_26.csv.gz", "raw/wrds/base/crsp_daily_part_34.csv.gz", "raw/wrds/base/crsp_daily_part_42.csv.gz", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_daily_part_50.csv.gz", "raw/wrds/extension/crsp_daily_part_58.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/replication_rebuilt/characteristics.parquet", "work/replication_rebuilt/memberships_0.parquet", "work/replication_rebuilt/memberships_1.parquet", "work/replication_rebuilt/memberships_2.parquet", "work/replication_rebuilt/memberships_3.parquet", "work/replication_rebuilt/memberships_4.parquet", "work/replication_rebuilt/memberships_5.parquet", "work/replication_rebuilt/memberships_6.parquet", "work/replication_rebuilt/memberships_7.parquet"]
+outputs = ["work/replication_rebuilt/beta_daily_7.parquet", "work/replication_rebuilt/daily_factors_7.parquet", "work/replication_rebuilt/daily_industries_7.parquet"]
+parents = ["rebuilt_characteristics", "rebuilt_memberships_a", "rebuilt_memberships_b", "rebuilt_memberships_c", "rebuilt_memberships_d", "rebuilt_memberships_e", "rebuilt_memberships_f", "rebuilt_memberships_g", "rebuilt_memberships_h"]
+gate = "optional"
+
+[tasks.rebuilt_daily_inputs]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.pack"
+args = ["factors"]
+inputs = ["work/replication_rebuilt/daily_factors_0.parquet", "work/replication_rebuilt/daily_factors_1.parquet", "work/replication_rebuilt/daily_factors_2.parquet", "work/replication_rebuilt/daily_factors_3.parquet", "work/replication_rebuilt/daily_factors_4.parquet", "work/replication_rebuilt/daily_factors_5.parquet", "work/replication_rebuilt/daily_factors_6.parquet", "work/replication_rebuilt/daily_factors_7.parquet", "work/replication_rebuilt/daily_industries_0.parquet", "work/replication_rebuilt/daily_industries_1.parquet", "work/replication_rebuilt/daily_industries_2.parquet", "work/replication_rebuilt/daily_industries_3.parquet", "work/replication_rebuilt/daily_industries_4.parquet", "work/replication_rebuilt/daily_industries_5.parquet", "work/replication_rebuilt/daily_industries_6.parquet", "work/replication_rebuilt/daily_industries_7.parquet"]
+outputs = ["work/replication/rebuilt/inputs/fmfactors_daily.dta", "work/replication/rebuilt/inputs/industryreturns_daily.dta"]
+parents = ["rebuilt_daily_a", "rebuilt_daily_b", "rebuilt_daily_c", "rebuilt_daily_d", "rebuilt_daily_e", "rebuilt_daily_f", "rebuilt_daily_g", "rebuilt_daily_h"]
+gate = "optional"
+
+[tasks.rebuilt_industry_inputs]
+kind = "compute"
+entry = "fmbuffer.replication_rebuilt.industries"
+args = []
+inputs = ["raw/public/industry_codes.zip", "raw/wrds/base/crsp_monthly.csv.gz", "raw/wrds/base/monthly_history.csv.gz", "raw/wrds/base/security_history.csv.gz", "raw/wrds/extension/crsp_monthly.csv.gz", "raw/wrds/extension/security_history.csv.gz", "work/factors/annual_signals.parquet", "work/factors/industry_returns.parquet"]
+outputs = ["work/replication/rebuilt/inputs/ff49_industry_momentum.dta", "work/replication/rebuilt/inputs/industryreturns.dta", "work/replication/rebuilt/inputs/lewellenmomentum.dta"]
+parents = ["factor_panel"]
+gate = "optional"
+

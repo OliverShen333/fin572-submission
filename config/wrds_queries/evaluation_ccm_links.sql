@@ -1,0 +1,1 @@
+SELECT gvkey, linkprim, liid, linktype, lpermno, lpermco, linkdt, linkenddt FROM crsp_q_ccm.ccmxpf_lnkhist WHERE (linkdt < make_date(2026, 1, 1) OR linkdt IS NULL) AND (linkenddt >= make_date(2022, 1, 1) OR linkenddt IS NULL)

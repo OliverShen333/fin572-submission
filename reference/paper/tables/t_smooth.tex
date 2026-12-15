@@ -1,0 +1,11 @@
+\begin{tabular}{llrrcrr}
+\toprule
+Series & Rule & $k$ & \shortstack{Validation\\net diff.} & \shortstack{Validation net\\95\% HAC} & \shortstack{Changes,\\training} & \shortstack{Changes,\\validation} \\
+\midrule
+Rebuilt & Plain maximum & 9 & 10.01 & [1.66, 18.36] & 6 of 24 & 0 of 21 \\
+ & Neighbor-smoothed & 7 & 8.54 & [1.09, 15.98] & 10 of 24 & 1 of 21 \\
+\addlinespace
+Archive & Plain maximum & 5 & 3.27 & [$-$2.17, 8.70] & 3 of 24 & 1 of 21 \\
+ & Neighbor-smoothed & 7 & 5.97 & [$-$0.55, 12.50] & 3 of 24 & 3 of 21 \\
+\bottomrule
+\end{tabular}

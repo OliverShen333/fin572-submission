@@ -1,0 +1,13 @@
+\begin{tabular}{L{3.8cm}L{5.4cm}L{5.4cm}}
+\toprule
+Column & Portfolios & Return \\
+\midrule
+\texttt{factorret} & $2\times3$ sorts on size and the characteristic, value weights & The average of the two high-characteristic portfolios minus the average of the two low ones \\
+\texttt{factorret\_in} & The same sort on the characteristic demeaned within its industry & The same combination \\
+\texttt{factorret\_inh} & The portfolios of \texttt{factorret\_in} & The same combination, with each stock's return net of its industry's return \\
+\texttt{factorret\_small}, \texttt{\_small\_in}, \texttt{\_small\_inh} & The small-stock portfolios of the three versions & High minus low within small stocks \\
+\texttt{factorret\_big}, \texttt{\_big\_in}, \texttt{\_big\_inh} & The big-stock portfolios of the three versions & High minus low within big stocks \\
+\texttt{fp\_factorret}, \texttt{fp\_factorret\_in}, \texttt{fp\_factorret\_inh} & The portfolios of the three versions & Computed from the stock-level portfolio weights times the stock returns \\
+\texttt{dtype} & --- & A code for the type of sort that the characteristic allows \\
+\bottomrule
+\end{tabular}

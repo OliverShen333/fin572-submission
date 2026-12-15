@@ -1,0 +1,1181 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{threeparttable}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{chngcntr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{placeins}
+\usetikzlibrary{arrows.meta,fit}
+\usepackage[authoryear,round]{natbib}
+\usepackage{url}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Does Factor Momentum Explain Industry Momentum? A Replication and a Rank Buffer to Save Trading Cost},
+  pdfauthor={}
+}
+
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  skip=6pt
+}
+
+\setstretch{1.09}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1.2em}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textsc{Does Factor Momentum Explain Industry Momentum?}}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \fancyfoot[C]{\footnotesize\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newsavebox{\tabbox}
+\newcommand{\fitbox}[1]{\sbox{\tabbox}{#1}\ifdim\wd\tabbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\tabbox}}\else\usebox{\tabbox}\fi}
+\newcommand{\tabnote}[1]{\vspace{4pt}\par\noindent\parbox{\linewidth}{\footnotesize #1}}
+
+\title{\Large\bfseries Does Factor Momentum Explain Industry Momentum?\\A Replication and a Rank Buffer to Save Trading Cost\thanks{The code that reproduces the results of this paper is in the accompanying repository.}}
+\author{}
+\date{}
+
+\input{numbers.tex}
+\newcommand{\PaperNumber}[1]{\ifcsname paper@#1\endcsname\csname paper@#1\endcsname\else\PackageError{paper}{Missing numeric macro #1}{Run the numeric binding stage}\fi}
+\begin{document}
+\maketitle
+\thispagestyle{firstpage}
+
+\begin{abstract}
+\noindent \citet{arnott2023factor} show that factor momentum largely explains industry momentum: controlling for industry-neutral factor momentum cuts the monthly five-factor alpha of industry momentum from 0.44\% to 0.08\%. We replicate the tables and figures of the paper and of its Internet Appendix. With the authors' data and code, \PaperNumber{elphdcdggephdpoebdib} of \PaperNumber{elecggllknmnhbegagnd} printed cells match, and its conclusions on factor momentum and industry momentum reproduce. We then ask whether a rank buffer lets factor momentum trade less without a clearly lower gross return. A buffer keeps a factor on its side while it stays in a band of $k$ factors around the middle; $k=0$ is the normal strategy. On 43 factors that we rebuild from raw data, we choose $k$ on 1964--1999 (largest net gain, $k=9$) and apply it to 2000--2021 and once to 2022--2025. In validation the buffer cuts turnover by \PaperNumber{fpbeacnnneepcncmjcag}\% and saves about 3 basis points per month at 10 basis points per unit of turnover, and the gross return does not fall significantly. Out of sample the gross difference is $\PaperNumber{kmgmnnfbjlpbefoejfdn}$ basis points per month and comes mainly from 2022; 48 months have 80\% power only for effects of about 30 basis points per month, so we cannot establish a significant effect. On the same four years, the three strategies of the original paper keep a positive mean, but none is significantly different from zero.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Industries that did well last month tend to do well again, a pattern known as industry momentum \citep{moskowitz1999industries}. \citet{arnott2023factor} argue that it is not a phenomenon of its own. A factor is a long--short stock portfolio built on a characteristic such as value or profitability, and factor momentum goes long the factors that did relatively well last month and short those that did badly. Their paper asks whether this momentum in factors, and not anything specific to industries, is what industry momentum picks up.
+
+Their answer rests on four findings.
+
+First, the paper defines factor momentum and shows that known factors and ordinary stock momentum do not explain it. A factor is a long--short portfolio that buys stocks with a high value of some firm characteristic, such as cheap valuation or high profitability, and sells stocks with a low value. Each month, the strategy ranks 43 such factors on last month's return, buys the half above the middle, and sells the half below it. After controlling for the Fama--French factors and for UMD, the momentum factor of individual stocks, a positive and significant return remains. This remainder is the strategy's alpha: a passive mix of the controls would not earn it (Table 3 of the original paper).
+
+Second, factor momentum explains industry momentum, and industry momentum does not explain factor momentum. Industry momentum buys the industries that did best last month and sells those that did worst, and it has an alpha of 0.44\% per month. The authors build industry-neutral factors, which remove each industry's mean from the stock characteristic before the sort, so that each factor's legs are approximately evenly spread across industries. Once momentum in these factors is controlled for, the alpha of industry momentum falls to 0.08\% and is statistically indistinguishable from zero. In the opposite regression, momentum in the industry-neutral factors keeps a large and significant alpha (Table 4).
+
+Third, industries inherit factor momentum through their exposures to factors. An industry's exposure to a factor is its loading, the same idea as a stock's CAPM beta, but measured against value, size, profitability, and the other factors. Industries differ in their loadings, and the loadings change slowly. So when a factor keeps doing well, the industries with a positive loading on it look like winners month after month, with no news specific to the industry. Controlling for momentum in the part of industry returns that the loadings explain cuts the alpha of industry momentum from 0.45\% to 0.11\% per month in a separate test (Table 8).
+
+Fourth, stocks reverse while factors trend, and the two facts do not conflict. A strategy that weights stocks by last month's return loses 0.64\% per month, whereas the same strategy on factors earns 0.31\% (Table 11). The reason is that a stock's return has two parts: a factor part, which is what the stock earns through its loadings on the factors, and a stock-specific part, which is the rest. The factor part continues in the same direction: a stock's factor return this month predicts a positive factor return next month (a slope of 0.22). The stock-specific part persists only weakly on its own (a slope of $0.06$) and follows the factor part with the opposite sign: a high factor return this month predicts a low stock-specific return next month (a slope of $-0.19$). The factor part alone therefore trends, and the stock-specific part that follows it pulls the stock back (Table 12).
+
+The paper contains further tests, among them principal components and the role of average factor returns. Section~\ref{sec:replication} replicates all of them.
+
+The paper matters for three reasons. It answers the question that \citet{moskowitz1999industries} left open: industry momentum is not about industries but about the factors that industries load on, so industry momentum and the momentum of other portfolio characteristics appear to share one source. It places the momentum in the factors that matter economically, because in the absence of near-arbitrage only factors that explain much of the variation in returns should carry pricing effects \citep{kozak2018interpreting}, and the momentum sits in the five factor directions that explain the most. And it reconciles two facts that look incompatible: stocks reverse in the short run, yet factors trend, because the systematic and the idiosyncratic parts of a stock's return each continue their own past but predict each other negatively, a pattern close to the excess covariance of \citet{lewellen2002momentum}.
+
+The sample of the original paper ends in 2021, so the later years give additional data on which its conclusions can be checked. The first part of our extension asks whether these conclusions are still robust on 2022--2025, and whether the strategies still show some effect there: whether the three strategies of the paper, standard factor momentum, industry-neutral factor momentum, and industry momentum, still earn a positive return, and whether factor momentum still spans industry momentum but not the reverse. The second part starts from a practical question about factor momentum: it trades a lot, and the original paper does not ask what that costs. Each month the strategy ranks up to 43 factors on last month's volatility-scaled return, goes long the top half, and goes short the bottom half. We call this the normal strategy. A factor just below the middle of the ranking and a factor just above it can swap places on a small change in rank, and the strategy then flips both, although a swap that small carries little signal. How can the strategy avoid paying for such swaps? A rank buffer is one answer. It draws a band around the middle of the ranking, and a factor inside the band keeps the side it had last month. The bandwidth $k$ is the number of factors the band holds: with $k=0$ there is no band and we have the normal strategy, and a larger $k$ means fewer trades. The question is whether a buffer cuts turnover without a clearly lower gross return: the aim is to save cost, not to add return. Theory of dynamic trading points the same way: when trading is costly, an investor should move only part of the way to the target \citep{garleanu2013dynamic}, and the cost of trading changes which characteristics are worth combining \citep{demiguel2020transaction}. The risk is a slow reaction when factor performance genuinely reverses.
+
+Our results are as follows. With the authors' data and code, \PaperNumber{aigcbpejdbnlpehcflpk} of \PaperNumber{eobnfoagpieefgchpfae} printed cells match, and the conclusions of the original paper on factor momentum and industry momentum reproduce. 16 of the 26 items that we score are strict reproductions, all \PaperNumber{abahagmjhjgaplmancgj} misses are in Table 4 and leave every alpha within tolerance, and the conclusion on individual stocks (Tables 11 and 12) reproduces only in part, because the package lacks the stock panel and several inputs that we had to fill or rebuild. From raw data we rebuild \PaperNumber{mkafemjiaijcmodaipll} of the \PaperNumber{llencamjdbkcfajaddnn} standard and \PaperNumber{jbpeapjbomnehjmklocl} of the \PaperNumber{jnabfjlchbjflifnmgoi} industry-neutral factors so that they agree with the archive, which is close enough to carry the extension. On the four later years, 2022--2025, the three strategies of the original paper keep a positive mean (\PaperNumber{kleadoagpaplimhbfckl}, \PaperNumber{ahobolbjjgodcpkcmhob}, and \PaperNumber{nhnigdhnbfmokbihbiae} basis points per month), but none is significant, so the data neither confirm nor contradict that factor momentum spans industry momentum. On the factors that we rebuild from raw data, a buffer chosen on 1964--1999 ($k=9$) cuts turnover by about a fifth and saves about 3 basis points per month in 2000--2021, without a clearly lower gross return. In 2022--2025 the saved cost is \PaperNumber{iljefflgomlibojemlhk} basis points and the gross difference $\PaperNumber{ilhlcmgdpkmpoamebabj}$, so the net difference is $\PaperNumber{aafefjoniekipjfadbak}$; the loss comes mainly from 2022, and with 48 months we cannot establish a significant effect in either direction. What the evidence supports is a saving of trading cost.
+
+\section{Data and Methodology}\label{sec:data-method}
+
+This section describes the data and the methods. Section~\ref{sec:data-authors} lists what the authors give us and what we add. Section~\ref{sec:rep-method} describes how we replicate the original paper, and Section~\ref{sec:ext-method} how we run the extension. We state each assumption in the step that needs it.
+
+\subsection{Data}\label{sec:data-authors}
+
+The authors' replication package contains nine data files (Table~\ref{tab:authors-data}). The data are the monthly and daily returns of 62 candidate factors, of which the paper uses 43, in standard and industry-neutral versions; industry returns under several classifications, including the 20 Moskowitz--Grinblatt industries (MG20); the authors' own factors; and the authors' strategies on other portfolio characteristics. All of them run through 2021.
+
+The README file of the authors' package states that they downloaded the raw CRSP and Compustat data from WRDS in early 2022, that they merged the accounting data with a lag of six months after the fiscal year-end, and that the data folder holds every input of the analysis code except the Fama--French factors. The archive starts with 41 factors in 1963 and adds two in 1972. After the volatility warm-up, the common sample of the replication runs from 1964 through 2021, 689 holding months.
+
+The package does not contain everything that the code reads. The authors' README names only the Fama--French factors as missing, but the $q$-factors, the principal components, and the merged CRSP--Compustat file behind the factors are missing too. For the results on individual stocks (Tables 11 and 12 and IA Table A2) and for the simulation of IA Table A1, the stock-level inputs, a random seed, or the simulation code are also missing. We rebuild what can be rebuilt and state the assumption that we make for the rest.
+
+The package also contains four code files, which build the factors and run the tests. Their problems matter only where they change a printed number, and Section~\ref{sec:rep-code} reports them. Figure~\ref{fig:timeline} in Appendix~\ref{app:timeline} puts the samples of the replication and of the extension on one time axis.
+
+\begin{table}[!t]
+\centering
+\caption{All the Data in This Paper}\label{tab:authors-data}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.0}
+\setlength{\tabcolsep}{5pt}
+\input{ext/t_authors_data}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Panel A lists the files of the authors' replication package, with contents taken from the files and from the construction code. Panels B and C are the inputs that we add.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+
+
+\subsection{Replication Method}\label{sec:rep-method}
+
+We replicate the original paper in three steps: we fill the inputs that the package lacks, execute the authors' code on the given and the filled inputs, and rebuild the authors' factors from raw data to test whether we can reproduce the factor returns that they give us.
+
+\subsubsection{Filling the Missing Inputs}\label{sec:data-sources}
+
+The authors' regressions read an external factor file that they did not publish, and the package contains no script that builds it. The package does not contain the principal components or the $q$-factors either. We do not know which versions the authors used, so Table~\ref{tab:fill-inputs} lists each choice that we make as our assumption, with the reason for it.
+
+SMB is the one series that exists in two versions, and the choice matters. Fama and French publish SMB in two files. The three-factor file builds SMB from $2\times3$ sorts on size and book-to-market. The five-factor file averages three sets of $2\times3$ sorts, on book-to-market, profitability, and investment, so its SMB differs from the other by up to 3.53 percentage points in a month (2001), although the two series correlate 0.98 over 1963--2021. RMW and CMA exist only in the five-factor file and UMD only in the momentum file, and the market, HML, and risk-free series are identical in the files that carry them, so SMB is the only series for which we choose between two sources. The choice matters because the three-factor version reproduces many more printed cells: in Table 1 the matched cells rise from 127 to \PaperNumber{ocfgkipjgknachkdbiod} of \PaperNumber{febakccfgpgjkhibpfoj} (Appendix~\ref{app:inputs}).
+
+\begin{table}[!htbp]
+\centering
+\caption{The Choices That Fill the Missing Inputs}\label{tab:fill-inputs}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{5pt}
+\input{ext/t_fill_inputs}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} FF3 denotes the market, SMB, and HML, and FF5 denotes FF3 plus RMW and CMA, with UMD added where a table says so. Both take SMB from the three-factor file. The headers of the archived five-factor and momentum files cite the 202202 CRSP database. The other tables are reported under the rolling window, except the principal-component panels of IA Table A7 (Appendix~\ref{app:extrepl}).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsubsection{Rerunning the Authors' Analysis}\label{sec:data-check}\label{sec:data-score}
+
+We score 26 tables and figures of the original and of its Internet Appendix, one by one. Table~\ref{tab:topics} groups them by the question that they answer and lists the inputs beyond the authors' factor and industry returns. Section~\ref{sec:replication} reports the results, and Appendix~\ref{app:extrepl} lists every item with its count of matched cells.
+
+\begin{table}[!htbp]
+\centering
+\caption{The 26 Items by Question}\label{tab:topics}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{ext/t_topics}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Table and figure numbers refer to \citet{arnott2023factor} and its Internet Appendix (IA). The 26 items are Tables 1--12, Figures 1 and 2, IA Tables A1--A10, IA Figure A1, and the demeaned sort of Section 2.4 of the original.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Where the inputs are available, we execute the authors' Stata blocks and change only the file paths and the outside benchmark files. The counts of Section~\ref{sec:replication} come from these runs.
+
+We call a printed number matched when our value lies within a tolerance: 0.01 for alphas, means, betas, and correlations, 0.05 for $t$-statistics, and 0.1 percentage points for adjusted $R^2$. The tolerances are our convention, and figures are scored on the numbers stated in the text. Each item then falls into one of three classes:
+\begin{itemize}
+\item \textit{Strict reproduction:} every printed cell is within tolerance.
+\item \textit{Package or printed-table problem:} the public package lacks an input, or the package, the printed table, or its stated design disagree. Where the numbers can be reproduced, they are reproduced, closely or exactly, under the corresponding reading.
+\item \textit{Unresolved:} some cells miss, the package gives no reason, and we find no reading that reproduces them.
+\end{itemize}
+
+\subsubsection{Rebuilding the Authors' Factors from Raw Data}\label{sec:construction}
+
+We rebuild the 43 standard factors and their industry-neutral versions from raw WRDS data. The rebuild has two purposes: it tests whether we can reproduce the factor returns that the authors give us, and it supplies the factors after 2021 that the extension needs. The rebuilt series run from 1963 to 2021 (702 months), and the same pipeline extends them to 2025. We compare each rebuilt factor with the archive over the months in which both have a value, and we run the archive through the same procedures.
+
+The authors' code builds the factors from a merged CRSP--Compustat file, and from daily intermediate files for several characteristics. The package does not contain these files, so we cannot execute the code. We build the files and the portfolios ourselves from WRDS, and where the authors' code and README fix a step we follow it. Table~\ref{tab:rebuild-steps} lists the steps and says for each whether it follows the authors, differs from them, or is our assumption, with the reason. The steps cannot be matched exactly, so our series will not equal the authors' month by month. We judge them by correlation and mean gap with the archive.
+
+\begin{table}[!htbp]
+\centering
+\caption{The Steps of the Factor Rebuild}\label{tab:rebuild-steps}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{5pt}
+\input{ext/t_rebuild_steps}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Our Compustat vintage is current and reflects restatements made after the authors' download in early 2022. We cannot show that the authors used the three rules that we assume (Appendix~\ref{app:recon}).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\noindent\begin{minipage}{\linewidth}
+We say that a rebuilt factor agrees with the archive if, over the months in which both series have a value (up to 702),
+\begin{itemize}
+\item its return correlation with the archive is at least 0.95, and
+\item the absolute mean return gap is at most 10 basis points per month.
+\end{itemize}
+\end{minipage}
+\par\smallskip
+\noindent Agreement only measures how close our rebuild is to the archive. Section~\ref{sec:rep-rebuild} reports which factors agree.
+
+
+\subsection{Extension Method}\label{sec:ext-method}
+
+The extension has two parts. Section~\ref{sec:orig-method} defines the check of the original strategies on later data. The second part asks whether a rank buffer lets factor momentum trade less without a clearly lower gross return. Section~\ref{sec:signals} defines the normal strategy and the rank buffer. Section~\ref{sec:costs-inference} defines the turnover, the cost, the three differences that we report, the inference, and the rule that selects the bandwidth on the training period.
+
+\subsubsection{The Original Strategies on Later Data}\label{sec:orig-method}
+
+The sample of the original paper ends in 2021. Before the buffer, we ask whether the conclusions of the original paper are still robust on the four later years, 2022--2025 (48 months), and whether the strategies still show some effect there. We fix the rules of the original paper and choose no parameter on the later months. The strategies are standard factor momentum on the 43 standard factors, industry-neutral factor momentum on the 43 industry-neutral factors, and industry momentum on the 20 MG20 industries. The two factor momentum strategies follow the rule of Section~\ref{sec:signals} with $k=0$, and industry momentum applies the same median split on last month's return to the industry returns. The factor returns of 2022--2025 come from the pipeline of Section~\ref{sec:construction}, and the MG20 returns after 2021 are rebuilt from CRSP, because the authors' series ends in 2021 (Table~\ref{tab:oos-strategies}, notes).
+
+We report the mean monthly return and the five-factor alpha of each strategy, with six-lag HAC $t$-statistics. The purpose is to show whether each strategy still earns a positive return that the controls do not explain. The central result of the original paper is a relationship between the strategies: factor momentum spans industry momentum, and industry momentum does not span factor momentum. We test it with the reciprocal regressions of the original paper: the alpha of MG20 industry momentum on the five factors, with and without factor momentum as an additional regressor, and the alpha of each factor momentum strategy on the five factors plus MG20 industry momentum. We say that the relationship appears in a sample if the MG20 alpha, controlling for factor momentum, has a 95\% interval that contains zero, and the factor momentum alpha, controlling for MG20, has a lower limit above zero.
+
+Forty-eight months have little power, so we add two references. The minimum detectable effect is the size of a true effect that a two-sided 5\% test detects with 80\% power, given the standard error of the 48 months; it shows which effects the sample could see at all. We also repeat the regressions on the 19 four-year windows that start in each January from 2000 to 2018 and report in how many of them the relationship appears. The windows overlap, so they are not independent, and they show whether four years of data can distinguish the relationship at all.
+
+\subsubsection{Signals, Holdings, and the Rank Buffer}\label{sec:signals}
+
+The normal strategy ranks the factors each month on their volatility-scaled return, goes long the factors above the middle of the ranking, and goes short those below it. The rank buffer adds one parameter, the bandwidth $k$: a band of $k$ factors around the middle of the ranking. A factor inside the band keeps the side it had last month, whether long, short, or flat. A factor above the band goes long and a factor below it goes short. With $k=0$ there is no band, and the buffer strategy is the normal strategy. The rest of this subsection states the rule exactly.
+
+Let $r_{i,t}$ denote factor $i$'s decimal return in month $t$ under the authors' sign conventions. Each month's ranking score scales the return to a 10\% annualized volatility target using the expanding monthly standard deviation $\hat\sigma_{i,t-1}$ estimated through $t-1$ (sample standard deviation, divisor $n-1$, at least 12 observations):
+\begin{equation}\label{eq:score}
+  z_{i,t} = r_{i,t} \times \frac{0.10}{\sqrt{12}\,\hat\sigma_{i,t-1}}.
+\end{equation}
+At the end of month $t$, the normal strategy goes long all factors strictly above the cross-sectional median score and short all factors strictly below it for month $t+1$, and it assigns zero weight to a factor landing exactly on the median. Within each leg, factors are equally weighted in volatility-scaled units and then converted to raw-factor exposures using the expanding volatility through month $t$. With $n^{L}_t$ long and $n^{S}_t$ short factors, the exposure to factor $i$ in month $t+1$ is
+\begin{equation}\label{eq:weights}
+  w_{i,t+1} = \left(\frac{\mathbf 1[i\text{ long}]}{n^{L}_t} - \frac{\mathbf 1[i\text{ short}]}{n^{S}_t}\right)\frac{0.10}{\sqrt{12}\,\hat\sigma_{i,t}},
+\end{equation}
+where $\hat\sigma_{i,t}$ is the sample standard deviation (divisor $n-1$) of factor $i$'s returns through month $t$, so each leg sums to one unit in volatility-scaled space, and the strategy return is $R_{t+1}=\sum_i w_{i,t+1}\,r_{i,t+1}$. A factor is eligible at a close once it has a score, that is, after its own twelve-month volatility warm-up; the first holding month of the common sample is 1964.
+
+To implement the buffer we use a specified number of ranks rather than percentiles. At each month-end close with $N$ eligible factors, let $m=(N+1)/2$ be the median position and assign average ranks to ties. For an odd width $k$, a factor whose rank lies in the closed interval $[m-(k-1)/2,\;m+(k-1)/2]$ keeps its prior-month side; a factor ranked above the interval goes long and one ranked below goes short. The width $k=0$ is the normal strategy. Absent ties, the band holds exactly $k$ factors when $N$ is odd and $k-1$ when $N$ is even. A close with $N\le k$ uses the normal strategy. Newly eligible factors take their normal-strategy side, an ineligible factor loses its side, and long and short legs are normalized separately each month. All widths are treated alike: the width is a rank count that does not change as $N$ changes.
+
+We run each strategy once along the whole history, from 1963, and evaluate it afterwards on the training and validation months. The split therefore only separates the months used for evaluation, and the sides carry across the end of 1999.
+
+Not every factor has a return in every month: between 36 and 43 of the \PaperNumber{gngfgpkcpdalchahiabe} factors have one in a given month (Table~\ref{tab:cover}). The replication and the extension treat a missing return differently.
+\begin{itemize}
+\item In the replication, we keep the convention of the authors' code, which drops the factors with a missing holding-month return before it ranks the lagged scores. We keep it to match their published numbers.
+\item In the extension, eligibility is specified at formation time. A factor whose return is missing at a close is ineligible at that close, and an exposure that is already held in a month with a missing payoff earns zero and is not reallocated.
+\end{itemize}
+Months with a missing return are few (Appendix~\ref{app:ext-pool}).
+
+Inside the band the holding side depends on the incumbent position. Since the normal strategy leaves the median unheld, retaining an incumbent position at the median can alter exposures even when direct long-to-short flips barely change. Keeping a factor's direction specified does not freeze its raw exposure either, as volatility rescaling and leg normalization continue to shift weights each month.
+
+\subsubsection{Costs, Inference, and the Selection Rule}\label{sec:costs-inference}
+
+Turnover is half the sum of absolute monthly changes in the target raw-factor exposures, so it picks up rank changes, leg normalization, and volatility rescaling together. A linear charge of $c$ basis points per unit of turnover gives net returns:
+\begin{equation}\label{eq:turnover}
+  T_{t+1} = \frac{1}{2}\sum_{i} \lvert w_{i,t+1} - w_{i,t} \rvert,
+  \qquad
+  R_{t+1}^{\text{net}} = R_{t+1}^{\text{gross}} - \frac{c}{10{,}000}\,T_{t+1}.
+\end{equation}
+Turnover is not capped at one (Table~\ref{tab:oos-levels} gives its levels out of sample). We report three differences between the buffer and the normal strategy, in basis points per month: the gross difference, the saved cost, which is the charge $c$ times the turnover saving $\Delta T$ (normal minus buffer turnover), and the net difference, which is their sum. If the gross difference is negative and the buffer saves turnover ($\Delta T>0$), the break-even charge is $c^{*}=-\Delta^{\text{gross}}/\Delta T$ basis points. Counting the full sum of absolute changes instead of half would double the cost, the same as a charge of $2c$ here.
+
+Intervals for mean differences use \citet{newey1987simple} HAC standard errors with six lags. They do not account for the choice of width or of the factor pool.
+
+The bandwidth grid is $k\in\{0,1,3,5,\dots,25\}$ (14 values), the same for every pool and both sources. One rule picks the width: $k^{*}$ is the width with the largest mean net difference from the normal strategy on the training period, 1964--1999 (425 months), at 10 basis points per unit of turnover, with ties going to the smaller width. The net difference is the gross difference plus a mechanical saving, so the rule trades the saving against any gross loss; whether the gross difference is clearly lower is checked afterwards, on the validation and out-of-sample periods. We apply $k^{*}$ once to the validation period, 2000--2021 (264 months), and never retune it. Validation results for the other widths are descriptive. We then evaluate $k^{*}$ once on 2022--2025 (48 months; Section~\ref{sec:ext-oos}). The 10 basis points is an illustrative round charge, not an estimate of the actual cost of trading these portfolios; charges of 5 and 30 basis points serve as sensitivity checks, with the width selected again at each charge.
+
+\section{Replication}\label{sec:replication}\label{sec:rep-comparison}
+
+This section reports two results. Section~\ref{sec:rep-code} covers the replication with the authors' code and data, and Section~\ref{sec:rep-rebuild} covers the rebuild of the authors' factors from raw data.
+
+\subsection{Reproducing the Results with the Authors' Code and Data}\label{sec:rep-code}
+
+With the authors' code and data, the results of the original paper reproduce. Rerunning the Stata code on the public archive and the filled inputs of Table~\ref{tab:fill-inputs} reproduces \PaperNumber{paijghpihpkbncedjiih} of the \PaperNumber{eidpphgioednhpjcmmoa} printed cells of 14 tables, and all 12 misses are in Table 4. How much each choice of an outside input matters is in Appendix~\ref{app:inputs}. Of the 26 items that we score, 16 are strict reproductions: the alphas of the 43 factors (Table 1), industry momentum and its spanning regressions (Tables 2, 3, and 5, IA Tables A4 and A5), characteristic momentum (Table 6), the loadings of industries (Table 7), systematic industry momentum (Table 8), the principal-component results (Tables 9 and 10, IA Tables A9 and A10, and Figure 1), the volatility-targeted curves of IA Figure A1, and the sort on demeaned returns of Section 2.4. The other ten items are discussed below, and the economic conclusions of the original paper on factor momentum and industry momentum reproduce. The conclusion on individual stocks (Tables 11 and 12) reproduces only in part. Table~\ref{tab:replication} in Appendix~\ref{app:extrepl} lists the numbers of the core strategies.
+
+Table~\ref{tab:rep-problems} lists the ten items that are not strict reproductions and the reason for each. In the nine package or printed-table problems, the package lacks an input, or the code, the printed table, or its stated design disagree, and the numbers are reproduced, closely or exactly, under the reading shown wherever that is possible. Appendix~\ref{app:ten} describes each item. Table 4 is the only unresolved item, and its misses are small.
+
+\begin{table}[!htbp]
+\centering
+\caption{The Ten Items That Do Not Reproduce Strictly}\label{tab:rep-problems}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{ext/t_rep_problems}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Matched cells over printed cells. For Table 12 and IA A2, the counts are those of the baseline in which the beta window ends before the return month; with the return month included, IA A2 matches 23 of 48 cells and Panel A of Table 12 matches seven of ten.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Two items need more explanation than the table gives. In Table 4 we ran the authors' code exactly as released, on the same factor file that reproduces Table 1 and IA Table A3 in every cell, and we checked its volatility scaling and portfolios line by line. The strategy that uses the industry-neutral factors still differs from the print in \PaperNumber{jognhabkbccfbaobjkma} of the \PaperNumber{pakbpgigalhjochbmenp} cells, by at most 0.73 in $t$-statistics and 0.70 percentage points in adjusted $R^2$. Every alpha is within tolerance, so the economic pattern is the same, and we found no cause. In Table 12 and IA Table A2 the package does not contain the stock panel, so we built it from CRSP and ran the authors' code on it. The code splits each stock's return into a part explained by its exposures to the factors, which are estimated from daily returns over a three-month window, and a remainder. With the window that the original describes, which covers the three months before the month whose return is explained, the nine-factor risk share is 3.5--3.9\% where the paper prints 14.8--16.8\%. When we move the window forward by one month, so that it ends with the return month itself, the shares are 14.84\% and 16.87\% (the first figures come from the June non-micro sample and these from the monthly non-micro sample, so the two comparisons differ in the stock screen as well as in timing; Appendix~\ref{app:extrepl}), and seven of the ten entries of panel A are within printed precision. One possible reading is that the released code labels months in a way that makes its nominal window end with the return month, but we cannot confirm it, because the authors' daily file and the program that labels its months are not available. We therefore do not know which timing the authors ran.
+
+\subsection{Rebuilding the Authors' Data}\label{sec:rep-rebuild}
+
+Besides the outside factor file of Section~\ref{sec:data-sources}, the package lacks three things that we rebuilt: the principal components, the stock panel, and the 43 factors behind the archive.
+
+The principal components come from the authors' own Stata code run on the daily factors of the package. With the rolling ten-year window, the four tables that rest on them (Tables 9 and 10, IA Tables A9 and A10) match in all 214 printed cells. The Stata scores have the same sign as our Python scores in every one of the 582 months, and their magnitudes differ by at most $3.3\times10^{-6}$.
+
+We built the stock panel from the current CRSP stock files for 1963--2021, and it does not match the authors' sample. The average cross-section of panel B of Table 12 has 3,346 stocks against the printed 1,584, and the tables that use the panel reproduce only in part (Section~\ref{sec:rep-code}). We do not know whether the size of the sample drives the misses, because matching the size of the average cross-section alone does not remove them (Appendix~\ref{app:extrepl}).
+
+The rebuilt factors are close enough to the archive to carry the extension. We rebuilt the 43 standard and the 43 industry-neutral factors from raw WRDS data, and \PaperNumber{jdboneflheodcoinmibl} of the \PaperNumber{mklmggkcplfjmdhjmkkg} standard and \PaperNumber{cdnnomjkcgloiipnbejo} of the \PaperNumber{ajhancohpnllimfloegn} industry-neutral factors agree with the archive. Standard factor momentum on the rebuilt factors earns \PaperNumber{ocjiaaadlphhodfocafl}\% per month against \PaperNumber{fbpcpmaljpihlhjcgche}\% on the archive, with an alpha of \PaperNumber{kenngjemcljcghgifgbj} basis points on the five factors and UMD ($t=\PaperNumber{fcabmdaplebdilgfcmnh}$). The three standard versions that fail enter the 43-factor pool and not the 40- or 37-factor pools, and the six industry-neutral versions that fail enter only the industry-neutral strategy of Section~\ref{sec:ext-orig}; the robustness pools P40 and P37I exclude them.
+
+Table~\ref{tab:rebuild-fail} lists what we do not rebuild well, and Appendix~\ref{app:nine} describes each case. Table~\ref{tab:pool} in the appendix lists every factor.
+
+\begin{table}[!htbp]
+\centering
+\caption{What We Do Not Rebuild Well}\label{tab:rebuild-fail}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{ext/t_rebuild_fail}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} A factor agrees with the archive if the correlation is at least 0.95 and the absolute mean gap at most 10 basis points per month. The fourth row lists industry-neutral factors only; their standard versions agree. The remaining differences in all factors come from details that we cannot check: the merged CRSP--Compustat file and several daily intermediate files are not in the package, we use the current CIZ format of CRSP where the authors used the older SIZ format, and our Compustat vintage contains restatements.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\section{Extensions}\label{sec:extensions}
+
+This section has two parts. Section~\ref{sec:ext-orig} asks whether the conclusions of the original paper remain robust on the four years after its sample. The other sections ask whether a rank buffer cuts turnover without a clearly lower gross return: Section~\ref{sec:ext-train} chooses the width on the training period and checks it on the validation period, and Section~\ref{sec:ext-oos} tests the selected width once out of sample. Section~\ref{sec:robustness} tests how far the buffer result holds.
+
+\subsection{The Original Strategies on Later Data}\label{sec:ext-orig}
+
+The sample of \citet{arnott2023factor} ends in 2021. We first ask whether the conclusions of the original paper are still robust on the four later years, 2022--2025, and whether the strategies still show some effect there (Section~\ref{sec:orig-method} defines the strategies, the regressions, and the reference for judging the power). Table~\ref{tab:oos-strategies} gives the means and alphas of standard factor momentum, industry-neutral factor momentum, and MG20 industry momentum, and the reciprocal regressions on which the original relationship rests.
+
+\begin{table}[!htbp]
+\centering
+\caption{The Original Strategies, 2022--2025}\label{tab:oos-strategies}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{ext/t_oos_strategies}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Basis points per month. Replic.\ is the replication sample, 1964--2021 (689 months), on the rebuilt factors; OOS is out of sample, 48 months. MDE is the minimum detectable effect. $t$-statistics use HAC with six lags. The MDE is the size of a true effect that a two-sided 5\% test would detect with 80\% power, given the standard error observed in these 48 months; in the upper panel it refers to the mean, in the lower panel to the alpha. MG20 returns after 2021 are rebuilt from CRSP; over 1964--2021 the rebuilt strategy correlates 0.990 with the authors' series.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+All three strategies keep a positive mean, and none is distinguishable from zero. Industry-neutral factor momentum and industry momentum fall much further than standard factor momentum, which earns \PaperNumber{cncbkniomnnagagcbdhg} basis points per month against \PaperNumber{aamehlojifomlgjkfdlk} in the replication sample; this is close to the \PaperNumber{ggpihcjbnabjaekkolme} that the same strategy earned in 2000--2021, so the fall from the full-sample mean predates 2022. The reciprocal regressions show no pattern: neither the alpha of MG20 after controlling for factor momentum nor the alpha of factor momentum after controlling for MG20 is significant, so the asymmetry of the original paper neither appears nor is contradicted. The minimum detectable effects of 52 to 98 basis points exceed all the point estimates, and within 2000--2021 the asymmetric pattern appears in only 5 of 19 rolling 48-month windows for standard factor momentum and 8 of 19 for the industry-neutral version, so 48 months cannot say whether the relationship persists. In this sense the strategies of the original paper keep positive point estimates on the later data, lower than before, and the data neither confirm nor contradict that factor momentum spans industry momentum.
+
+\subsection{Choosing the Width on the Training and Validation Periods}\label{sec:ext-train}\label{sec:ext-valid}
+
+We choose the width on the training period, 1964--1999, and check it on the validation period, 2000--2021. All results use the rebuilt 43 factors and the three differences of Section~\ref{sec:costs-inference}. 
+
+A wider band saves more cost at every step but does not raise the gross return (Table~\ref{tab:ext-train}). The saved cost rises from \PaperNumber{nnkpfecpcfdlohndkago} at $k=1$ to \PaperNumber{hcnhclilcdaacnkmecea} at $k=9$ and \PaperNumber{bofhjpjakmopoilmjppn} at $k=25$, while the gross difference is negative at every width above zero ($\PaperNumber{cbhegbbcpkglcafajdei}$ at $k=9$ and $\PaperNumber{hkogjbgkcnbmgnodealk}$ at $k=25$). The net difference therefore peaks at $\PaperNumber{cehndidibobdpdhikgmp}$ at $k=9$: beyond that width the gross loss grows faster than the saving, and the rule selects $k=9$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Training Period, Rebuilt 43 Factors: Buffer Minus Normal Strategy by Bandwidth}\label{tab:ext-train}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_train}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 1964--1999 (425 months). Differences between buffer and normal strategy in basis points per month. Saved cost is 10 basis points times the turnover saving. The row in bold is the width the selection rule picks. The normal strategy earns \PaperNumber{ghchmoldfjfmjjgfccpb} basis points gross and \PaperNumber{pohabapfodjmaimfpoic} net per month. Intervals are HAC with six lags and do not account for the choice of $k$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The evidence for $k=9$ is weak. The net difference of $\PaperNumber{emghlkckclfecagoldjl}$ has a 95\% interval of $[\PaperNumber{gjajoaackfmoddkdnkif},\,\PaperNumber{ejgookpmklcgolnlkdal}]$ and the gross difference of $\PaperNumber{cagehbhmlglmmphgakne}$ one of $[\PaperNumber{nkbebcpdhaimfdnlcgok},\,\PaperNumber{fikidfndammgdojfnlhb}]$. The curve is jumpy: the net difference is $\PaperNumber{caonagejplmollgpcibd}$ at $k=5$, $\PaperNumber{pjhkaifoakdlabflpoii}$ at $k=7$, $\PaperNumber{immkddlpldfalocacook}$ at $k=11$, $\PaperNumber{enoaohblligeblnnbnil}$ at $k=13$, and negative from $k=15$ on, so widths of 5 to 9 form a steadier zone and the exact peak is partly chance.
+
+We select $k=9$, the width with the largest training net difference, and take it to the validation period without retuning.
+
+We then ran the same grid on the validation period (Figure~\ref{fig:ext-grid}). At $k=9$ the saved cost is again about 3 basis points (\PaperNumber{idnobnlbcofmnaepllmh}) and turnover falls by \PaperNumber{iiilbijgkpiobcnegoil}\% (bootstrap interval \PaperNumber{omnhdkedofpcohefachh}\% to \PaperNumber{ikinocjamnfenoofbaij}\%), close to the \PaperNumber{agnbcefbaeliddoiikgk}\% in training, because the reduction depends on how often ranks cross the middle, which changes little over time. The net difference is positive at every width of 3 or more and the gross difference is positive from $k=3$ to $k=17$, but this rests on the gross gains of two episodes (Section~\ref{sec:ext-time}). We therefore read widths of 5 to 9 as suitable in both periods, since the saved cost is steady there and the gross difference is small with an interval that contains zero, and we do not read the maximum at $k=13$.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figE1_grid.pdf}
+\caption{Buffer Minus Normal Strategy by Bandwidth, Rebuilt 43 Factors. Gross difference, saved cost at 10 basis points per unit of turnover, and net difference in basis points per month by bandwidth $k$. The shaded band is the 95\% HAC interval of the net difference. The dotted line marks $k=9$, the width selected on the training period. Panel~A is the training period (1964--1999) and Panel~B the validation period (2000--2021).}\label{fig:ext-grid}
+\end{figure}
+
+In validation the saved cost carries the evidence, and the gross difference does not (Table~\ref{tab:ext-valid}). The selected width saves \PaperNumber{dldmehngoeefihhiaonb} basis points per month. The gross difference is $\PaperNumber{hhngppgifofedoljnbce}$ ($[\PaperNumber{bffhkmiglamiamddkhoc},\,\PaperNumber{mebknnopbnhacdlfgfmn}]$ with HAC), large against the normal strategy's \PaperNumber{mkdcakmoiikffkikofjd}, but it comes from two periods: $\PaperNumber{ocodbpemahomlbjgglad}$ in the 2000s and $\PaperNumber{ifjmcglpijncfkophhhp}$ in 2020--2021, against values between $\PaperNumber{hkhcjkknpllogcdicbbj}$ and $\PaperNumber{pcciaplgfpnbonopliai}$ in the five other sub-periods (Section~\ref{sec:ext-time}). A gain that appears in two episodes is not a stable property of the buffer, so we do not credit it with a gain. The net difference of $\PaperNumber{kicglpkmldcdjoakplfc}$ ($[\PaperNumber{hbebnbnelfgefpokhdoh},\,\PaperNumber{bdnlbifmkdnoindifmle}]$) contains this gross difference, and only its \PaperNumber{fgafkjikomepemgidnbl} saved cost depends on the cost model and not on the episodes.
+
+Around $k=9$, the buffer therefore saves cost in both periods, and the gross difference shows no significant loss in either one: its interval contains zero in training and in validation. This is our reason for taking $k=9$ to the out-of-sample test.
+
+\begin{table}[!htbp]
+\centering
+\caption{The Selected Width $k=9$ on the Training and Validation Periods, Rebuilt 43 Factors}\label{tab:ext-valid}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_valid_reb}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy in basis points per month at 10 basis points per unit of one-way turnover. The normal strategy earns \PaperNumber{gcphbhoihnaemoakkoaf} and \PaperNumber{oifkaocappghbmbpchdh} basis points gross in the two periods. Intervals are 95\% HAC with six lags, and in training they do not account for the choice of $k$. Bootstrap intervals in validation: gross $[\PaperNumber{mkniibdhneacklhibjjj},\,\PaperNumber{bkcckfipppoihbnjhago}]$, net $[\PaperNumber{npebmnnfialpignggggp},\,\PaperNumber{clnnfknniddcdkfjkimi}]$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Out of Sample, 2022--2025}\label{sec:ext-oos}
+
+After the validation, we run the selected width $k=9$ once on 2022--2025 (48 months). The evaluation fixes the width, the pool, the source, and the cost, and the selection step reads no month after 2021 (Appendix~\ref{app:ext-oosproto}).
+
+Out of sample the net difference is $\PaperNumber{hbgehfjjppiplbfdcmjg}$ basis points per month ($[\PaperNumber{djplblfnkfkjbcmgijnp},\,\PaperNumber{jgpjgfbilppghjiblgef}]$ with HAC), the gross difference $\PaperNumber{nodcpambdpfhnnfmgpnj}$ ($[\PaperNumber{jpjbjfbbeahlnnhfcmgg},\,\PaperNumber{fhdkdjkdjgmnihmjekkk}]$), and the saved cost $\PaperNumber{kehpeldnepngdjbpeleo}$ ($[\PaperNumber{neoonbjdmnleedhoibmg},\,\PaperNumber{fblacgjkpjfdebigkopc}]$) (Table~\ref{tab:oos-main}). One-way turnover falls by \PaperNumber{ldchgjjedapohjenidhf}\%, from \PaperNumber{giehjhmahelbnanjgdoh} to \PaperNumber{kmiaebbbapcndnpgmjfl} per month. The buffer saves cost, as in validation. The buffer earned less than the normal strategy, but with 48 months this tells us little: the loss is not distinguishable from zero, so we cannot call it a real loss, but we cannot rule one out either; the same holds for the positive gross difference of validation. The normal strategy earns \PaperNumber{mcnkgjamgmllfclcekdm} basis points gross in these years, so the lower end of the gross interval, $\PaperNumber{gofgjohcimifbhhkfpan}$, is 68\% of it.
+
+\begin{table}[!htbp]
+\centering
+\caption{Out of Sample, 2022--2025: Buffer ($k=9$) Minus Normal Strategy}\label{tab:oos-main}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_oos_main}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 48 months, rebuilt 43 factors, selected width $k=9$, 10 basis points per unit of one-way turnover. Differences in basis points per month, except turnover, which is in units of exposure per month. Intervals are 95\% HAC with six lags and 95\% circular block bootstrap with six-month blocks. The minimum detectable effect is the size of a true mean difference that a two-sided 5\% test would detect with 80\% power, given the standard error observed in these 48 months. It describes this sample and is not a power calculation made before the run.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The out-of-sample months cannot settle whether the buffer lowers the gross return clearly. A difference would have to be about 30 basis points per month to be detected with 80\% power on 48 months, ten times the saved cost, and the out-of-sample interval of the net difference contains the validation estimate. One year drives the result: the net difference is $\PaperNumber{mkhehbogbpjcdijialoe}$ in 2022, when the normal strategy earned \PaperNumber{dnknlpmlegjclpenioen} basis points gross per month and the buffer \PaperNumber{jpfliabmelbcgldlkodd}, and it is $\PaperNumber{jofehkigdepgmcabfmbo}$, $\PaperNumber{ipldkmoinchingeklhgm}$, and $\PaperNumber{lefmpniafekeoalgioee}$ in the three years after (Table~\ref{tab:oos-year}), so the average mixes years of opposite sign. Panel~B of Figure~\ref{fig:oos-paths} shows that the cumulative loss of these months is small against the validation path in Panel~A. The descriptive checks, such as other widths, other costs, and a pool without the two factors whose daily Fama--French input changes vintage in 2022, do not change this picture (Appendix~\ref{app:ext-oosextra}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Out of Sample, Year by Year}\label{tab:oos-year}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_oos_year}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer ($k=9$) minus normal strategy in basis points per month, averaged over the 12 months of each year, at 10 basis points per unit of turnover. Turnover change is relative to the normal strategy's turnover in the same year.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/figF1_oos_paths.pdf}
+\caption{Cumulative Net Difference Between Buffer and Normal Strategy, Validation and Out of Sample. Running sum of the monthly net difference in basis points for $k=9$ on the rebuilt 43 factors. Panel~A runs from 2000 to 2025 and the dotted line indicates the evaluation boundary, the start of the out-of-sample period. Panel~B shows the out-of-sample months only; the sum is zero before 2022, so its first point already contains the January return. 2022 is also the month in which the daily Fama--French input changes vintage. Strategy sides and volatility scales carry on from the earlier months without a reset.}\label{fig:oos-paths}
+\end{figure}
+
+\section{Robustness and Limitations}\label{sec:robustness}
+
+This section tests how far the extension's result holds and states its limits. Section~\ref{sec:ext-time} asks whether the saving is stable over time. Section~\ref{sec:ext-band} asks who is in the band. Section~\ref{sec:ext-source} asks what changes with the authors' archive, other factor pools and the cost. Section~\ref{sec:rob-limits} states the limits of the evidence.
+
+\subsection{Is the Saving Stable over Time?}\label{sec:ext-time}
+
+The saved cost is steady across seven sub-periods, because the turnover that the buffer saves depends only on how often factor ranks cross the middle (Figure~\ref{fig:ext-heat}). At $k=9$ it lies between \PaperNumber{jekpcbfhgpadecebnkkb} and \PaperNumber{hjbdcfehcipkjcmaedpc} basis points per month in all seven. The gross difference, in contrast, is small in five of them and large only in the 2000s ($\PaperNumber{agnlofigibjlhdidkmin}$) and 2020--2021 ($\PaperNumber{anpllnpodfkfjnopfkpf}$), so it shows no stable gain or loss of the buffer. The net difference is positive in six of the seven periods; the exception is $\PaperNumber{phbhlmpmelipgiboibhf}$ in the 1970s.
+
+The 2000s and 2020--2021 carry most of the validation gross difference of \PaperNumber{bbdefaoemhoohnbcchoo}, so the gross gain is episodic and we do not read it as a property of the buffer.
+
+Over all widths, the saved cost rises with width in every period, from about 0.5 at $k=1$ to 7 to 11 at $k=25$. The gross difference is negative for wide bands in the 1960s ($\PaperNumber{fgmkopnbgejeaiomoddh}$ at $k=17$ to $\PaperNumber{pfggdnfonddgbdipbenj}$ at $k=25$) and in the 1990s ($\PaperNumber{ghaplllkoofmaepiblbk}$ to $\PaperNumber{jmffkpppilcfkdehomoc}$ for $k\ge17$), because a band of 17 or more ranks holds 40\% (at $k=17$) to 58\% (at $k=25$) of the 43 factors and may keep positions that have gone stale. The positive values at wide bands in the 2000s and in 2020--2021 come from the same two episodes as above, and we do not read them as a gain.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figE3_heat.pdf}
+\caption{Buffer Minus Normal Strategy by Period and Bandwidth, Rebuilt 43 Factors. Each cell is the mean difference in basis points per month for one period (rows) and one bandwidth $k$ (columns). Panel~A shows the gross difference, Panel~B the saved cost at 10 basis points per unit of turnover, and Panel~C the net difference. The last two rows of each panel are the training period (1964--1999) and the validation period (2000--2021); the line separates them from the sub-periods. In Panels~A and C, color runs from blue (negative) to red (positive), symmetric around zero; in Panel~B, which is never negative, it runs from light yellow (zero) to dark red.}\label{fig:ext-heat}
+\end{figure}
+
+\subsection{Who Is in the Band?}\label{sec:ext-band}
+
+The band holds different factors from month to month (Figure~\ref{fig:ext-band}). At $k=9$ over 1964--2021 (689 months), a factor in the band at one close is in it at the next with probability 24.0\%, and a stay lasts about \PaperNumber{dkeknfiibipfbkcomhki} months on average. No factor is in the band much more or less often than another: the share of months lies between 12\% and 31\% across the 43 factors, around the \PaperNumber{jnppdcnmfeibacjcbjnj}\% that nine places out of 43 would give if every factor were equally likely to be there. So the buffer does not hold a specified set of factors.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figF3_band.pdf}
+\caption{Who Is in the Band at $k=9$. Rebuilt 43 factors, 1964--2021 (689 months). Panel~A shows the share of all stays in the band by length in months in a row (the last bar collects eight months and more). Panel~B shows, for each of the 43 factors sorted by the share of months in the band, from low to high, that share. The dotted line is \PaperNumber{ohamojambhhbmklakcfh} of \PaperNumber{gfojefpaipdeaaphnfke}, the share if every factor were in the band equally often.}\label{fig:ext-band}
+\end{figure}
+
+The buffer therefore mainly stops the flips of factors near the median, and a factor that moves far across the line is traded as before. The short stays suggest this, and we do not test it directly. Turnover falls by about 20\% and not by half, so most of the trading stays. A wider band would stop more flips and save more cost, but it also holds stale positions longer, and the gross difference at wide bands is negative in training and out of sample (Section~\ref{sec:ext-train} and Appendix~\ref{app:ext-oosgrid}).
+
+\subsection{Other Inputs and Settings}\label{sec:ext-source}\label{sec:rob-pool}
+
+This section varies three inputs of the main result: the source of the factor returns, the set of factors, and the cost charge. The source is our rebuild or the authors' archive, and we use the archive as a check because our rebuild differs from it. The set of factors is the pool: P43 is the 43 standard factors, P40 the 40 standard factors that agree with the archive, and P37I the 37 industry-neutral factors that agree with it (Appendix~\ref{app:ext-pool}). The two smaller pools leave out the factors that we rebuild poorly; we chose them after the fact, from the agreement over the full sample, so they are robustness checks and not tradable rules. The charge of 10 basis points per unit of turnover is illustrative, so we also try 5 and 30.
+
+The result is robust to all three, but the exact width is not. On both sources the buffer's net difference is positive over widths 5 to 9 in training and in validation, and the training gross difference is small there (Figure~\ref{fig:ext-sources}). The two sources select different widths, 9 on our series and 5 on the archive, because each training curve is a flat plateau: the selected width beats its neighbors by only a few basis points, about the size of its standard error. What we can rely on is therefore the plateau and not the exact peak. At the archive's own choice of $k=5$ the validation net difference is smaller than at $k=9$ ($\PaperNumber{fafdnghokbpemnhkgepd}$ against $\PaperNumber{pgoibpllndklbbmikfgc}$ at $k=9$ on the same archive; Table~\ref{tab:grid-arc-va}) but still positive.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figE4_sources.pdf}
+\caption{Buffer Minus Normal Strategy by Bandwidth in Both Sources. Gross difference (left) and net difference (right) in basis points per month by bandwidth $k$ for our rebuilt 43 factors and the authors' archive of the same 43 factors, on the training period 1964--1999 (top) and the validation period 2000--2021 (bottom). The open markers in the net panels show the width that each source selects on its own training period ($k=9$ rebuilt, $k=5$ archive).}\label{fig:ext-sources}
+\end{figure}
+
+Why do two sources that differ so little in the data give different results for the buffer? The reason is that the buffer result is a difference between two strategies, and this difference is small against the noise in the returns. Every rebuilt factor in P40 correlates at least 0.95 with the archive, yet the two sources put about three of the 43 factors on opposite sides each month, which is enough to lower the correlation of the difference series to between 0.6 and 0.8. Adding random noise of the observed size to the archive reproduces these correlations, and we found no coding or alignment error (Appendix~\ref{app:ext-gap}). Small differences in the data therefore move the peak but not the plateau.
+
+The saving also survives the other pools and charges (Table~\ref{tab:robust}). The saved cost is positive in every setting and the net difference is positive in all ten, and no setting shows a clear loss of gross return, although the intervals are too wide to exclude a small one. What changes is the width: a higher charge makes a wider band worthwhile, so on the rebuilt series the rule selects $k=15$ at 30 basis points, and the industry-neutral pool selects $k=13$ and cuts turnover most (the archive selects $k=17$ at 30 basis points and $k=9$ for the industry-neutral pool).
+
+\begin{table}[!htbp]
+\centering
+\caption{The Selection Rule Under Alternative Settings: Training and Validation}\label{tab:robust}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\fitbox{\input{ext/t_robust}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy in basis points per month. In each row the width $k$ is chosen on the training period (1964--1999) with the selection rule of Section~\ref{sec:costs-inference} and then applied unchanged to the validation period (2000--2021). The training columns are therefore in sample, and the net difference at $k$ is the largest of the grid by construction; the validation columns are the held-out result. Costs are 10 basis points per unit of turnover unless the row names another charge; the cost rows select the width again at that charge. Intervals are 95\% HAC with six lags.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Limits of the Evidence}\label{sec:rob-limits}
+
+The evidence has four limits.
+
+The first is the amount of data. A strategy that trades once a month has few observations: the 425 training months give the buffer's gross difference an interval of several basis points ($[\PaperNumber{lkjnlfghplbdbhlagpdd},\,\PaperNumber{jolhmkjipohbgognomkn}]$), and the 264 validation months one of $[\PaperNumber{lbahieicbcpfojafjdli},\,\PaperNumber{donjlacdicomjdihjidk}]$, against a saving of about 3. The out-of-sample period has only 48 months, which have 80\% power only for effects of about 30 basis points per month, so no small difference can be established there. The data therefore support the saving and cannot show whether the gross return is lower or higher by a few basis points. The check of the original strategies in Section~\ref{sec:ext-orig} faces the same limit. For the same reason the exact best width moves with the sample and the data source (width 9 against width 5), although both sources favor widths of 5 to 9.
+
+The second is the rebuilt factor data. We do not reproduce all of the authors' factors: three standard factors and six industry-neutral versions do not agree with the archive, and the others agree with the archive only at a correlation of 0.95 or higher, which still puts about three of the 43 factors on opposite sides each month (Section~\ref{sec:ext-source}). The merged inputs of the authors are not available, so errors in our rebuild cannot be ruled out, and the results hold for our rebuilt series.
+
+The third is that the factors are treated one by one, as in the original paper. Different factors can hold the same stock, and trades in opposite directions in different factors can be netted at the stock level. Netting would lower the realized trading of both the normal strategy and the buffer, and we do not take it into account. Turnover is measured on target factor exposures, and the cost charge of 5, 10, and 30 basis points per unit is illustrative: it leaves out bid--ask spreads, market impact, short-sale fees, and financing costs, and portfolio drift and rebalancing inside each factor.
+
+The fourth is the small number of factors. The cross-section holds only 43 factors, and a band of nine places holds about a fifth of them, so the sides of a few factors near the median decide the result. A change of one or two places in the ranking of these factors changes the buffer's holdings and the width that maximizes the training net difference, which makes the result unstable at the edge of the band.
+
+\section{Investment Implications}\label{sec:implications}
+
+The central result of \citet{arnott2023factor} changes what an investor should expect from industry momentum. Industry momentum, with a five-factor alpha of 0.44\% per month, largely follows from factor momentum: once momentum in the industry-neutral factors is controlled for, the alpha falls to 0.08\%, and industries inherit the pattern through their loadings on the factors. An investor who wants exposure to industry momentum should therefore think about the factors that drive it and not about industries alone. Industry momentum is the momentum of the factor exposures that the industries carry, so the investor can decompose it into these factor components, decide which of them to hold, and build the position from the factors instead of buying last month's winning industries. Conversely, an investor who holds factor momentum already holds much of the exposure that an industry momentum sleeve offers, and a manager who runs both sleeves should check their combined factor exposures before treating them as independent sources of return.
+
+The paper also tells an investor how to read short-term stock momentum. A strategy that weights stocks by last month's return loses 0.64\% per month, whereas the same strategy on factors earns 0.31\%. The two results do not conflict, because a stock's return has a systematic part, which the stock earns through its loadings on the factors, and a stock-specific part. The systematic part continues in the direction of the previous month: a high factor return this month predicts a high factor return next month, with a slope of 0.22. The stock-specific part persists only weakly on its own (slope 0.06) and is predicted negatively by the systematic part: a high factor return this month predicts a low stock-specific return next month, with a slope of $-0.19$. An investor who trades short-term stock momentum should therefore expect the systematic part of a stock's return to continue at the same horizon, and a high systematic return to be followed by a lower stock-specific return, so that the net result is reversal, as the loss of 0.64\% shows. These are the estimates of the original paper; our reconstruction of its stock-level regressions does not reproduce the mechanism coefficients (Appendix~\ref{app:extrepl}).
+
+The rank buffer gives an investor a way to save execution cost in the part of the ranking where the signal is weak. A factor near the middle of the ranking plausibly has a weak signal, which we do not test: a small change in its rank decides whether the normal strategy holds it long or short, and the strategy trades it on each small change of rank. The buffer keeps the previous side of such a factor and trades in full the factors that are far from the middle. On the rebuilt 43 factors a band of nine ranks lowers one-way turnover by \PaperNumber{gmfgonfipamfaidpknfi}\% in training, \PaperNumber{aliocmghkjboglffkdmh}\% in validation, and \PaperNumber{nbgofmnfpcnaehmeiiik}\% out of sample, which is about one fifth. At an illustrative charge of 10 basis points per unit of turnover this saves \PaperNumber{jdhbefjiapolbgiondlp} basis points per month in validation and \PaperNumber{cnmjpcffonbbncnfpkic} out of sample, and between \PaperNumber{jeojpjdiglenaaopkjem} and \PaperNumber{aifphcagingpnkhemgjn} in every historical sub-period. The modeled saving rises in proportion to the charge, so it is larger for an investor with high execution costs and small for one with very low costs; it is a saving from the lower turnover of the target factor exposures, not a measured net gain.
+
+\section{Conclusion}\label{sec:conclusion}
+
+We replicate \citet{arnott2023factor}, check its conclusions on later data, and extend it with a rank buffer. With the authors' data and code, \PaperNumber{ecgbalakldgkfbdgidmh} of the \PaperNumber{kjgmpmabdgngdbklbbfa} printed cells match, and its conclusions on factor momentum and industry momentum hold. We also rebuild the authors' factors from raw data: \PaperNumber{cjlchenfkglipbgkodhp} of the \PaperNumber{fmhiodmckiieedlaichg} standard factors and \PaperNumber{mhpaakonabemlhkgpjgo} of the \PaperNumber{bmlplifhkkeeogbodinj} industry-neutral factors agree with the archive.
+
+On the four years after the original sample, 2022--2025, the three strategies of the original paper keep a positive mean (\PaperNumber{pjomadhiijfehlkllpjm}, \PaperNumber{gbmemfphfnkalpjabaml}, and \PaperNumber{ppochlkalpkcpbpbbjak} basis points per month for standard factor momentum, industry-neutral factor momentum, and industry momentum), but none is significant, and 48 months have 80\% power only for effects of 52 to 98 basis points. The data therefore neither confirm nor contradict that factor momentum spans industry momentum.
+
+The extension asks whether a rank buffer lets factor momentum trade less without a clearly lower gross return. On the rebuilt factors, the width $k=9$, chosen on 1964--1999, lowers one-way turnover by about 21\% and saves about 3 basis points per month at 10 basis points per unit of turnover. On the training and the validation period the gross difference between buffer and normal strategy is not significantly different from zero ($\PaperNumber{ldabobfajffdfdennhgb}$, $[\PaperNumber{fdmnlmkkbeoagnndceeh},\,\PaperNumber{beagjdijbenlagbahond}]$, and $\PaperNumber{kmmgppgpbkmafbgbiioc}$, $[\PaperNumber{pjjadnlnbmjnnkmdgihj},\,\PaperNumber{mkbgdafpkigofodokafg}]$ basis points per month), so neither estimate of the gross difference can be told apart from zero, against a saving of about 3 basis points. In 2022--2025 the gross difference is $\PaperNumber{bdhpbnihmakohoigonkj}$ basis points per month, a loss that is large relative to the saving. But the loss is concentrated in 2022, and the noise is large: the interval $[\PaperNumber{ljnnhlfnaphoaedenloe},\,\PaperNumber{kopdmfmmgdpepokcinje}]$ is wide, and 48 months have 80\% power only for effects of about 30 basis points per month. We therefore cannot say that this loss is a significant effect. Taken together, the buffer lowers turnover by about a fifth and saves about 3 basis points per month, and the data show no loss of gross return that we can tell apart from zero, although they cannot rule out a loss.
+
+The limits in Section~\ref{sec:rob-limits} point to four directions. A longer history, or markets other than the United States such as China's A-share market, Japan, and Korea, would give more observations and show whether the conclusions of the authors hold outside the United States. Realized costs from stock-level holdings would show how much of the factor-level saving survives netting and drift. A larger set of factors, built from raw data, would show whether the choice of the width becomes more stable and the buffer more effective. A cost-aware rebalancing rule, with rank-conditional expected returns and a portfolio-level risk budget, would replace the single band by a trade-off between signal and cost.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\subsection*{Data Sources}
+\begin{itemize}
+\item Arnott, Kalesnik, and Linnainmaa. Replication data and code for ``Factor Momentum.'' Harvard Dataverse, archive through 2021. \href{https://doi.org/10.7910/DVN/M8XUF0}{Replication archive} (\url{https://doi.org/10.7910/DVN/M8XUF0}).
+\item Kenneth R. French Data Library. Monthly Fama--French five factors and momentum. The replication uses the three-factor file archived by the Internet Archive in 2022 and the five-factor and momentum files archived in 2022 (five-factor and momentum file headers: 202202 CRSP); the extension regressions use a later download of the same files through 2021, not the archived file of the replication, extended with the official WRDS observations for 2022--2025 (Appendix~\ref{app:ext-oosproto}). The daily factors used by two extension factors come from the 2022 archive up to 2021, and from the official WRDS file from 2022. The files are available at the \href{https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html}{Kenneth R. French Data Library website}.
+\item Hou, Mo, Xue, and Zhang. Monthly $q$-factors, global-q.org library \citep{hou2021augmented}. The replication uses the original 2020 release (\texttt{q5\_factors\_monthly\_2020.csv}); the extension does not use this file.
+\item CRSP US Stock and Index Databases and Compustat North America, accessed through WRDS. Project extraction completed the recorded extraction, and the 2022--2025 extension was extracted separately in 2026. Input inventory, SQL records, and checksums are documented in the project's data directory; access to the underlying licensed inputs is required for reconstruction.
+\end{itemize}
+
+\clearpage
+\appendix
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
+\renewcommand{\thetable}{\thesection\arabic{table}}
+\renewcommand{\thefigure}{\thesection\arabic{figure}}
+
+\noindent{\large\bfseries Contents of the Appendix}\par\medskip
+\noindent\textbf{Appendix \ref{app:empirical}. Replication: Additional Analysis}\dotfill\pageref{app:empirical}\par\smallskip
+\noindent\hspace{1.5em}\ref{app:ten}\hspace{0.7em}The Ten Items That Do Not Reproduce Strictly\dotfill\pageref{app:ten}\par
+\noindent\hspace{1.5em}\ref{app:extrepl}\hspace{0.7em}Inventory of the 26 Items and the Core Strategies\dotfill\pageref{app:extrepl}\par
+\noindent\hspace{1.5em}\ref{app:inputs}\hspace{0.7em}How the Outside Inputs Affect the Match\dotfill\pageref{app:inputs}\par
+\noindent\hspace{1.5em}\ref{app:variants}\hspace{0.7em}The Variants of the Factor Returns in the Authors' Archive\dotfill\pageref{app:variants}\par
+\noindent\hspace{1.5em}\ref{app:recon}\hspace{0.7em}Factor Reconstruction and Agreement with the Archive\dotfill\pageref{app:recon}\par
+\noindent\hspace{1.5em}\ref{app:nine}\hspace{0.7em}The Factor Versions That Do Not Agree with the Archive\dotfill\pageref{app:nine}\par
+\noindent\hspace{1.5em}\ref{app:ext-pool}\hspace{0.7em}The 43 Factors, the Pools, and Their Coverage\dotfill\pageref{app:ext-pool}\par
+\noindent\hspace{1.5em}\ref{app:timeline}\hspace{0.7em}The Samples on One Time Axis\dotfill\pageref{app:timeline}\par
+\medskip
+\noindent\textbf{Appendix \ref{app:ext}. Extension: Additional Results}\dotfill\pageref{app:ext}\par\smallskip
+\noindent\hspace{1.5em}\ref{app:ext-grid}\hspace{0.7em}Full Training and Validation Grids\dotfill\pageref{app:ext-grid}\par
+\noindent\hspace{1.5em}\ref{app:ext-sub}\hspace{0.7em}Sub-Period Grids\dotfill\pageref{app:ext-sub}\par
+\noindent\hspace{1.5em}\ref{app:ext-risk}\hspace{0.7em}Risk and Alpha by Period\dotfill\pageref{app:ext-risk}\par
+\noindent\hspace{1.5em}\ref{app:ext-verification}\hspace{0.7em}Selection Rule, Bootstrap File, and verification\dotfill\pageref{app:ext-verification}\par
+\noindent\hspace{1.5em}\ref{app:ext-wf}\hspace{0.7em}Walk-Forward Selection\dotfill\pageref{app:ext-wf}\par
+\noindent\hspace{1.5em}\ref{app:ext-smooth}\hspace{0.7em}Neighbor-Smoothed Choice of the Width\dotfill\pageref{app:ext-smooth}\par
+\noindent\hspace{1.5em}\ref{app:ext-sharpe}\hspace{0.7em}Choice by Sharpe Ratio\dotfill\pageref{app:ext-sharpe}\par
+\noindent\hspace{1.5em}\ref{app:ext-costsel}\hspace{0.7em}Cost Sensitivity of the Chosen Width\dotfill\pageref{app:ext-costsel}\par
+\noindent\hspace{1.5em}\ref{app:ext-noise}\hspace{0.7em}Noise Experiment on the Chosen Width\dotfill\pageref{app:ext-noise}\par
+\noindent\hspace{1.5em}\ref{app:ext-matched}\hspace{0.7em}Matched Sample and Source Gaps\dotfill\pageref{app:ext-matched}\par
+\noindent\hspace{1.5em}\ref{app:ext-gap}\hspace{0.7em}Gap Investigation\dotfill\pageref{app:ext-gap}\par
+\noindent\hspace{1.5em}\ref{app:ext-oosproto}\hspace{0.7em}Design and Data of the Out-of-Sample Run\dotfill\pageref{app:ext-oosproto}\par
+\noindent\hspace{1.5em}\ref{app:ext-oosextra}\hspace{0.7em}Descriptive Checks of the Out-of-Sample Run\dotfill\pageref{app:ext-oosextra}\par
+\noindent\hspace{1.5em}\ref{app:ext-oosgrid}\hspace{0.7em}Width Grid on 2022--2025\dotfill\pageref{app:ext-oosgrid}\par
+\medskip
+\bigskip
+
+\section{Replication: Additional Analysis}\label{app:empirical}
+
+\subsection{The Ten Items That Do Not Reproduce Strictly}\label{app:ten}
+
+The long searches behind some items follow in the later subsections of this appendix.
+
+\textbf{IA Table A3 (package problem).} The table reports the five-factor alphas of the 43 standard and 43 industry-neutral factors, and its heading describes a model with the market, SMB, HML, RMW, and CMA. The do-file reads \texttt{mktrf smb hml rmw cma umd} (line 124), but the regressions at lines 126--127 use \texttt{mktrf smb hml cma umd}: they leave out \texttt{rmw} and add \texttt{umd}. We ran both versions. Run as written, the code reproduces all 82 printed alphas and all 82 printed $t$-statistics, and run as a five-factor model it reproduces 8 of the alphas and 3 of the $t$-statistics. The printed table therefore follows the code and not its description.
+
+\textbf{IA Table A6, column 3 (package problem).} The column regresses the 12-month time-series factor momentum return on the $q$-factors. The third regression of the block (line 587) takes the cross-sectional strategy \texttt{csfmom1} as its dependent variable, whereas the other regressions of the block use \texttt{tsmom1}. On the printed sample of 648 months, the code as written gives an alpha of 0.695 ($t=6.19$) and an adjusted $R^2$ of 3.71\%, which match the printed 0.70, 6.19, and 3.7. With \texttt{tsmom1} the alpha is 0.278 ($t=4.51$) and the adjusted $R^2$ 6.39\%. The print again follows the code as written.
+
+\begin{table}[!htbp]
+\centering
+\caption{Printed Appendix Values Against Two Readings of the Authors' Code}\label{tab:errata}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_errata}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Panel~A compares our alphas and conventional OLS $t$-statistics with the values printed on pages IA7--IA8, for the cells the authors print. ``Code as written'' regresses on \texttt{mktrf smb hml cma umd}; ``Stated model'' regresses on \texttt{mktrf smb hml rmw cma}. Gaps are absolute differences. Panel~B compares with page IA10; the sample is 1967--2020 (648 months, original 2020 $q$-factor file), and ``Stated model'' is the correct \texttt{tsmom1} regression. The 2021 release, run on its own 660 months, gives 0.663 ($t=5.91$) and 0.271 ($t=4.43$); cut to the same 648 months it also passes the four printed values, so the printed values alone do not prove which release the authors used. We use the 2020 file because it yields their 648 months without truncation.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+We infer from the closeness of fit that the printed values come from the code as written: all 164 printed cells of IA Table A3, and the four printed values of IA Table A6, column 3, fall within tolerance. The inference rests on agreement alone, since we do not have the authors' output files. The PC panels of IA Table A7 and the text of Figure 2 are treated with the other principal-component results in Appendix~\ref{app:extrepl}.
+
+\textbf{IA Table A7, panels C and D (package problem).} The panels control systematic industry momentum for the first principal components. The public code reads the files of rolling-window principal components, and it matches \PaperNumber{hlgbbfimbjenpkloeoae} of the \PaperNumber{kbekaoinijggoifhcboj} printed cells (\PaperNumber{hhepjnfgmliojmiebkep} of \PaperNumber{ccnlkjffdappmghgoclp} in panel C, \PaperNumber{nlgckgdklgjjaaneipdj} of \PaperNumber{ebpijlkogelclmgamlfo} in panel D). When we replace only those two inputs by the expanding-window components of the authors' standard version, with the baseline row of panel D taken from the full-sample industry strategy, all 88 cells match, and an independent execute of the return and regression chain gives the same result. The print therefore follows the expanding window, and the code reads the rolling one. Tables 9 and 10 and IA Tables A9 and A10 reproduce with the rolling window and stay with it.
+
+\textbf{IA Table A8 (package problem).} The table prints the same values as Table 9 in every cell. The code run with an expanding window matches none of the 59 cells, whereas the rolling-window chain matches Table 9 in all 59. We read IA Table A8 as a printed repeat of Table 9, and we cannot say which version the authors intended.
+
+\textbf{Figure 2 (package problem).} The figure plots the $t$-statistic of the alpha against the number of principal components. Our curve, with the rolling window and the three-factor SMB, agrees with the printed line at the points where its kinks can be read: at 2, 3, 4, and 5 factors it is about 2.59, 0.12, 0.54, and 0.02. At 7 and 10 factors our curve gives $\PaperNumber{moabcmicabmpeinipjli}$ and \PaperNumber{jecedoknbfheichlcepa}, and we do not claim that these two points agree with the printed line. The text of the original states $t=1.33$ for the first three components, whereas the printed figure shows about 0.1 at three factors and our value is 0.118 (0.983 with the expanding window). Lines 1664--1665 of the authors' code comment out the rolling-window file and read the expanding-window one, whereas the figure block reads the rolling-window file. Neither window gives 1.33, and neither do the two branches that the authors comment out, which give $t=-0.025$ and $0.934$ with the rolling window. The text and the figure of the original disagree, and the curve reproduces.
+
+\textbf{Table 12 (package problem).} The table splits stock returns into a part explained by the factors and a remainder, and runs lead--lag regressions on the two parts. The package does not contain the stock panel, so we built it from the current CRSP stock files for 1963--2021 with the filters that we can read in the code (common stock, US-incorporated, listed on the NYSE, AMEX, or Nasdaq), and ran the authors' Stata code on it with their daily and monthly factors. With the beta window that the original describes, which ends in the month before the return is explained, 1 of the 40 cells matches. The systematic share of the variance is 0.8--1.5\% in every model of panel A against the printed 4.6--16.8\%, the average cross-section of panel B has 3,346 stocks against the printed 1,584, and the coefficients on lagged idiosyncratic returns differ in size and in some columns in sign. When the three-month daily beta window includes the return month, the results come close to the print: seven of the ten entries of panel A are within printed precision, and the nine-factor shares are 14.84\% and 16.87\% against 14.8\% and 16.8\%. We do not know which timing the authors ran, because the original daily file and the program that labels its months are not available. The printed table has a second inconsistency: the coefficients of panel B do not add up as the code implies, since the code estimates all six columns on one sample and defines the remainder as the return minus the systematic part. In print, column 1 differs from the sum of columns 3 and 5 by 0.02 for the lagged return, and column 2 differs from the sum of columns 4 and 6 by $-0.13$ for the lagged systematic return and by 0.04 for the lagged remainder, which is more than two-decimal rounding allows.
+
+\textbf{IA Table A2 (package problem).} The table regresses industry momentum on a nine-factor systematic stock momentum strategy and back, and it uses the same stock inputs as Table 12. With the beta window that ends before the return month, 3 of the 48 cells match: the alpha of the stock strategy on five factors is 2.60\% per month ($t=9.49$) against 3.10\% (13.62), and the industry alpha in the reverse regression is $-0.006\%$ against $-0.24\%$. When the window includes the return month, 23 of the 48 cells are within printed precision, with a largest alpha gap of 0.0196 percentage points per month.
+
+\textbf{Table 4 (unresolved).} The table regresses the strategies on each other to see which spans which. We ran the authors' code exactly as released. The factor file that we use reproduces the 86 cells of Table 1 for the industry-neutral factors and the 82 alphas of IA Table A3 as the code writes it, and we reran the volatility scaling and the portfolios of the strategy line by line, so that the rebuilt portfolios equal those of the code run value by value. Still, \PaperNumber{hikinmpnfhfkjglhdbbl} of the \PaperNumber{cjjboikddepfacbgklnj} cells differ, all in the five columns that involve the industry-neutral strategy. They are five adjusted $R^2$ values (for example 70.70 against 71.4, with a largest gap of 0.70 percentage points), four $t$-statistics on strategy coefficients (for example 38.96 against 39.69, with a largest gap of 0.73), two alpha $t$-statistics (1.43 against 1.34 and 1.26 against 1.19), and one industry coefficient (0.63997 against 0.65, just outside the tolerance). Every alpha is within tolerance, the alpha of the strategy itself (0.588 against 0.59) matches, and the other four columns match in all 16 cells. We excluded other volatility scalings, sorting on the standard-version signal, ties in the median split, compounding of daily returns, dropping the months with missing \texttt{amihud} returns, dropping subsets of factors, and swapping each of the 43 factors back to its standard version, and none of them reproduces the three affected statistics. We have not identified the cause of the remaining gap.
+
+\textbf{Table 11 (package problem).} The table decomposes the autocovariance of the returns of industries, factors, and individual stocks. The six point estimates of the industry row match. The factor row depends on five months in which \texttt{amihud} is missing (1976 and four months in 2018--2021). The authors' code carries the missing values through and leaves 572 effective months, while filling them with zeros gives 0.370 and 0.328 against the printed 0.38 and 0.31, so no single treatment matches both. The standard errors come from a bootstrap, and a larger bootstrap of 5,000 draws brings four of the standard errors that miss within tolerance. The row of individual stocks is a bootstrap of 100 samples of 2,000 stocks, and the authors give no seed. It matches 3 of its 12 cells. The own covariance is negative and the cross covariance positive, as printed, and the total is $-0.655$ against $-0.64$. The table matches 21 of 36 cells.
+
+\textbf{IA Table A1 (package problem).} The table reports a simulation of how factor momentum transmits to industries. The package does not contain its simulation code, and the text of the Internet Appendix uses $\sigma^2$ for two different quantities in one sentence. Smaller values of the industry-specific shock variance narrow the gap to the printed numbers, but nothing in the package confirms them, so we report the simulation qualitatively and do not count a choice of parameters as a replication. The item matches 8 of 30 cells.
+
+\subsection{Inventory of the 26 Items and the Core Strategies}\label{app:extrepl}
+
+\begin{table}[!htb]
+\centering
+\caption{Replication of Historical Returns and Spanning Alphas}\label{tab:replication}
+\begin{threeparttable}
+\input{ext/t_replication}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 1964--2021 (689 months). Published values come from Tables~3 and~4 of \citet{arnott2023factor}. The reported column reports six-lag HAC $t$-statistics; the conventional $t$-statistic of the authors' code for standard factor momentum is 5.95. The FF5 regressors come from the rebuilt external factor file of Section~\ref{sec:data-sources} (SMB from the three-factor file; RMW and CMA from the five-factor file archived in 2022). Dashes denote means not reported in the published Table~3 comparison.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+We execute the other tables and figures of \citet{arnott2023factor} and of its Internet Appendix on the authors' public archive, with data through 2021 (Table~\ref{tab:extrepl}). A printed number counts as matched when our value lies within a predefined matching tolerance: 0.01 for alphas, means, betas, and correlations, 0.05 for $t$-statistics, and 0.1 percentage points for adjusted $R^2$. In this appendix, ``median split'' is the rule of the original paper of going long above and short below the median, which is the normal strategy of Section~\ref{sec:signals}. These tolerances are our convention and in some cells are wider than rounding to the printed digits, so a match means agreement within them and not identity after rounding. Each row falls into one of three classes: strict reproduction; replication-package or printed-table problem, in which the public package lacks an input or the public package, the printed table, or its stated design are shown to disagree, and, where the numbers can be reproduced, they are reproduced, closely or exactly, under the corresponding reading; or unresolved. Of the 26 rows, 16 are strict reproductions, 9 are package or printed-table problems, and 1 is unresolved.
+
+Where the necessary inputs are available, we reran the supplied Stata blocks with substitutions of file paths and external benchmark files; the reconstruction of missing inputs and the exceptions are described below. The authors' regressions read an external factor file (\texttt{fffactors.dta}, and \texttt{fffactors\_2021dec.dta} for the sample through 2021) that the authors did not publish and the replication package does not contain; it holds the market excess return, SMB, HML, the risk-free rate, RMW, CMA, and UMD. We rebuilt it from 2022 archives of the French data library, which we retrieved from the Internet Archive: \texttt{mktrf}, \texttt{smb}, \texttt{hml}, and \texttt{rf} from the three-factor file (archived 27 2022), \texttt{rmw} and \texttt{cma} from the five-factor file (31 2022), and \texttt{umd} from the momentum file (31 2022). The five-factor and momentum file headers state that they were built from the 202202 CRSP database. We use the SMB of the three-factor file ($2\times3$ sorts on size and book-to-market) and not that of the five-factor file. The two SMB series differ by up to 3.53 percentage points in a month (2001) and correlate 0.98 over 1963 to 2021, while the market, HML, and risk-free series are identical in the two files. Rebuilt this way, the file gives \PaperNumber{phbmdpkhgacpbpnoappj} of \PaperNumber{pciimnbiocanggjegeah} matched cells. The authors did not publish their file, but the three-factor SMB reproduces the printed cells best and is the definition that belongs to the three-factor model of Table 1, but this does not show which file the authors used. The $q$-factor columns use the original 2020 release of the monthly file of the global-q.org library (\texttt{q5\_factors\_monthly\_2020.csv}, 1967--2020, 648 months). Tables 3 and IA A6 are the only printed tables that use it, and their $q$-factor columns are scored on those 648 months. For every statistic that uses only the authors' data, Stata and our Python code differ by at most about $10^{-7}$ in absolute value, which is the precision of Stata's default \texttt{float} storage. The counts in Table~\ref{tab:extrepl} come from the Stata run.
+
+\begin{table}[!htbp]
+\centering
+\caption{Replication Inventory for \citet{arnott2023factor} and Its Internet Appendix}\label{tab:extrepl}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{4pt}
+\input{ext/t_extrepl}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} ``Matched'' counts printed cells within tolerance over printed cells, and ``Strict'' means that every printed cell is within tolerance, which is our standard and not the original paper's. ``Package'' marks a row in which the public package lacks an input or disagrees with the printed table or its stated design, and ``Unresolved'' a row with misses for which we found no reason. For Figure 2 the two counts are the numbers stated in the text and the readable points of the curve. For Table 12 and IA A2 the counts are the baseline in which the beta window ends before the return month; with the return month included they are 7 of 10 and 23 of 48. In Table 3 and IA A6 the $q$-factor column is scored on the 648 months of the printed sample. For IA A7 the count covers panels A and B (88 cells) and the PC panels C and D (88 cells, expanding-window PCs; the rolling-window PCs read by the public code match \PaperNumber{donlofmghipnggmajhai} of \PaperNumber{ckhjnfmehgnnfbkiakjo}). IA denotes the authors' Internet Appendix; Table~\ref{tab:errata} documents IA A3 and A6.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Among the direct-return statistics that use only the authors' return data, with no external benchmark and no principal components, all printed cells match: \PaperNumber{bafblffkpiponheodlgo} of \PaperNumber{gnkdbklmfnldkapgaign}, covering the strategy means in Tables 2, A4, and A5, the Table 6 Panel B correlations, and Table 7. Across the 14 tables of the original that we execute against the rebuilt external factor file (Tables 1--6, 8--10, IA Tables A4, A5, A7 panels A and B, A9, and A10), \PaperNumber{llnamehcdmedkcebabhb} of the \PaperNumber{gajhnajnhcklpbklmopl} printed cells match, and all 12 misses are in Table 4 (Appendix~\ref{app:ten}). Adding IA Table A3 as the code writes it (\PaperNumber{hpbnmhajkmcallkciief} of \PaperNumber{ailojekgdfnibidednhc}) and IA Table A6 under the convention of Appendix~\ref{app:ten} (\PaperNumber{dlpcijljekjghnikmonc} of \PaperNumber{cccnhpkpghpjnbnfkkni}) gives \PaperNumber{clhokaanpadhdnghbkdh} of \PaperNumber{aimflmjdhmdojnfibaac} cells. Table 6 has one further point. The authors' Stata code starts the sample in 196308 (701 months), while a Python calculation starting in 196307 has 702 months; the Stata run matches \PaperNumber{chmbfdjlnmfppfppmbke} of \PaperNumber{ihcbekcehnmeliegmamp} cells. The authors' own factor files are a separate path from the external factor file: the monthly file \texttt{fm\_monthlyfactors3.dta} and its daily counterpart \texttt{fm\_dailyfactors3.dta} supply the factors behind the beta estimates and the daily strategies, and only their \texttt{mktrf} and \texttt{rf} are French series (the correlation with the 2022 files is above 0.9999), whereas \texttt{smb}, \texttt{hml}, \texttt{rmw}, and \texttt{cma} are constructed by the authors. Over 1963 to 2021 their correlations with the corresponding rebuilt French series are 0.997 for \texttt{smb}, 0.992 for \texttt{hml}, and 0.990 for \texttt{rmw}. These files do not enter the regressions on the external factors. The raw \texttt{cma} series has a correlation of $-0.98$ with French CMA. The authors' cleaning code flips the sign of the underlying asset-growth series, after which the correlation is $+0.98$, and the cleaned series is exactly the negative of the raw one. The negative sign is therefore a sign convention of the authors' own asset-growth factor and not an error, although the series still differs from French's (mean absolute difference 0.28 percentage points per month after the sign flip).
+
+The principal-component results (Tables 9 and 10, IA Tables A9 and A10, Figure 2, and the PC panels of IA Table A7) are the largest group. The package does not contain the authors' principal-component files (\texttt{pcfactors*.dta}), so we cannot compare our components with the saved originals. We rebuilt them by running the authors' own code in Stata 18.0 on the public data, and spot checks of the loadings in Stata 16.1 and 18.0 agree. The Stata scores have the same sign as our Python scores in every month (all 43 components, 582 months, 197307 to 202112), and their magnitudes differ by at most $3.3\times10^{-6}$. We chose the computation convention (the authors' code with a rolling ten-year window) using Table 9 only, and report the other tables under that convention, with the exception of the PC panels of IA Table A7 described below.
+
+The remaining differences are unidentified; we excluded the paths listed here. The checked per-stock regression step agrees exactly: for 100 stocks, the authors' per-stock \texttt{statsby} regressions run directly in Stata reproduce our betas value by value, and the authors' two original-format factor files, downloaded again from their archive, equal the factor inputs we used in every column and have the same missing values. The daily factors compound to the monthly ones with correlations above 0.996, with no sign reversal or month shift. Switching to the FIZ-format (FIZ) CRSP stock files for the full history does not resolve the discrepancies: they give a similar pattern (1 of 12 cells in Table 11, 1 of 40 in Table 12, 3 of 48 in IA Table A2; the current-format files give 3 of 12 in Table 11, which uses no betas or factors). Matching the average cross-section size alone does not resolve them either. The code of the authors contains a size screen, but in a different block that builds the principal-component sample, and its definition is unpublished. A June NYSE 20\% size cutoff, one reading of the authors' \texttt{size\_cat>1} whose generation is unpublished, gives an average cross-section of 1,582.16 stocks against the printed 1,584, so the printed sample is not recovered exactly; with it the systematic share is only 3.5\% and the coefficient on the stock's own lagged idiosyncratic return is still negative, and among the variants that use only information through the formation month none matches more than 3 of 40 cells of Table 12. Fixing the sample and checking the factor files value by value did not change this, and the commented-out branches of the Figure 2 block were checked as well (above). A price screen and trimming of extreme systematic returns raise the nine-factor Fama--MacBeth risk share only to 3.53\% and 3.62\%, the own-lag idiosyncratic coefficient stays negative, and single 12- or 60-month beta windows do not resolve it; these variants are mechanism experiments and are not claimed to be the authors' procedure. Requiring a link to Compustat, a complete estimation window, 60 months of history, or restricting the exchanges does not produce 1,584 stocks either. One further point concerns the package. The authors' code for this block joins the stock panel to \texttt{fm\_monthly.dta}, but the same block writes only \texttt{fm\_monthly\_small.dta}, and \texttt{fm\_monthly.dta} is written earlier as an industry table without stock identifiers. The code as released therefore refers to a file it does not generate at this step, and we cannot recover its input from the package; we join the panel of eligible monthly stock observations instead.
+
+A second point is a feature of the printed table itself. Panel B of Table 12 does not satisfy the coefficient additivity that the authors' public code implies. The code (F2827 and F2838) estimates all six columns on the same sample and defines the residual return as the return minus the systematic return, so column 1 should equal the sum of columns 3 and 5, and column 2 the sum of columns 4 and 6, term by term. In print the gaps are 0.02 for the lagged return (columns 1, 3, and 5), $-0.13$ for the lagged systematic return, and 0.04 for the lagged residual return (columns 2, 4, and 6), all larger than the 0.015 that two-decimal rounding allows; we re-extracted the table from page 3065 of the published PDF and the printed numbers are as we report them. This does not show a single cause: the columns may rest on different samples or intermediate states. It does mean that no sample screen or beta window can reproduce all six printed columns under the public code's common sample and residual definition.
+
+Conditional reconstruction with the return month in the beta window. Among the implementations examined, estimates close to the published stock-level results arise when the three-month daily beta window includes the return month being evaluated. Windows ending in the preceding month do not reproduce Table 12: in the pre-event specifications we tested (windows of 3, 6, 12, 24, and 60 months, with shrinkage and winsorized variants), the nine-factor systematic share is 3.54\% (Fama--MacBeth) and 3.90\% (pooled) with the three-month window and the June non-micro sample, and 7.2--7.7\% pooled with 24 months, against the printed 14.8\% and 16.8\%. This pattern is consistent with a formation-month label mismatch in the released code. The formation-month classification is saved before the monthly labels are rolled forward (C996 and C1097--C1101 in our line-numbered extracts), and the daily-return path merges on the daily file's own \texttt{yyyymm} (C1118--C1123 and F2499--F2508); if that field is the previous formation month, the nominal window $t-3,\dots,t-1$ covers the actual months $t-2,\dots,t$. As descriptive support, in the first five trading days of a month the returns of the 43 factor names (standard and industry-neutral versions) are more highly correlated with the portfolio formed in the previous month than with the same-month portfolio, and so are eight of the nine model inputs; we report no test. The original daily file and the program that creates its month label are not available, so we cannot identify the timing convention used for the published estimates. The reconstruction with the return month in the window uses information from the month being evaluated, and we use it only to show how the printed numbers could have been constructed.
+
+This is a conditional approximation and not an exact replication, and each figure below belongs to one named branch and sample; they are not one implementation. In Table 12 Panel A (monthly non-micro sample), seven of the ten entries are within printed precision, with a largest gap of 0.14 percentage points (CAPM pooled); the nine-factor entries of this branch are 14.84\% (Fama--MacBeth) and 16.87\% (pooled), two different statistics, against the printed 14.8\% and 16.8\%, while the pre-event values of the June non-micro sample are 3.54\% and 3.90\%, so printed values and our reconstructed values are reported separately. In Panel B (annual upstream non-micro sample, lagged-slope residual) 10 of 30 cells match and the average cross-section is 1,582.58 stocks against 1,584; this residual definition is a diagnostic that improves columns 5 and 6 and is not the literal implementation of the public code, and the $t$-statistics of column 6 remain far apart ($-27.77$ against $-25.65$ and 17.98 against 19.70). In IA Table A2 (full sample), 23 of the 48 cells are within printed precision, with a largest alpha gap of 0.0196 percentage points per month, a largest $t$ gap of 0.0641, and a largest $R^2$ gap of 0.19 percentage points. The printed Panel B coefficients also violate the residual identity above, so timing is not the only difference between the printed table and the public code. The counts of 1 of 40 and 3 of 48 reported earlier belong to the pre-event baseline. The conditional counts use half a unit of the last printed digit (0.005 for alphas, coefficients, and $t$-statistics, 0.05 for $N$ and $R^2$), whereas the counts in Table~\ref{tab:extrepl} use the tolerances stated above, and 7 of 10 refers to Panel A only while 1 of 40 covers all of Table 12; the two are not comparable. Table 12 and IA Table A2 are therefore classified as package or printed-table problems: the printed design (a beta window ending before the return month) and the numbers are not reproduced together, and the numbers are approximately reproduced when the window includes the return month, with the timing convention actually used unidentified. The printed Panel B of Table 12 also violates the identity of the public code, which is an inconsistency of the printed table itself. The original conclusions are not contradicted: under the pre-event specifications the qualitative findings of IA Table A2 below hold. The individual-stock row of Table 11, which uses no betas, is not affected and its residual is not attributed to the label.
+
+In the reported non-micro, pre-event beta specifications, systematic stock momentum keeps a positive and significant alpha in IA Table A2 and the residual alpha of industry momentum after adding it is not significant: with the three-month window and the annual non-micro sample, the nine-factor strategy has an FF5 alpha of 2.34\% per month ($t=9.30$), and the industry momentum alpha after adding it is $-0.01\%$ ($t=-0.17$). This supports the two qualitative findings but does not validate the risk shares, or the mechanism coefficients of the original Table 12. As a single-simulation demonstration of the mechanism, nine randomly permuted synthetic factors give a pooled adjusted $R^2$ of about 8.5\% on a specified sample when the return month enters the beta window, against about zero before; we do not use it as an estimate of any bias in the published table.
+
+\subsection{How the Outside Inputs Affect the Match}\label{sec:rep-inputs}\label{app:inputs}
+
+Section~\ref{sec:data-sources} gives a reason for each outside input, such as the archive date closest to the end of the original sample, and the number of printed cells that each version reproduces is a further check on those choices. Table~\ref{tab:inputs} compares three choices on the same 14 tables and 966 printed cells. Replacing the current files by the 2022 archives raises the matched cells from 706 to 830. Taking SMB and the risk-free rate from the three-factor file and the $q$-factors from the original 2020 release raises them to 954. The gain is largest in Table 1, a regression on the three-factor model, where the matched cells rise from 127 to \PaperNumber{kbahefldpmmfhojjhdga} of \PaperNumber{bmlibgllpaepkdnklkkj} once SMB comes from the three-factor file. The rolling ten-year window of the principal components reproduces all 59 printed cells of Table 9, which is why we keep it for the other principal-component tables. We choose among a few discrete versions of public files, and we fit no parameter to the printed numbers. The counts do not decide the choice alone: the three-factor SMB, for example, is also the definition that belongs to the three-factor model of Table 1. They show which choice fits the printed numbers best, and they do not show which files the authors used.
+
+\begin{table}[!htbp]
+\centering
+\caption{Matched Cells under Three Choices of the Outside Inputs}\label{tab:inputs}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{5pt}
+\input{ext/t_inputs}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Matched cells of 966 printed cells in the 14 tables that we execute against the outside factor file (Tables 1--6, 8--10, IA Tables A4, A5, A7 panels A and B, A9, and A10), with the authors' Stata code, the same tolerances, and the same sample. Choice C is the one used in the rest of the paper. Choices A and B come from our earlier reruns.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{The Variants of the Factor Returns in the Authors' Archive}\label{app:variants}
+
+Each factor in \texttt{fmfactors} comes in several versions, which the construction code of the authors defines (Table~\ref{tab:variants}). The paper uses the standard version, \texttt{factorret}, and the industry-neutral version, \texttt{factorret\_in}. The file \texttt{fmfactors\_daily} holds these two versions only.
+
+\begin{table}[!htbp]
+\centering
+\caption{The Variants of the Factor Return in \texttt{fmfactors}}\label{tab:variants}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{5pt}
+\input{ext/t_variants}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Source: the construction code of the authors. Factors that are themselves based on size combine the six portfolios in a different way in the code.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Factor Reconstruction and Agreement with the Archive}\label{app:recon}
+
+The rebuilt factor returns come from a sequence of uniform changes that we tested one at a time against the authors' archive. Each change was kept only if it raised the number of factors that agree with the archive (a correlation of at least 0.95 and an absolute mean gap of at most 10 basis points per month over all months in which both series have a value; Section~\ref{sec:construction}) without making a factor that agreed before disagree. The starting point, a first rebuild without the two rules below passed 39 standard and 24 industry-neutral factors. Merging a Compustat annual record only if the CRSP--Compustat link is valid on the fiscal year-end date raised the industry-neutral count to 36 and left the standard count at 39. Setting a missing inventory item to zero raised the counts to 40 and 37. The median correlation of the 43 industry-neutral factors rose from 0.957 to 0.972. Changing the way the link is judged (on the date the data become available, only liquidity-class links, or only primary links), requiring lagged records from the same Compustat firm, or other book-equity definitions gave fewer passes, or lost factors that had passed.
+
+The link rule works because of extreme ratios. A firm's first CRSP year can be matched to annual records from before the link began, with a tiny denominator and a huge growth ratio. Because the industry mean includes the firm itself, one extreme value raises the industry mean, lowers the demeaned score of the other firms in the industry, and can move them toward the bottom 30\% of the sort, which hardly affects a standard factor sorted on the whole market. This explains why standard factors correlate at 0.99 while the same factors, industry-neutral, correlated at only 0.64 to 0.80 before the link rule. We cannot show that the authors used this rule, because their merged file is unpublished. As a check on the portfolio step, we ran the authors' own Stata portfolio code on the reported signals of all 34 annual factors; its correlation with our implementation differs by less than 0.002 for every factor, and the number of factors that pass is identical.
+
+Three standard factors still fail: \texttt{gkm\_voldist} (\PaperNumber{eojgdpkhcogedbfipmlb}), \texttt{chs\_distress} (\PaperNumber{cjklbdbdemiehcilcpkd}), and \texttt{qmj} (\PaperNumber{jkiojhbmdbhdfmjblaie}). The first two rest on unpublished precomputed fields in the authors' code. Six industry-neutral factors fail: \texttt{gkm\_voldist} (\PaperNumber{idfkgpcpgagnooggikjf}), \texttt{chs\_distress} (\PaperNumber{hfpkdflnccimbiplnece}), \texttt{returnonequity} (\PaperNumber{dgbfbplegammmhjoblin}), \texttt{qmj} (\PaperNumber{hfbfeocojmbnchpkkagp}), \texttt{ffprofitability} (\PaperNumber{kgpbhfhpnaodoljgldcf}), and \texttt{sustainablegrowth} (\PaperNumber{mhlaoimpnglkdagphjil}). \texttt{returnonequity}, \texttt{ffprofitability}, and \texttt{sustainablegrowth} have book equity in the denominator, and their disagreement is concentrated in a few years in which a few stocks have a very small or negative equity; we do not know the cause. Table~\ref{tab:pool} gives the correlation and mean gap of every factor, and the three failing standard factors enter the 43-factor pool and not the 40- or 37-factor pools.
+
+\subsection{The Factor Versions That Do Not Agree with the Archive}\label{app:nine}
+
+Three standard and six industry-neutral factor versions do not agree with the archive, that is, six factors in all, because \texttt{chs\_distress}, \texttt{gkm\_voldist}, and \texttt{qmj} fail in both versions. A version agrees if the correlation is at least 0.95 and the absolute mean gap at most 10 basis points per month (Section~\ref{sec:construction}). Table~\ref{tab:pool} gives the figures of every factor.
+
+\textbf{\texttt{chs\_distress}} (correlation \PaperNumber{igdlljeejmipkgppeoai} standard, \PaperNumber{hflllchlkcdpkhcgbfmj} industry-neutral; mean gap $\PaperNumber{fjcdaacemoehimaefllc}$ basis points). The factor sorts stocks on a measure of the risk of financial distress. The authors' code does not compute it. It reads a precomputed field of the merged file that is not published, and a comment in the code shows that the authors were unsure of the version of the measure that they used. Our first annual and quarterly twelve-month versions had correlations below 0.95 in 2015--2021. A later exploratory variant, which uses annual net income without dividing it by four, reaches a correlation of 0.9625 and a mean gap of 3.08 basis points over the full sample. That variant does not identify the horizon or the winsorization that the authors used, and the rebuilt series does not use it.
+
+\textbf{\texttt{gkm\_voldist}} (\PaperNumber{hkdbaagmoocdnndnfola} standard, \PaperNumber{oialjkblhognklhipnkp} industry-neutral; mean gap \PaperNumber{geacdpcfbgmkipgklfma} basis points). The factor sorts stocks on where the volume of the last days falls in the distribution of earlier daily volumes. The authors' code merges it from a volume file that is not published. We ranked one-day volumes and five-day averages against daily or comparable observations, and we also tried ten non-overlapping weeks, days with positive volume and an observed return, dollar volume instead of shares, and turnover over twelve months. The version in the rebuild has a correlation of 0.716. The best exploratory result over the full sample, with standardized five-day dollar volume, reaches 0.945 and falls just short of 0.95. The reference period and the filters of the authors' file are unknown.
+
+\textbf{\texttt{qmj}} (\PaperNumber{enmnkbmggnfmbhgobmpd} standard, \PaperNumber{npchkldblmidiegkadli} industry-neutral; mean gap $\PaperNumber{eihjgkjkaboagpnnkohg}$ basis points). The factor is a quality-minus-junk composite of several accounting scores. The authors' script builds the score but skips its portfolio construction in the distributed loop, because the loop skips the first 24 precomputed factors, which include \texttt{gkm\_voldist} and \texttt{qmj}. In 2015--2021, neither a version that uses operating income after depreciation nor one that adds beta and idiosyncratic volatility brought the correlation to 0.95.
+
+\textbf{\texttt{returnonequity}, \texttt{ffprofitability}, and \texttt{sustainablegrowth}} (industry-neutral correlations \PaperNumber{nfigieafglliddbbheoh}, \PaperNumber{nheckhhfoaooicaakolp}, and \PaperNumber{gmbceecdbihakfnamkaj}; their standard versions agree, with correlations \PaperNumber{mpmedmhphhgcplidmfhj}, \PaperNumber{biccbkahbagdffcnokpl}, and \PaperNumber{ogeiabbhakiegmcdcifd}). Book equity is in the denominator of all three. The disagreement is concentrated in a few years in which a few stocks have a very small or negative equity, and the demeaning within industries spreads these values over the industry. We do not know why our equity differs from the authors' in these cases.
+
+Across all of them, the merged CRSP--Compustat file and several daily intermediate files are not in the package, we use the current CIZ format of CRSP where the authors used the older SIZ format, and our Compustat vintage contains restatements. The three factors that fail in the standard version enter only the 43-factor pool.
+
+\subsection{The 43 Factors, the Pools, and Their Coverage}\label{app:ext-pool}
+
+Table~\ref{tab:pool} lists the 43 standard factors with the number of months in which the rebuilt series and the archive have a return (of 702, 1963 to 2021), the correlation and mean gap between the two over their common months, and the membership of the pools. Agreement of the standard returns defines P40 (the factors marked yes) and agreement of the industry-neutral returns defines P37I; P43 has all 43 factors. The mean gap is rebuilt minus archive in basis points per month, with the sign of each factor as in the authors' archive. The factors with fewer than 702 months are \texttt{abnormalinvestment} (678 in the rebuilt series), \texttt{indadjcapxgrowth} and \texttt{salesminusinventory} (690), \texttt{salesgrowth} and \texttt{shareissuance5} (654), \texttt{amihud} (697 in both series), and \texttt{debtissuance} and \texttt{total\_xfin} (594 in both). Table~\ref{tab:cover} gives the smallest and the largest number of factors with a return in a month for each pool and source.
+
+\begin{table}[!htbp]
+\centering
+\caption{The 43 Factors: Agreement with the Archive and Pool Membership}\label{tab:pool}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.88}
+\input{ext/t_pool}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Months are the number of months with a return among the 702 months from 1963 to 2021. Corr.\ and gap (rebuilt minus archive, basis points per month) are over the months in which both series have a value. A factor agrees with the archive if the correlation is at least 0.95 and the absolute mean gap at most 10 basis points. P37I contains the factors that agree for the industry-neutral return.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Factors with a Return in a Month, by Pool and Source}\label{tab:cover}
+\begin{threeparttable}
+\small
+\input{ext/t_cover}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 1963--2021 (702 months). The last column is the smallest and largest number of the pool's factors with a nonmissing return in a month.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\subsection{The Samples on One Time Axis}\label{app:timeline}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=.95\linewidth]{figures/timeline.pdf}
+\caption{The Samples on One Time Axis. Bars show the first and last month of each sample. The replication sample starts in 1964 because the volatility scaling needs twelve months. The $q$-factor file runs from 1967 to 2020, and the principal-component tables start in 1973 because the principal components use a ten-year window. The extension chooses the bandwidth on 1964--1999, evaluates it on 2000--2021, and runs it once on 2022--2025 (OOS, out of sample).}\label{fig:timeline}
+\end{figure}
+
+\FloatBarrier
+\section{Extension: Additional Results}\label{app:ext}
+
+\subsection{Full Training and Validation Grids}\label{app:ext-grid}
+
+Table~\ref{tab:ext-train} gives the training grid for the rebuilt 43 factors with the gross interval, and Tables~\ref{tab:grid-reb-va}, \ref{tab:grid-arc-tr}, and~\ref{tab:grid-arc-va} give the other full grids for the 43-factor pool, and Tables~\ref{tab:pools-tr-net}, \ref{tab:pools-tr-gross}, \ref{tab:pools-tr-turn}, \ref{tab:pools-va-net}, \ref{tab:pools-va-gross}, and~\ref{tab:pools-va-turn} compare the three pools in the two periods. All entries are buffer minus normal strategy in basis points per month at 10 basis points per unit of turnover, except the turnover reduction in percent.
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Grid, Rebuilt 43 Factors}\label{tab:grid-reb-va}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_grid_rebuilt_validation}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 2000--2021 (264 months). The selected width is $k=9$; the other widths are descriptive. Intervals are 95\% HAC with six lags and do not account for the choice of $k$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Training Grid, Authors' Archive, 43 Factors}\label{tab:grid-arc-tr}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_grid_archive_training}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 1964--1999 (425 months). The archive selects $k=5$. Intervals are 95\% HAC with six lags.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Grid, Authors' Archive, 43 Factors}\label{tab:grid-arc-va}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_grid_archive_validation}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 2000--2021 (264 months). The selected width is $k=5$; the other widths are descriptive. Intervals are 95\% HAC with six lags.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Training Net Difference by Pool and Source}\label{tab:pools-tr-net}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_training_net}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Net difference, buffer minus normal strategy, in basis points per month, 1964--1999. Reb.\ is the rebuilt series and Arc.\ the authors' archive.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Training Gross Difference by Pool and Source}\label{tab:pools-tr-gross}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_training_gross}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Gross difference in basis points per month, 1964--1999.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Training Turnover Reduction by Pool and Source}\label{tab:pools-tr-turn}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_training_turn}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Reduction of the mean one-way turnover relative to the normal strategy, in percent, 1964--1999.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Net Difference by Pool and Source}\label{tab:pools-va-net}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_validation_net}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Net difference, buffer minus normal strategy, in basis points per month, 2000--2021.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Gross Difference by Pool and Source}\label{tab:pools-va-gross}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_validation_gross}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Gross difference in basis points per month, 2000--2021.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Turnover Reduction by Pool and Source}\label{tab:pools-va-turn}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{ext/t_pools_validation_turn}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Reduction of the mean one-way turnover relative to the normal strategy, in percent, 2000--2021.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\subsection{Sub-Period Grids}\label{app:ext-sub}
+
+Tables~\ref{tab:sub-P43-reb} and~\ref{tab:sub-P43-arc} give the gross difference, the saved cost, and the net difference for every width in the seven sub-periods of Section~\ref{sec:ext-time}, for the 43-factor pool and both sources. All entries are buffer minus normal strategy in basis points per month on the continuous strategy path. The grids describe the sub-periods and never choose a width.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sub-Period Grids, Rebuilt 43 Factors}\label{tab:sub-P43-reb}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\input{ext/t_sub_P43_rebuilt}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy, basis points per month, by bandwidth $k$ (columns).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Sub-Period Grids, Authors' Archive, 43 Factors}\label{tab:sub-P43-arc}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\input{ext/t_sub_P43_archive}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy, basis points per month, by bandwidth $k$ (columns).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\subsection{Risk and Alpha by Period}\label{app:ext-risk}
+
+The buffer's alpha against the six standard factors is large only in 2020--2021 (16 to 61 basis points per month at the three widths) and not distinguishable from zero in most other periods, so the buffer's difference shows little alpha on these factors outside 2020--2021 (Table~\ref{tab:risk-full-reb}). The table reports the validation period, the seven sub-periods, and widths $k=5$, 9, and 13 for the rebuilt series. Volatility is the sample standard deviation of the net return times $\sqrt{12}$, the Sharpe ratio is the mean over the standard deviation times $\sqrt{12}$ without a risk-free rate, and the maximum drawdown is the largest percentage fall of compounded net wealth from a running peak. The alpha is the intercept, in basis points per month, of the net difference between buffer and normal strategy regressed on the market, SMB, HML, RMW, CMA, and UMD, with a HAC(6) $t$-statistic; $k=0$ is the normal strategy.
+
+\begin{table}[!htbp]
+\centering
+\caption{Risk and Alpha by Period, Rebuilt Series}\label{tab:risk-full-reb}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_risk_full_rebuilt}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 43 factors, net returns at 10 basis points per unit of turnover. Maximum drawdown is computed within each period from wealth set to one at its start. The sub-periods have 65 (1964 start), 120, 120, 120, 120, 120, and 24 months. $k=0$ is the normal strategy; its alpha is zero by construction and its $t$-statistic undefined.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Selection Rule, Bootstrap File, and verification}\label{app:ext-verification}
+
+The bootstrap intervals of the selected widths use 10,000 paired circular block-bootstrap draws with six-month blocks and seed 572 \citep{politis1992circular}. They resample the months of series computed once along the historical path and do not execute the stateful rule.
+
+A more conservative rule, which picks the smallest width whose training net difference is within one HAC standard error of the largest, selects $k=0$, that is, no buffer, on the training period of each of the three rebuilt pools. The rule of the paper is the width with the largest training net difference. An independent re-implementation of the strategy, written from the paper's definitions without the code of the analysis, reproduces every monthly gross return, net return, and turnover of the 43-factor pool at $k=0$, 5, and 9, on both sources, to floating-point precision, reproduces the training selection, and matches all 120 numbers printed in the main result tables to their rounding. It did not rebuild the factor returns from stock-level data.
+
+\subsection{Walk-Forward Selection}\label{app:ext-wf}
+
+The main rule picks the width once on 1964--1999. A walk-forward check picks it again every December with the same rule, using the months up to that December, and applies it to the next year. The window is either expanding (all months since 1964) or rolling (the last 120 months). When the width changes, the cost of moving from the prior to the additional book is charged. Table~\ref{tab:wf} gives the results for validation and, as a test inside the training period, for 1975--1999 with a burn-in of 10 years.
+
+\begin{table}[!htbp]
+\centering
+\caption{Walk-Forward Selection of the Width}\label{tab:wf}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_wf}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy in basis points per month at 10 basis points per unit of turnover. The validation rows use the width chosen each December from 1999 to 2020 for the following year (22 years, 21 possible changes). The training rows use 1974 to 1998 (25 years, 24 possible changes). Changes counts the years in which the chosen width differs from that of the year before. Intervals are 95\% HAC with six lags. The specified-width training rows use a width chosen on the whole training sample and are not a fair comparison with a rule that sees only the past.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+On the rebuilt series the expanding walk-forward picks $k=9$ every year, so it is the specified-width result ($\PaperNumber{fedbojpigmjmomjjpfnc}$). The rolling window moves between 7 and 15 and changes in 11 of 21 years. It gives $\PaperNumber{mookkgfajjkkpaoedhba}$ ($[\PaperNumber{hgeaecmkomgahfijfhki},\,\PaperNumber{mnfpjjgcpmidjpmhmfda}]$), which is $\PaperNumber{dchhkhcfeafkjogiegpg}$ ($[\PaperNumber{kfoapjbgljbieejfomfl},\,\PaperNumber{gheafdfjhbchnkabgfkk}]$) above the specified width and therefore no better. On the archive the expanding walk-forward changes once, from 5 to 9 in 2004, and gives $\PaperNumber{akjefpolchkckibglamh}$, which is above the specified $k=5$ result of $\PaperNumber{lojeocndddidfbkhmflj}$ because it moves to $k=9$ from 2004. The rolling window changes in 10 of 21 years and gives $\PaperNumber{fdcgjnjgdlhmmidofgbk}$ ($[\PaperNumber{fmfifbgamaafkeefefjh},\,\PaperNumber{lagfkpkljoncmalhdhho}]$). Inside the training period the walk-forward on the rebuilt series is negative ($\PaperNumber{lmncmokjkldpbgpgcnni}$, $[\PaperNumber{bdbeeoddcbnfnmdbihcj},\,\PaperNumber{pnemlfpidceebhohpili}]$) and moves between 3 and 15. Choosing the width again each year has not made the choice steadier or the result better. The wide moves of the rolling window show how much the best width depends on the sample (Figure~\ref{fig:wfk}).
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figF4_wfk.pdf}
+\caption{Width Chosen by the Walk-Forward Rules, 2000--2021. Width selected in each December and used in the next year, for the expanding window (blue) and the rolling window of 120 months (orange). Panel~A uses the rebuilt 43 factors and Panel~B the authors' archive.}\label{fig:wfk}
+\end{figure}
+
+\subsection{Neighbor-Smoothed Choice of the Width}\label{app:ext-smooth}
+
+The net gain changes irregularly with the width (Section~\ref{sec:ext-train}), so we tried a smoother score. The score of a width is the weighted average of the net gain of that width and its neighbors on the grid, with weight 1 for the width, 0.5 for the two widths one step away ($k\pm2$), and 0.25 for those two steps away ($k\pm4$). The normal strategy stands alone with a score of zero. Table~\ref{tab:smooth} compares the two rules. The smoothed rule picks $k=7$ on both sources. On the rebuilt series the validation net difference is \PaperNumber{fhpljfcmpcopdalfgfoe} against \PaperNumber{imlcdahiaoedffhhcnic} for the plain rule, and on the archive it is \PaperNumber{edhmdinolfaajkmegdbo} against 3.27. The smoothed rule is not steadier: when it is run each year, the rebuilt choice changes in 10 of 24 years in the training period (6 for the plain rule) and in 1 of 21 in validation (0 for the plain rule), and the archive choice changes in 3 of 24 and 3 of 21 years (3 and 1 for the plain rule). It does not remove the dependence of the choice on the sample, and we did not use it.
+
+\begin{table}[!htbp]
+\centering
+\caption{Plain and Neighbor-Smoothed Choice of the Width}\label{tab:smooth}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_smooth}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Net difference between buffer and normal strategy in the validation period (basis points per month, 10 basis points per unit of turnover) at the width each rule picks on the training period, with the 95\% HAC interval. The last two columns count the changes of the chosen width when the rule is run again every year (training from 1975 with a burn-in of 10 years, and the validation years).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Choice by Sharpe Ratio}\label{app:ext-sharpe}
+
+We also chose the width by the difference in the net Sharpe ratio between buffer and normal strategy on the training period, in place of the mean net difference. Table~\ref{tab:sharpe} gives the result. On the rebuilt series the rule picks $k=9$ again and nothing changes. On the archive it picks $k=17$ and not $k=5$. At $k=17$ the validation gross difference is negative ($\PaperNumber{lkbmjeefmhacbihbckpk}$) and the net difference of $\PaperNumber{onbiomealbhhcgccjjcj}$ rests on a saved cost of \PaperNumber{bllaadajjgfjacbcphpm} basis points. The Sharpe interval of this width contains zero ($[\PaperNumber{fegkenkcpampllcfnfbi},\,\PaperNumber{gaadgofpjoidgjcacdcm}]$). The Sharpe choice is therefore not a more stable choice either: the two sources agree on it no better than on the mean.
+
+\begin{table}[!htbp]
+\centering
+\caption{Choice of the Width by the Net Difference and by the Sharpe Difference}\label{tab:sharpe}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_sharpe}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Validation results, 2000--2021, at the width each rule picks on the training period. Differences in basis points per month at 10 basis points per unit of turnover, except the Sharpe difference, which is the annualized net Sharpe ratio of the buffer minus that of the normal strategy. The interval of the Sharpe difference is a paired bootstrap interval.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Cost Sensitivity of the Chosen Width}\label{app:ext-costsel}
+
+The width depends on the cost charge. Table~\ref{tab:costsel} gives the width chosen on the training period at 5, 10, and 30 basis points, and for the walk-forward rules the number of years in which the choice is the same as at 10 basis points. The rebuilt series picks $k=9$ at 5 and 10 basis points and $k=15$ at 30. The archive picks $k=5$, $k=5$, and $k=17$. A walk-forward at 30 basis points never picks the same width as at 10 in the expanding version (0 of 22 years). A higher cost pushes the choice towards wider bands because the saved cost rises with the width, so a width chosen for one cost level is not the right width for another.
+
+\begin{table}[!htbp]
+\centering
+\caption{Cost Sensitivity of the Chosen Width}\label{tab:costsel}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_costsel}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Width chosen on the training period (1964--1999) at each cost, in basis points per unit of one-way turnover. The last two columns refer to the yearly walk-forward choice, 22 holding years from 2000 to 2021, with an expanding or a rolling window of 120 months, compared with its own choice at 10 basis points.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Noise Experiment on the Chosen Width}\label{app:ext-noise}
+
+The widths chosen from the two sources differ ($k=9$ and $k=5$), and the rebuilt training curve is flatter than the archive's. Section~\ref{sec:ext-source} showed that noise of the size of the gap between the sources moves the difference series a lot. This experiment asks directly whether the rebuilt training pattern is what the archive would produce with such noise added. We add random noise of the observed size to the archive returns (1,000 draws, with independent draws, six-month blocks, and demeaned six-month blocks as three noise models), execute the selection, and record the training net gain at $k=5$ and $k=9$, its mean over $k=3$ to 13, and the number of annual changes of the walk-forward choice. Table~\ref{tab:noise} shows the result for the six-month blocks. The observed rebuilt values lie inside the 95\% range of the archive plus noise for all four statistics, and the smallest two-sided probability over the statistics and the three noise models is 0.56. This shows that the rebuilt pattern does not need a defect in the reconstruction. It does not show that every rebuilt factor is right.
+
+The reverse experiment is not symmetric. When the same noise is added to the rebuilt returns, the archive's training net gain at $k=5$ (\PaperNumber{oipknphhlikeompgopeo}) lies at the 99.1st percentile of the draws (two-sided probability 0.02 for the six-month blocks, and between 0.01 and 0.02 for the three models). The sharp peak of the archive at $k=5$ is therefore unlikely to arise from a flatter curve with more noise. The two sources should not be treated as two noisy copies of one truth, and we keep both in the paper.
+
+\begin{table}[!htbp]
+\centering
+\caption{Noise Experiment: Observed Training Results Against the Other Source Plus Noise}\label{tab:noise}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\fitbox{\input{ext/t_noise}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Training period, 1964--1999, 43 factors, 1,000 draws of six-month blocks of noise of the size of the observed difference between the two sources. The net gain is the net difference between buffer and normal strategy in basis points per month at 10 basis points per unit of turnover. The percentile uses half of the mass at ties, and the two-sided probability uses tail shares of the form (1 + count)/(1,000 + 1), with ties counted in both tails, doubles the smaller share, and is capped at one. The probabilities are descriptive and are not adjusted for several tests.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\subsection{Matched Sample and Source Gaps}\label{app:ext-matched}
+
+Table~\ref{tab:matched} repeats the validation results of the selection rule when both sources are limited to factor-months with a return in both. The matching drops 81 archive factor-months in 1964--1969 and 63 in the warm-up before 1964 from each pool, and none from the rebuilt series; expanding volatilities, ranks, eligibility, and band states are recomputed on the matched returns. Table~\ref{tab:srcgap} gives the mean absolute gap between the two sources' differences over the 14 widths. Equal availability leaves the gap about unchanged, because the returns, volatility scales, and ranks of the two sources still differ.
+
+\begin{table}[!htbp]
+\centering
+\caption{Validation Results with Matched Availability}\label{tab:matched}
+\begin{threeparttable}
+\small
+\input{ext/t_matched}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Buffer minus normal strategy in basis points per month, 2000--2021, at the width selected on the matched training period. The last column is the net difference of the same series without matching, with its width in brackets where it differs.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Mean Absolute Gap Between the Rebuilt Series and the Archive}\label{tab:srcgap}
+\begin{threeparttable}
+\small
+\input{ext/t_srcgap}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Mean over the 14 bandwidths of the absolute difference, between the rebuilt series and the archive, of the period-average gross difference, saved cost, and net difference between buffer and normal strategy, in basis points per month. Matched uses only factor-months with a return in both sources.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Gap Investigation}\label{app:ext-gap}
+
+Table~\ref{tab:mech} separates the sources of the difference between the two series. Each row replaces one ingredient of the archive-based strategy by its rebuilt counterpart, and reports the correlation with the archive-based difference series and the share of the variance of the gap that this replacement produces. Table~\ref{tab:profile} summarizes the profile of factors in the band.
+
+\begin{table}[!htbp]
+\centering
+\caption{Which Ingredient Produces the Gap Between the Sources}\label{tab:mech}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_mech}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 43 factors, 1964--2021, matched availability. Each row starts from the archive and replaces only the named ingredient by the rebuilt one; Corr.\ is the correlation of the resulting monthly net difference (buffer minus normal strategy) with the archive's, and Share is the variance of the difference between the two series as a percentage of the variance of the full rebuilt-minus-archive gap. Shares can exceed 100\% when the pieces are correlated.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Factors in the Band: Time, Spells, and Persistence}\label{tab:profile}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_profile}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 43 factors, 1964--2021. Months in band is the share of a factor's eligible months in which its rank lies inside the band, with the mean over factors and the minimum and maximum. Persistence events are factor-months in which the buffer keeps a side that differs from the normal strategy's; flips blocked are those events in which the normal strategy would have switched to the opposite side.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+
+Section~\ref{sec:ext-source} gives the main argument; this subsection adds the detail. The paired difference between buffer and normal strategy correlates between the two sources at \PaperNumber{oihadgbdekcefcjmpoeg} at $k=1$, \PaperNumber{chfmdedefeclobjpfaon} at $k=5$, \PaperNumber{fdneaffegcandngoenhe} at $k=9$, and \PaperNumber{naccnhmlpomiacinoikd} at $k=25$ (Table~\ref{tab:ext-snr}). The root-mean-square gap of about 43 basis points per month between the two normal-strategy return paths is small against a level standard deviation of about 274 basis points, but the buffer minus normal strategy difference has a standard deviation of only \PaperNumber{idajmellhgeebcojlfhf} basis points at $k=5$, so the gap is of the same size as the signal. Swapping the discrete sides of the strategy between sources reproduces 86 to 101\% of the variance of the gap in the difference series, whereas swapping only payoffs explains 6 to 13\% and swapping only the volatility scales in the ranking explains 9 to 14\% (Table~\ref{tab:mech}). A simulation reproduces this: adding random noise of the size observed between the two sources to the archive returns, over 200 draws, gives correlations of \PaperNumber{okeeiodigmnpdhaalkbg} at $k=5$, \PaperNumber{denfpffapgggllglibho} at $k=9$, and \PaperNumber{lepcooegbehdcdklljhn} at $k=13$, against the observed \PaperNumber{hfhelejddpboepcohhmk}, \PaperNumber{lgpipknebllbeekdmifn}, and \PaperNumber{igekbeamdoenbcpcgppc} (Figure~\ref{fig:ext-gap}). In a simulation in which every one of the 43 factors correlates at 0.995 across the sources, the mean correlation of the difference series at $k=5$ is 0.577. We found no coding or alignment error: an independent implementation reproduces both sources' monthly paths to floating-point precision, and the lead and lag correlations between the sources are below 0.18.
+
+\begin{table}[!htb]
+\centering
+\caption{Why the Difference Series Differs Between the Sources}\label{tab:ext-snr}
+\begin{threeparttable}
+\small
+\input{ext/t_snr}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 43 factors, 1964--2021 (689 months), rebuilt series against the authors' archive. Level corr.\ is the correlation of the monthly net return of the buffer strategy across the two sources. Difference corr.\ is the correlation of the monthly net difference between buffer and normal strategy. Simulated corr.\ is the mean over 200 draws in which the archive returns receive random sign-flipped residuals of the observed rebuilt-minus-archive size. Spread of difference is the standard deviation of the archive's monthly net difference, and spread of gap the standard deviation of the rebuilt-minus-archive gap, in basis points per month.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figE6_gap.pdf}
+\caption{Signal and Noise in the Difference Between Buffer and Normal Strategy. Panel~A plots the correlation between our rebuilt series and the authors' archive of the monthly net difference between buffer and normal strategy by bandwidth $k$ (blue), together with the mean over 200 simulations that add random noise of the observed size to the archive (orange, with the 5th to 95th percentile band). Panel~B plots the standard deviation of the archive's net difference (blue) and of the gap between the two sources (orange) in basis points per month. 43 factors, 1964--2021.}\label{fig:ext-gap}
+\end{figure}
+
+The disagreement is spread across all 43 factors and, in the early years, is partly due to factors that start late. The three factors that do not agree contribute the most, but replacing them with archive returns removes only about 19\% of the variance of the gap, and keeping only the 27 factors that correlate at least 0.995 still leaves a correlation of 0.747 at $k=5$. In 1964--1969 the rebuilt series lacks the five late-starting factors, which makes the number of eligible factors even (36 or 38) in 24 of the 65 months and 39 or 41 in the others, while the archive has 41, an odd number. With an even number the band at $k=3$ holds two factors and no factor is left flat at the median, whereas with an odd number it holds three. Filling only the missing early values with archive returns cuts the $k=3$ gap in that period from $-8.02$ to $-4.26$ basis points. For 2020--2021, the large gaps at wide bands arise from a few months of high volatility in which a handful of normal-strategy sides differ; we attribute them to the short sample and not to a systematic difference. We cannot explain why one source selects $k=9$ and the other $k=5$ beyond this noise: simulated noise of the observed size moves the mean difference by 2 to 6 basis points per month over a 22- to 35-year period and by 8 to 22 basis points over a period of two to five years, so source differences of the observed size are within the noise at any width.
+
+The factors inside the band rotate across the whole pool, and the factors on which the two sources disagree are the noisier ones, not those closest to the median. At $k=9$ every factor is inside the band in \PaperNumber{kddhegpbmghcjgbpnohg}\% to \PaperNumber{boflbmifjdafllglkeok}\% of its eligible months in the archive (the uniform benchmark is \PaperNumber{jpakceghebfjglkbjahm}\%), the median spell inside the band is one month for every factor, and the mean spell over all factors is \PaperNumber{memddfanjboneegdjhcb} months at $k=5$, \PaperNumber{iicmholndfpmnlffjckh} at $k=9$, and \PaperNumber{lhehkjgbeaiifkgddbpg} at $k=13$ (Table~\ref{tab:profile}). The share of months in which the two sources assign different buffer sides to a factor is \PaperNumber{lcnhhhfgabebaminbglf}\% to \PaperNumber{hcpghjlhkojejbbglngo}\%. It rises with the noise in the factor's rebuilt return, measured by one minus the correlation with the archive (rank correlation across the 43 factors \PaperNumber{nmeoaanciiocifnjjcgf} at $k=9$, $p<10^{-8}$), and hardly with the time the factor spends in the band (\PaperNumber{kenaocgllahbcddofhfa}, $p=\PaperNumber{meclcncgjpckejkpfbll}$; Figure~\ref{fig:ext-profile}). The factors with the most disagreement, such as \texttt{gkm\_voldist}, \texttt{shareissuance1}, and \texttt{shareissuance5}, are among the factors with relatively low agreement with the archive; after \texttt{gkm\_voldist} (\PaperNumber{mpfncccgdjcnoofhdgma}), \texttt{chs\_distress} and \texttt{qmj}, at \PaperNumber{fkgihpmddmdckjmpddhn}, agree least. The five factors with the most disagreements account for 24\% to 47\% of the disagreements in each decade, and the five differ from decade to decade. A rebuilt factor with a noisy return is thus the likely source of a different side near the median, and the buffer does not concentrate on a specified set of factors.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/figE7_profile.pdf}
+\caption{Which Factors Differ Between the Sources at $k=9$. Each point is one of the 43 factors. The vertical axis is the share of months, among those in which the factor is eligible in both sources, in which the two sources assign it different buffer sides. In Panel~A the horizontal axis is the share of the factor's months that it spends inside the band (archive). In Panel~B it is 100 times one minus the correlation of the factor's return between the rebuilt series and the archive; the three factors with the most disagreement are labeled.}\label{fig:ext-profile}
+\end{figure}
+
+\subsection{Design and Data of the Out-of-Sample Run}\label{app:ext-oosproto}
+
+The out-of-sample evaluation fixes the months (2022--2025), the width ($k=9$, the training maximum), the pool, the source, the cost, the comparison of $k=9$ with $k=0$, and the list of descriptive checks of Table~\ref{tab:oos-extra}. The selection step reads only months before 2022, the width is not reselected, and no reset or walk-forward rule is run on these months; the only runs besides $k=9$ and $k=0$ are the descriptive checks listed.
+
+The daily Fama--French file used by \texttt{marketbeta} and \texttt{idiosyncraticvol} comes from the archive of 2022 up to 2021, and from the official file on WRDS from 2022. Over the 25,148 dates that both sources share, the calendars are identical. The largest absolute daily differences are 96.0, 114.0, 170.0, and 0.5 basis points for the market, SMB, HML, and the risk-free rate, and the mean absolute differences are 0.30, 0.98, 1.25, and 0.20. For the monthly benchmark factors used in the alpha regressions (702 matched months) the largest differences are 21 basis points or less. The historical benchmark values are those of a separate later download of the same files, and only additional official observations are added from 2022 for the out-of-sample alpha regressions. These differences show that the two sources differ. They do not show why.
+
+\subsection{Descriptive Checks of the Out-of-Sample Run}\label{app:ext-oosextra}
+
+None of the descriptive checks changes the picture, and they select nothing (Table~\ref{tab:oos-extra}). The net difference stays negative at other widths ($\PaperNumber{jjphemidhbbpncpagonn}$ at $k=5$, $\PaperNumber{pgnpmompmibbbnpjdkgc}$ at $k=13$), on the 40-factor pool ($\PaperNumber{cboocdgjmklalnekmgih}$), and at a cost of 5 basis points ($\PaperNumber{cpdkndmhcknanbkpfppn}$). It turns positive only at 30 basis points ($\PaperNumber{jaojlhpgagaepamghegb}$), and only because the saved cost rises to \PaperNumber{onmnklhbhdhceldgfnfc} while the gross difference stays at $\PaperNumber{biglbimbdjiihbniefcc}$. Without the two factors that use the French daily file, the net difference is $\PaperNumber{ohanflcemflifookgogi}$ ($[\PaperNumber{bopfcodnghiejdjmpcdb},\,\PaperNumber{nhbjchbccgnpohdaenli}]$) and the gross difference $\PaperNumber{bnkhcohlhmnnjbpnncho}$; this run also changes the pool, so it is not a clean measure of the vintage change. Every interval contains zero.
+
+\begin{table}[!htbp]
+\centering
+\caption{Out of Sample: Descriptive Checks}\label{tab:oos-extra}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_oos_extra}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 2022--2025, buffer minus normal strategy in basis points per month, at 10 basis points per unit of turnover unless the row names another cost. Intervals are 95\% HAC with six lags. These checks were specified before the run and describe sensitivity. None was used to choose a width or a pool.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Table~\ref{tab:oos-orig} gives the means, Sharpe ratios, and six-factor alphas of the original paper's cross-sectional and time-series factor momentum strategies. Both strategies keep a positive mean and alpha out of sample, but neither out-of-sample alpha is distinguishable from zero on 48 months. Cross-sectional factor momentum, which is our normal strategy, has lower point estimates than in the replication sample of 689 months: it earns \PaperNumber{jikndamcelhdkaekldlk} basis points per month against \PaperNumber{mhgjigcglodjkelknpia} on the rebuilt factors, with a Sharpe ratio of \PaperNumber{jichiefdjmfbaajeabip} against \PaperNumber{gmfjlifkkbaamemcimko} and a six-factor alpha of $\PaperNumber{kmlegcnikciepenidemj}$ ($t=\PaperNumber{lpppghnbkflfagcoddhf}$) against $\PaperNumber{bmjhkgcdiiofakgodfbp}$ ($t=\PaperNumber{mhkaghidgpjfioldapdc}$). Time-series factor momentum is nearly unchanged: it earns \PaperNumber{ibpncggiocdaifnagfee} against \PaperNumber{leebmopdlfpdlgmcpocp}, with Sharpe ratios of \PaperNumber{ehnaobpmankckjadgjih} and \PaperNumber{mgoegpkhenlcgfbcaidl} and an alpha of $\PaperNumber{pblehclblcehjebbjkkd}$ ($t=\PaperNumber{nmmllpoegagklfpmimak}$) against $\PaperNumber{hknfehbgjofkfdgpagaj}$ ($t=\PaperNumber{iknboiloofpghaiphfhk}$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Core Strategies of the Replicated Paper, Replication Sample and Out of Sample}\label{tab:oos-orig}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_oos_orig}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Means and alphas in basis points per month, on the rebuilt 43 factors. The replication sample is 1964 (1965 for the time-series strategy, which needs twelve months of scaled returns) to 2021. Cross-sectional factor momentum is the normal strategy with a one-month signal. Time-series factor momentum signs each volatility-scaled factor by the sum of its previous 12 scaled returns, with a zero sum going long. FF6 is the five Fama--French factors and momentum. $t$-statistics use HAC with six lags.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Table~\ref{tab:oos-levels} gives the levels of the two strategies out of sample. The buffer's net shortfall comes from the gross return: the normal strategy earns \PaperNumber{fiajopmjmpnceclalpea} basis points gross and \PaperNumber{kaikpghbgnbgpigkkbco} net per month in these years and the buffer \PaperNumber{kjjebdjedjpcdnbbghom} and \PaperNumber{akkfinlhjbenofjddaga}, so the saved cost narrows the gap from \PaperNumber{lgfhkmhhhkbabljoiibe} in gross terms to \PaperNumber{ohfddgppecahomfojamc} in net terms.
+
+\begin{table}[!htbp]
+\centering
+\caption{Out of Sample: Levels of the Two Strategies}\label{tab:oos-levels}
+\begin{threeparttable}
+\footnotesize
+\input{ext/t_oos_levels}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} 2022--2025, rebuilt 43 factors. Means in basis points per month at 10 basis points per unit of turnover. Sharpe ratios are annualized and use no risk-free rate.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Width Grid on 2022--2025}\label{app:ext-oosgrid}
+
+We also run every width of the grid on the same 48 months. This is descriptive: it does not select a width and does not replace the $k=9$ result, which stays the primary single-run test. Table~\ref{tab:oosgrid} shows the grid beside the validation grid.
+
+At 10 basis points per unit of turnover, none of the 14 widths has a positive net difference out of sample (the normal strategy, $k=0$, is the zero of the comparison, so 13 buffers are compared), and none has a positive gross difference. The net difference is closest to zero at $k=3$ ($\PaperNumber{emnnhkkhigddiagnlppo}$) and $k=5$ ($\PaperNumber{hhbekdeoembnkfjagcap}$). It is $\PaperNumber{pgfdlbbgcbccjgjnliin}$ at $k=9$, $\PaperNumber{bebfcbcffimedjpkjdfg}$ at $k=13$, and between $-19$ and $-28$ from $k=15$ on. At the cost of 30 basis points three widths, $k=3$, 5, and 9, have a positive net difference, and at 5 basis points none does. The ranking of the widths in validation does not carry over: the rank correlation of the net difference across the 14 widths is $-0.33$ between validation and out of sample, and $+0.71$ between training and out of sample. The best validation width, $k=13$ (net $\PaperNumber{mmlhnkhoihfbedgcaegd}$, $k=15$ also rounds to $\PaperNumber{ckhfjfchnajofblailka}$), has a net difference of $\PaperNumber{gilmljjoldadkeinlfbo}$ out of sample. Choosing a width from the out-of-sample column would be selection on the test set, and the intervals take no account of looking at 14 widths, three costs, and several periods. We therefore draw one conclusion only: the decline of the net difference with the width, which matches the negative gross difference at wide bands in training (Section~\ref{sec:ext-train}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Buffer Minus Normal Strategy by Width, Validation and Out of Sample}\label{tab:oosgrid}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{ext/t_oosgrid}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Descriptive. Rebuilt 43 factors, basis points per month, 10 basis points per unit of turnover unless the column says another cost. Validation is 2000--2021 and out of sample 2022--2025. The row in bold is the selected width. Intervals are pointwise 95\% HAC with six lags and are not adjusted for the number of widths.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+
+\end{document}

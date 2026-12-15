@@ -1,0 +1,1 @@
+SELECT gvkey, datadate, fyearq, fqtr, fyr, rdq, indfmt, consol, popsrc, datafmt, curcdq, atq, ltq, niq, cheq, seqq, ceqq, pstkq, txditcq, dlcq, dlttq, cshoq, prccq FROM comp.fundq WHERE datadate >= make_date(1950, 1, 1) AND datadate < make_date(2005, 1, 1) AND datafmt='STD' AND consol='C' AND popsrc='D'

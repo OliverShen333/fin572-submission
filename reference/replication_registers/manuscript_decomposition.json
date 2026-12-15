@@ -1,0 +1,74 @@
+[
+  {
+    "claim": "Table 11 factor own contribution with missing terms set to zero",
+    "manuscript_value": 0.37,
+    "decimals": 3,
+    "source": "decomposition",
+    "where": {
+      "model": "Factors",
+      "rule": "missing_terms_zero",
+      "metric": "auto_return"
+    },
+    "field": "value"
+  },
+  {
+    "claim": "Table 11 factor momentum with missing terms set to zero",
+    "manuscript_value": 0.328,
+    "decimals": 3,
+    "source": "decomposition",
+    "where": {
+      "model": "Factors",
+      "rule": "missing_terms_zero",
+      "metric": "total"
+    },
+    "field": "value"
+  },
+  {
+    "claim": "Table 11 factor effective months with missing terms propagated",
+    "manuscript_value": 572,
+    "source": "decomposition",
+    "where": {
+      "model": "Factors",
+      "rule": "missing_propagates",
+      "metric": "total"
+    },
+    "field": "effective_months"
+  },
+  {
+    "claim": "Table 11 larger bootstrap draws",
+    "manuscript_value": 5000,
+    "source": "decomposition",
+    "where": {
+      "model": "Factors",
+      "rule": "bootstrap_standard_error",
+      "metric": "total"
+    },
+    "field": "draws"
+  },
+  {
+    "claim": "Table 11 four standard errors within historical tolerance with the larger bootstrap",
+    "manuscript_value": 4,
+    "parts": [
+      {
+        "source": "bootstrap",
+        "where": {
+          "model": "Industries",
+          "metric": [
+            "autocov",
+            "crosscov",
+            "total"
+          ]
+        },
+        "method": "precision_count"
+      },
+      {
+        "source": "bootstrap",
+        "where": {
+          "model": "Factors",
+          "metric": "auto_return"
+        },
+        "method": "precision_count"
+      }
+    ]
+  }
+]

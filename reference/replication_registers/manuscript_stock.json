@@ -1,0 +1,426 @@
+[
+  {
+    "claim": "Table 11 stock comparison count",
+    "manuscript_value": 12,
+    "source": "stock",
+    "where": {
+      "item": "11"
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "Table 11 stock historical within published precision",
+    "manuscript_value": 3,
+    "source": "stock",
+    "where": {
+      "item": "11"
+    },
+    "field": "within_precision",
+    "method": "count"
+  },
+  {
+    "claim": "Table 12 stock comparison count",
+    "manuscript_value": 40,
+    "source": "stock",
+    "where": {
+      "item": "12"
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "Table 12 stock historical within published precision",
+    "manuscript_value": 1,
+    "source": "stock",
+    "where": {
+      "item": "12"
+    },
+    "field": "within_precision",
+    "method": "count"
+  },
+  {
+    "claim": "Table A2 stock comparison count",
+    "manuscript_value": 48,
+    "source": "stock",
+    "where": {
+      "item": "A2"
+    },
+    "method": "rows"
+  },
+  {
+    "claim": "Table A2 stock historical within published precision",
+    "manuscript_value": 3,
+    "source": "stock",
+    "where": {
+      "item": "A2"
+    },
+    "field": "within_precision",
+    "method": "count"
+  },
+  {
+    "claim": "Table 11 stocks mom_mean",
+    "manuscript_value": -0.655,
+    "source": "stock",
+    "where": {
+      "item": "11",
+      "cell": "mom_mean"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "Table 11 stocks autocov_mean",
+    "manuscript_value": -7.27,
+    "source": "stock",
+    "where": {
+      "item": "11",
+      "cell": "autocov_mean"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 11 stocks autocov_SE",
+    "manuscript_value": 2.92,
+    "source": "stock",
+    "where": {
+      "item": "11",
+      "cell": "autocov_SE"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 11 stocks meaneff_mean",
+    "manuscript_value": 0.188,
+    "source": "stock",
+    "where": {
+      "item": "11",
+      "cell": "meaneff_mean"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "Table 11 overall historical count within precision",
+    "manuscript_value": 21,
+    "parts": [
+      {
+        "source": "cells",
+        "where": {
+          "table": "11"
+        },
+        "method": "precision_count"
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "11"
+        },
+        "method": "count",
+        "field": "within_precision"
+      }
+    ]
+  },
+  {
+    "claim": "Table 11 overall comparison count",
+    "manuscript_value": 36,
+    "parts": [
+      {
+        "source": "cells",
+        "where": {
+          "table": "11"
+        },
+        "method": "rows"
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "11"
+        },
+        "method": "rows"
+      }
+    ]
+  },
+  {
+    "claim": "Table 12 panel A systematic risk share computed_value min",
+    "manuscript_value": 0.8,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": [
+        "A_model1_FMB_adjR2_pct",
+        "A_model1_Pooled_adjR2_pct",
+        "A_model2_FMB_adjR2_pct",
+        "A_model2_Pooled_adjR2_pct",
+        "A_model3_FMB_adjR2_pct",
+        "A_model3_Pooled_adjR2_pct",
+        "A_model4_FMB_adjR2_pct",
+        "A_model4_Pooled_adjR2_pct",
+        "A_model5_FMB_adjR2_pct",
+        "A_model5_Pooled_adjR2_pct"
+      ]
+    },
+    "method": "min",
+    "field": "computed_value",
+    "decimals": 1
+  },
+  {
+    "claim": "Table 12 panel A systematic risk share computed_value max",
+    "manuscript_value": 1.5,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": [
+        "A_model1_FMB_adjR2_pct",
+        "A_model1_Pooled_adjR2_pct",
+        "A_model2_FMB_adjR2_pct",
+        "A_model2_Pooled_adjR2_pct",
+        "A_model3_FMB_adjR2_pct",
+        "A_model3_Pooled_adjR2_pct",
+        "A_model4_FMB_adjR2_pct",
+        "A_model4_Pooled_adjR2_pct",
+        "A_model5_FMB_adjR2_pct",
+        "A_model5_Pooled_adjR2_pct"
+      ]
+    },
+    "method": "max",
+    "field": "computed_value",
+    "decimals": 1
+  },
+  {
+    "claim": "Table 12 panel A systematic risk share published_value min",
+    "manuscript_value": 4.6,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": [
+        "A_model1_FMB_adjR2_pct",
+        "A_model1_Pooled_adjR2_pct",
+        "A_model2_FMB_adjR2_pct",
+        "A_model2_Pooled_adjR2_pct",
+        "A_model3_FMB_adjR2_pct",
+        "A_model3_Pooled_adjR2_pct",
+        "A_model4_FMB_adjR2_pct",
+        "A_model4_Pooled_adjR2_pct",
+        "A_model5_FMB_adjR2_pct",
+        "A_model5_Pooled_adjR2_pct"
+      ]
+    },
+    "method": "min",
+    "field": "published_value",
+    "decimals": 1
+  },
+  {
+    "claim": "Table 12 panel A systematic risk share published_value max",
+    "manuscript_value": 16.8,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": [
+        "A_model1_FMB_adjR2_pct",
+        "A_model1_Pooled_adjR2_pct",
+        "A_model2_FMB_adjR2_pct",
+        "A_model2_Pooled_adjR2_pct",
+        "A_model3_FMB_adjR2_pct",
+        "A_model3_Pooled_adjR2_pct",
+        "A_model4_FMB_adjR2_pct",
+        "A_model4_Pooled_adjR2_pct",
+        "A_model5_FMB_adjR2_pct",
+        "A_model5_Pooled_adjR2_pct"
+      ]
+    },
+    "method": "max",
+    "field": "published_value",
+    "decimals": 1
+  },
+  {
+    "claim": "Table 12 panel B average cross section",
+    "manuscript_value": 3346,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": "B_col1_avgN"
+    },
+    "field": "computed_value",
+    "decimals": 0
+  },
+  {
+    "claim": "Table 12 panel B published average cross section",
+    "manuscript_value": 1584,
+    "source": "stock",
+    "where": {
+      "item": "12",
+      "cell": "B_col1_avgN"
+    },
+    "field": "published_value",
+    "decimals": 0
+  },
+  {
+    "claim": "IA A2 nine-factor systematic stock FF5 alpha",
+    "manuscript_value": 2.6,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_smom_FF5_alpha_pct"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A2 nine-factor systematic stock FF5 t",
+    "manuscript_value": 9.49,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_smom_FF5_t"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A2 nine-factor systematic stock FF6 plus industry momentum alpha",
+    "manuscript_value": 1.8,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_smom_FF6_imom_alpha_pct"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A2 nine-factor systematic stock FF6 plus industry momentum t",
+    "manuscript_value": 7.5,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_smom_FF6_imom_t"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "IA A2 reverse regression industry alpha",
+    "manuscript_value": -0.006,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_imom_FF6_smom_alpha_pct"
+    },
+    "field": "computed_value",
+    "decimals": 3
+  },
+  {
+    "claim": "IA A2 reverse regression industry t",
+    "manuscript_value": -0.07,
+    "source": "stock",
+    "where": {
+      "item": "A2",
+      "cell": "5_imom_FF6_smom_t"
+    },
+    "field": "computed_value",
+    "decimals": 2
+  },
+  {
+    "claim": "Table 12 published coefficient additivity gap for Lret",
+    "manuscript_value": 0.02,
+    "parts": [
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col1_Lret_b"
+        },
+        "field": "published_value",
+        "weight": 1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col3_Lret_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col5_Lret_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      }
+    ],
+    "decimals": 2
+  },
+  {
+    "claim": "Table 12 published coefficient additivity gap for Lsret",
+    "manuscript_value": -0.13,
+    "parts": [
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col2_Lsret_b"
+        },
+        "field": "published_value",
+        "weight": 1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col4_Lsret_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col6_Lsret_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      }
+    ],
+    "decimals": 2
+  },
+  {
+    "claim": "Table 12 published coefficient additivity gap for Lret_e",
+    "manuscript_value": 0.04,
+    "parts": [
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col2_Lret_e_b"
+        },
+        "field": "published_value",
+        "weight": 1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col4_Lret_e_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      },
+      {
+        "source": "stock",
+        "where": {
+          "item": "12",
+          "cell": "B_col6_Lret_e_b"
+        },
+        "field": "published_value",
+        "weight": -1
+      }
+    ],
+    "decimals": 2
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "tab:authors-data",
+    "file": "tables/t_authors_data.tex",
+    "sha256": "c995c2e895ffaa129b7048b1fa3f1f478fe5d46fab41004a35c28d4d48d421e3",
+    "source_sha256": "1e703baf203ca2e438c6ff51b2f40670597ec03c5a270d955560b34c2fd656e3"
+  },
+  {
+    "id": "tab:fill-inputs",
+    "file": "tables/t_fill_inputs.tex",
+    "sha256": "ab0e981657f8210838f28e06f83fb074549fd3782f8cb0252456674c362a1b13",
+    "source_sha256": "3350dcd333fe0cdebd3f6fbdbd6c3cd695d996a97dd326c190d7a21951397cee"
+  },
+  {
+    "id": "tab:topics",
+    "file": "tables/t_topics.tex",
+    "sha256": "c4f8018aadc1aebc2d25bacb807361489b70bd20280de54504409e34b0e3184a",
+    "source_sha256": "c4f8018aadc1aebc2d25bacb807361489b70bd20280de54504409e34b0e3184a"
+  },
+  {
+    "id": "tab:rebuild-steps",
+    "file": "tables/t_rebuild_steps.tex",
+    "sha256": "7ae285f27abc615b39499de0a5478eed4dd82a1c56b5138090754d25658cab59",
+    "source_sha256": "7ae285f27abc615b39499de0a5478eed4dd82a1c56b5138090754d25658cab59"
+  },
+  {
+    "id": "tab:rep-problems",
+    "file": "tables/t_rep_problems.tex",
+    "sha256": "cb75b8e7602aaee3393a0d7c81480a632db1165fca1c84dcc2a8f8cdc0479790",
+    "source_sha256": "cb75b8e7602aaee3393a0d7c81480a632db1165fca1c84dcc2a8f8cdc0479790"
+  },
+  {
+    "id": "tab:rebuild-fail",
+    "file": "tables/t_rebuild_fail.tex",
+    "sha256": "236fec67d3e200c39b44d31da4f6795f881b81c1426958b5f6c66d92ac0e37d6",
+    "source_sha256": "236fec67d3e200c39b44d31da4f6795f881b81c1426958b5f6c66d92ac0e37d6"
+  },
+  {
+    "id": "tab:oos-strategies",
+    "file": "tables/t_oos_strategies.tex",
+    "sha256": "9f7950220fec8c14302f6a66968f89087863cd0bde216bafaaf517e6a8cddddd",
+    "source_sha256": "9f7950220fec8c14302f6a66968f89087863cd0bde216bafaaf517e6a8cddddd"
+  },
+  {
+    "id": "tab:ext-train",
+    "file": "tables/t_train.tex",
+    "sha256": "a6cae632163fd4995b2d0782985b0ae3412ab1110e11aa5457fdfd491db2b163",
+    "source_sha256": "a6cae632163fd4995b2d0782985b0ae3412ab1110e11aa5457fdfd491db2b163"
+  },
+  {
+    "id": "tab:ext-valid",
+    "file": "tables/t_valid_reb.tex",
+    "sha256": "d6fcc9e9c9b269cea2fe46f6d658fc2e723bc48124d0f9934f3c47d0cd856994",
+    "source_sha256": "d6fcc9e9c9b269cea2fe46f6d658fc2e723bc48124d0f9934f3c47d0cd856994"
+  },
+  {
+    "id": "tab:oos-main",
+    "file": "tables/t_oos_main.tex",
+    "sha256": "56bd45cae42172b5ed7bae7e6d98ff8ee52592d570051474ae20829e01a926fe",
+    "source_sha256": "56bd45cae42172b5ed7bae7e6d98ff8ee52592d570051474ae20829e01a926fe"
+  },
+  {
+    "id": "tab:oos-year",
+    "file": "tables/t_oos_year.tex",
+    "sha256": "a6f88cc87256a2f9c0c76ad0ddbe330953a952e3cf9ff7b96e8c652fb9da6738",
+    "source_sha256": "a6f88cc87256a2f9c0c76ad0ddbe330953a952e3cf9ff7b96e8c652fb9da6738"
+  },
+  {
+    "id": "tab:robust",
+    "file": "tables/t_robust.tex",
+    "sha256": "9c42c6622a8dc28252ce22b1950641954a9b75df30527beba074cac8b8f0e36e",
+    "source_sha256": "9c42c6622a8dc28252ce22b1950641954a9b75df30527beba074cac8b8f0e36e"
+  },
+  {
+    "id": "tab:errata",
+    "file": "tables/t_errata.tex",
+    "sha256": "46b5bf6a5b9cae5dbf20b13eaf479605d2b4db0c370041ecc37a784e7312cf93",
+    "source_sha256": "46b5bf6a5b9cae5dbf20b13eaf479605d2b4db0c370041ecc37a784e7312cf93"
+  },
+  {
+    "id": "tab:replication",
+    "file": "tables/t_replication.tex",
+    "sha256": "639bb0866dc5489f3345835b3315c79281fd96b99a1182c3c92390059d375859",
+    "source_sha256": "639bb0866dc5489f3345835b3315c79281fd96b99a1182c3c92390059d375859"
+  },
+  {
+    "id": "tab:extrepl",
+    "file": "tables/t_extrepl.tex",
+    "sha256": "e361444b70a7f6677ce9896cf50ba610f0fa93f42e06c62c43b196351b25ebff",
+    "source_sha256": "a6c7382660c568a2739a3e463c925691a479c0cb07a6fdfbdc150610b5353058"
+  },
+  {
+    "id": "tab:inputs",
+    "file": "tables/t_inputs.tex",
+    "sha256": "8ca705a5c40b6da39b8676c9f7f81bcedea763f7bf9eaa0ca4fca9ca777e3854",
+    "source_sha256": "4180bc28e0fe2708e4c256169e23077979604646927762151bf3dd222b50b53c"
+  },
+  {
+    "id": "tab:variants",
+    "file": "tables/t_variants.tex",
+    "sha256": "f76bfe5e23c90c286b540d25252c05c952f14418b1b23e4899ed38ceaebbc65c",
+    "source_sha256": "f76bfe5e23c90c286b540d25252c05c952f14418b1b23e4899ed38ceaebbc65c"
+  },
+  {
+    "id": "tab:pool",
+    "file": "tables/t_pool.tex",
+    "sha256": "6f6cb988e1e049e533806c58cb34b84ec507ec50549dc4c4671ada84761ce547",
+    "source_sha256": "6f6cb988e1e049e533806c58cb34b84ec507ec50549dc4c4671ada84761ce547"
+  },
+  {
+    "id": "tab:cover",
+    "file": "tables/t_cover.tex",
+    "sha256": "96da8933e96873254ff8822d8267472ff527fdd4dca05dc1412212d5f0b9f2c0",
+    "source_sha256": "96da8933e96873254ff8822d8267472ff527fdd4dca05dc1412212d5f0b9f2c0"
+  },
+  {
+    "id": "tab:grid-reb-va",
+    "file": "tables/t_grid_rebuilt_validation.tex",
+    "sha256": "e7f514027793c56a5a7902e30b32bed3ef688c26403718df76c679840becc9c3",
+    "source_sha256": "e7f514027793c56a5a7902e30b32bed3ef688c26403718df76c679840becc9c3"
+  },
+  {
+    "id": "tab:grid-arc-tr",
+    "file": "tables/t_grid_archive_training.tex",
+    "sha256": "719375e7a20106fc94eac373589c665d5f3eda32bd36a850157060216691c2c3",
+    "source_sha256": "719375e7a20106fc94eac373589c665d5f3eda32bd36a850157060216691c2c3"
+  },
+  {
+    "id": "tab:grid-arc-va",
+    "file": "tables/t_grid_archive_validation.tex",
+    "sha256": "f7969316253a25da0fff00d89bf39bfc83a9bc53c287eb6439390ecad162cc39",
+    "source_sha256": "f7969316253a25da0fff00d89bf39bfc83a9bc53c287eb6439390ecad162cc39"
+  },
+  {
+    "id": "tab:pools-tr-net",
+    "file": "tables/t_pools_training_net.tex",
+    "sha256": "295f7f52ffe50551891560b25ef71ba1ca8cbd1168da9cfd839490d8ac9557dc",
+    "source_sha256": "295f7f52ffe50551891560b25ef71ba1ca8cbd1168da9cfd839490d8ac9557dc"
+  },
+  {
+    "id": "tab:pools-tr-gross",
+    "file": "tables/t_pools_training_gross.tex",
+    "sha256": "e8f0a3aff3f79cee9f9fe8bd742c97630e49bdbbee17dacded86b0a081a6257a",
+    "source_sha256": "e8f0a3aff3f79cee9f9fe8bd742c97630e49bdbbee17dacded86b0a081a6257a"
+  },
+  {
+    "id": "tab:pools-tr-turn",
+    "file": "tables/t_pools_training_turn.tex",
+    "sha256": "8f1c96a60d16fb8437bad65f670417b853e588005e230f627b9741bdfafd281b",
+    "source_sha256": "8f1c96a60d16fb8437bad65f670417b853e588005e230f627b9741bdfafd281b"
+  },
+  {
+    "id": "tab:pools-va-net",
+    "file": "tables/t_pools_validation_net.tex",
+    "sha256": "5f6b87c46ae7b0a724245bea1b28767b2ea4a6be22dc6f72549c786f05d7e389",
+    "source_sha256": "5f6b87c46ae7b0a724245bea1b28767b2ea4a6be22dc6f72549c786f05d7e389"
+  },
+  {
+    "id": "tab:pools-va-gross",
+    "file": "tables/t_pools_validation_gross.tex",
+    "sha256": "8385c98b8e8b60d1121565afe9d19a0d0b071f95d64b00aa5acb0432429d9a7a",
+    "source_sha256": "8385c98b8e8b60d1121565afe9d19a0d0b071f95d64b00aa5acb0432429d9a7a"
+  },
+  {
+    "id": "tab:pools-va-turn",
+    "file": "tables/t_pools_validation_turn.tex",
+    "sha256": "579fafd1a975181492c344aa84a6aa83eefee0c99036b9239011033afe5e77da",
+    "source_sha256": "579fafd1a975181492c344aa84a6aa83eefee0c99036b9239011033afe5e77da"
+  },
+  {
+    "id": "tab:sub-P43-reb",
+    "file": "tables/t_sub_P43_rebuilt.tex",
+    "sha256": "8e38425fb8a599d40825b5ef886ecf9c8eb0463434bde8135fb4f4e87f6381c8",
+    "source_sha256": "8e38425fb8a599d40825b5ef886ecf9c8eb0463434bde8135fb4f4e87f6381c8"
+  },
+  {
+    "id": "tab:sub-P43-arc",
+    "file": "tables/t_sub_P43_archive.tex",
+    "sha256": "c745ef56461a9de8ee1f572a7c472c1c39f542c08c607cdff6eedb5b272108b2",
+    "source_sha256": "c745ef56461a9de8ee1f572a7c472c1c39f542c08c607cdff6eedb5b272108b2"
+  },
+  {
+    "id": "tab:risk-full-reb",
+    "file": "tables/t_risk_full_rebuilt.tex",
+    "sha256": "809c790023d4cbf6f682758a1d1fde8acd830f63e6e96158b6645561c8690e18",
+    "source_sha256": "809c790023d4cbf6f682758a1d1fde8acd830f63e6e96158b6645561c8690e18"
+  },
+  {
+    "id": "tab:wf",
+    "file": "tables/t_wf.tex",
+    "sha256": "5bd8dbca376774a418dfb72df729ac806650d708d8c32c065001030a283edf11",
+    "source_sha256": "76bef57fa0c96b43197b7706f365aceaea21c7dc20bb9c45661429f6018900c5"
+  },
+  {
+    "id": "tab:smooth",
+    "file": "tables/t_smooth.tex",
+    "sha256": "521c33232867a2f6d222495ad27ec9843b821be6e75bce2e8f7390c60e0ec1c7",
+    "source_sha256": "521c33232867a2f6d222495ad27ec9843b821be6e75bce2e8f7390c60e0ec1c7"
+  },
+  {
+    "id": "tab:sharpe",
+    "file": "tables/t_sharpe.tex",
+    "sha256": "1776a256704102c071a2dd6a1c8cec7156fc64aff687981f2390e0ba12570c07",
+    "source_sha256": "1776a256704102c071a2dd6a1c8cec7156fc64aff687981f2390e0ba12570c07"
+  },
+  {
+    "id": "tab:costsel",
+    "file": "tables/t_costsel.tex",
+    "sha256": "513d0166511834777487152cf0865042a63fcfbb03fd01f379c3e30c463da4d2",
+    "source_sha256": "513d0166511834777487152cf0865042a63fcfbb03fd01f379c3e30c463da4d2"
+  },
+  {
+    "id": "tab:noise",
+    "file": "tables/t_noise.tex",
+    "sha256": "e9356a3b544d0c84e46bef1e715c736c314d73e2d70d7fa3128a71dfb950a917",
+    "source_sha256": "e9356a3b544d0c84e46bef1e715c736c314d73e2d70d7fa3128a71dfb950a917"
+  },
+  {
+    "id": "tab:matched",
+    "file": "tables/t_matched.tex",
+    "sha256": "c0f26e7470ffc85e5bcebdd7e674c95d9f33bf8cc1c03f51652ab5ae92c36748",
+    "source_sha256": "c0f26e7470ffc85e5bcebdd7e674c95d9f33bf8cc1c03f51652ab5ae92c36748"
+  },
+  {
+    "id": "tab:srcgap",
+    "file": "tables/t_srcgap.tex",
+    "sha256": "c3baad1d8ad824daade790ef42c2ba6ed377739f4cf93431223cbd54bb97e814",
+    "source_sha256": "c3baad1d8ad824daade790ef42c2ba6ed377739f4cf93431223cbd54bb97e814"
+  },
+  {
+    "id": "tab:mech",
+    "file": "tables/t_mech.tex",
+    "sha256": "df6c66c98049ccd14ec9d25aa50ab3bb0d954f78b162d7e3c6418bd770093f64",
+    "source_sha256": "df6c66c98049ccd14ec9d25aa50ab3bb0d954f78b162d7e3c6418bd770093f64"
+  },
+  {
+    "id": "tab:profile",
+    "file": "tables/t_profile.tex",
+    "sha256": "cb098133dddfcd44a9f8642328195dc0bc776f09a143af48ff1241f56ca77f9e",
+    "source_sha256": "792948069b72c34d73e56faecf9ba94c205bcaad4dad70036fbf4d7db51bde88"
+  },
+  {
+    "id": "tab:ext-snr",
+    "file": "tables/t_snr.tex",
+    "sha256": "3ef67c9a5e68e212dbf9ea01cbd7b886683200e9f828e41d5b343ba14ec8e4da",
+    "source_sha256": "3ef67c9a5e68e212dbf9ea01cbd7b886683200e9f828e41d5b343ba14ec8e4da"
+  },
+  {
+    "id": "tab:oos-extra",
+    "file": "tables/t_oos_extra.tex",
+    "sha256": "c8a06d8636c04f56db12f67dc4da6d1d72de92bc8f9250d1fd967e3311cfa26d",
+    "source_sha256": "c8a06d8636c04f56db12f67dc4da6d1d72de92bc8f9250d1fd967e3311cfa26d"
+  },
+  {
+    "id": "tab:oos-orig",
+    "file": "tables/t_oos_orig.tex",
+    "sha256": "cb10b65f3d4109f30965f752407fdeaa15ddbe61e9736f8c2688d4022a2aa2e4",
+    "source_sha256": "cb10b65f3d4109f30965f752407fdeaa15ddbe61e9736f8c2688d4022a2aa2e4"
+  },
+  {
+    "id": "tab:oos-levels",
+    "file": "tables/t_oos_levels.tex",
+    "sha256": "800f84958a35be1a97cfd9340f168438b64a3ad8a435951ae2caeed8870e2ccd",
+    "source_sha256": "800f84958a35be1a97cfd9340f168438b64a3ad8a435951ae2caeed8870e2ccd"
+  },
+  {
+    "id": "tab:oosgrid",
+    "file": "tables/t_oosgrid.tex",
+    "sha256": "0a3e10919a7af78aae0067f2fbf5442a77f103c9a008c3aaa878e751e41db415",
+    "source_sha256": "0a3e10919a7af78aae0067f2fbf5442a77f103c9a008c3aaa878e751e41db415"
+  }
+]

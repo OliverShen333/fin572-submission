@@ -1,0 +1,21 @@
+\begin{tabular}{L{4.3cm}L{6.5cm}L{4.3cm}}
+\toprule
+Input & Content & Use \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel A. In the authors' package}} \\[2pt]
+\texttt{fmfactors} & 62 candidate factors, 43 of them used; monthly returns, 1963--2021, in a standard and an industry-neutral version and in further variants (Appendix~\ref{app:variants}) & As given; compared with our rebuild (Section~\ref{sec:construction}) \\
+\texttt{fmfactors\_daily} & The daily returns of the same 62 factors, standard and industry-neutral & As given \\
+\texttt{industryreturns}, \texttt{industryreturns\_daily} & Industry returns under MG20, FF49, FF48, FF30, FF17, and a 25-industry set; monthly from 1926, daily from 1960 & As given; the main strategies use MG20 \\
+\texttt{fm\_monthlyfactors3}, \texttt{fm\_dailyfactors3} & The authors' own size, value, profitability, investment, long-term reversal, residual variance, quality-minus-junk, and betting-against-beta factors, with the market and the risk-free rate from French & As given \\
+\texttt{characteristicmomentum}, \texttt{\_big}, \texttt{lewellenmomentum} & Strategy returns on clusters of stocks (k-means and Ward, 10 to 100 clusters) and the Lewellen (2002) strategies on size and book-to-market; monthly & As given \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel B. Not in the package: public files}} \\[2pt]
+Fama--French and momentum factors & Market, SMB, HML, RMW, CMA, UMD, and the risk-free rate, which the regressions read & Files archived in 2022 (Section~\ref{sec:data-sources}) \\
+$q$-factors & Monthly $q$-factors of \citet{hou2021augmented} & The 2020 release \\
+Daily Fama--French factors and industry lists & The daily three-factor file, the FF49 list by SIC code, and the MG20 list by two-digit SIC code of \citet{moskowitz1999industries} & Inputs of the rebuilt factors \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel C. Not in the package: built or pulled by us}} \\[2pt]
+Principal components & Of the daily standard and industry-neutral factors of the package, rolling and expanding windows & Rebuilt with the authors' code in Stata (Section~\ref{sec:data-sources}) \\
+CRSP and Compustat from WRDS & CRSP monthly and daily stock files and market index, Compustat annual and quarterly fundamentals, CRSP--Compustat links, and security histories & Rebuild the 43 factors and extend them to 2025 \\
+\bottomrule
+\end{tabular}
